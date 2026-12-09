@@ -3,319 +3,473 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>北部活動小雷達</title>
+<title>海風月刊｜雙北展覽・快閃・活動</title>
 <style>
   :root{
-    --bg:#fff8f1; --card:#ffffff; --ink:#3b2f2f; --muted:#8a7a72;
-    --pink:#ff8fab; --pink-soft:#ffe3ea; --mint:#7fd6c2; --mint-soft:#dcf6ef;
-    --sun:#ffc857; --sun-soft:#fff1cc; --line:#f0e2d8; --shadow:0 6px 18px rgba(120,80,60,.08);
+    --navy:#1f3263; --navy-soft:#e8ecf6; --paper:#f4f3ef; --card:#fff; --ink:#2b2b33; --muted:#7b7b86; --line:#e4e2dc;
+    --t-ex:#e3b54f; --t-pop:#f39bb4; --t-mkt:#5b8fb9; --t-col:#9b7fd1;
+    --shadow:0 6px 18px rgba(31,50,99,.08);
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);
+  body{margin:0;background:var(--paper);color:var(--ink);
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.55}
-  header{padding:28px 20px 8px;max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
-  h1{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:.02em}
-  h1 span{color:var(--pink)}
-  .sub{color:var(--muted);font-size:14px;margin-top:4px}
-  .actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-  button,.btn{font:inherit;border:0;border-radius:999px;padding:9px 16px;cursor:pointer;background:var(--card);color:var(--ink);box-shadow:var(--shadow);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
-  button.primary{background:var(--pink);color:#fff;font-weight:600}
+  a{color:inherit}
+  header{background:var(--navy);color:#fff}
+  .hwrap{max-width:1200px;margin:0 auto;padding:22px 20px 18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  h1{margin:0;font-size:clamp(22px,3.6vw,30px);letter-spacing:.06em}
+  .sub{opacity:.8;font-size:13px;margin-top:2px;letter-spacing:.05em}
+  .actions{display:flex;gap:8px;flex-wrap:wrap}
+  button,.btn{font:inherit;border:0;border-radius:999px;padding:8px 15px;cursor:pointer;background:#fff;color:var(--ink);display:inline-flex;gap:6px;align-items:center;text-decoration:none;white-space:nowrap}
+  header button{background:rgba(255,255,255,.14);color:#fff}
+  header button.primary{background:#fff;color:var(--navy);font-weight:700}
   button:disabled{opacity:.6;cursor:wait}
-  .icon-btn{padding:9px 11px}
-  .spin{display:inline-block;animation:spin 1s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
+  .spin{display:inline-block;animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 
-  .panel{max-width:1180px;margin:14px auto 0;padding:0 20px}
-  .filters{background:var(--card);border-radius:20px;padding:14px 16px;box-shadow:var(--shadow);display:grid;gap:12px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+  .views{display:flex;gap:6px;margin:16px 0 0;flex-wrap:wrap}
+  .views button{background:transparent;border:1.5px solid var(--line);font-size:14px}
+  .views button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .views small{opacity:.75}
+  .types{display:flex;gap:8px;margin:14px 0 10px;flex-wrap:wrap}
+  .types button{font-weight:700;padding:9px 18px;background:#fff;box-shadow:var(--shadow)}
+  .types button.on{color:#fff}
+  .types button.on[data-t=""]{background:var(--navy)}
+  .types button.on[data-t="展覽"]{background:var(--t-ex)}
+  .types button.on[data-t="快閃店"]{background:var(--t-pop)}
+  .types button.on[data-t="市集&活動"]{background:var(--t-mkt)}
+  .types button.on[data-t="聯名"]{background:var(--t-col)}
+  .filters{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);display:grid;gap:10px}
   .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-  .row label{font-size:13px;color:var(--muted);margin-right:2px}
-  input[type=search],select{font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:#fffdfb;color:var(--ink)}
+  .row label{font-size:13px;color:var(--muted)}
+  input,select,textarea{font:inherit;border:1.5px solid var(--line);border-radius:10px;padding:7px 11px;background:#fff;color:var(--ink)}
   input[type=search]{flex:1;min-width:200px}
-  .chip{border:1.5px solid var(--line);background:#fffdfb;box-shadow:none;padding:5px 12px;font-size:14px}
-  .chip.on{background:var(--pink-soft);border-color:var(--pink);color:#c2456a;font-weight:600}
-  .status{max-width:1180px;margin:10px auto 0;padding:0 20px;font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+  .chip{border:1.5px solid var(--line);background:#fff;padding:4px 12px;font-size:14px}
+  .chip.on{background:var(--navy-soft);border-color:var(--navy);color:var(--navy);font-weight:700}
+  .status{font-size:13px;color:var(--muted);margin:10px 0 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
   .status .warn{color:#b5651d}
+  .bulk{margin-left:auto}
+  .bulk button{font-size:13px;padding:5px 12px;border:1.5px solid var(--line)}
 
-  main{max-width:1180px;margin:0 auto;padding:16px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-  .card{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s}
-  .card:hover{transform:translateY(-3px)}
-  .thumb{aspect-ratio:16/10;background:var(--sun-soft);position:relative;overflow:hidden;display:grid;place-items:center;font-size:54px}
+  main{max-width:1200px;margin:0 auto;padding:14px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border-radius:6px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:10px solid #fff;outline:1px solid var(--line)}
+  .card.pending{outline:2px dashed #e0b25b}
+  .card.hidden{opacity:.55}
+  .label{font-weight:800;font-size:15px;margin:2px 0 6px;letter-spacing:.04em}
+  .t-展覽{color:var(--t-ex)} .t-快閃店{color:var(--t-pop)} .t-市集\&活動{color:var(--t-mkt)} .t-聯名{color:var(--t-col)}
+  .label .sub2{color:#5a5a66;font-weight:700}
+  .thumb{aspect-ratio:4/3;background:var(--navy-soft);position:relative;overflow:hidden;display:grid;place-items:center;font-size:46px;border-radius:4px}
   .thumb img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-  .badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
-  .badge.soon{background:var(--sun);color:#5a3d00}
-  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-  .title{font-weight:700;font-size:17px;line-height:1.35}
-  .meta{font-size:14px;color:#5d4d46;display:grid;gap:2px}
-  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
-  .tag{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--mint-soft);color:#2f7d6c}
-  .desc{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .foot{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
-  .foot a{font-size:13px;text-decoration:none;border-radius:999px;padding:5px 12px;background:var(--pink-soft);color:#c2456a;font-weight:600}
-  .foot a.map{background:var(--mint-soft);color:#2f7d6c}
-  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0;font-size:16px}
+  .badge{position:absolute;top:8px;right:8px;background:var(--navy);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+  .badge.soon{background:#e0794f}
+  .body{padding:10px 2px 2px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .title{font-weight:800;font-size:17px;line-height:1.35}
+  .info{font-size:14px;color:#44444f;display:grid;gap:1px}
+  .info b{font-weight:600;color:var(--muted);margin-right:4px}
+  .desc{font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .foot{margin-top:auto;padding-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+  .foot a,.foot button{font-size:12.5px;text-decoration:none;border-radius:999px;padding:4px 11px;background:var(--navy-soft);color:var(--navy);font-weight:700}
+  .admin{display:flex;gap:6px;flex-wrap:wrap;border-top:1px dashed var(--line);margin-top:8px;padding-top:8px}
+  .admin button{font-size:12.5px;padding:4px 11px;border:1.5px solid var(--line);background:#fff}
+  .admin .ok{background:#2f8f6b;color:#fff;border-color:#2f8f6b}
+  .admin .no{color:#b23b3b}
+  .src{font-size:11px;color:#aaa;margin-left:auto;align-self:center}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0}
   .more{grid-column:1/-1;display:flex;justify-content:center}
+  .more button{border:1.5px solid var(--line)}
 
-  dialog{border:0;border-radius:20px;padding:22px;max-width:520px;width:92vw;box-shadow:0 20px 60px rgba(0,0,0,.2);color:var(--ink)}
-  dialog::backdrop{background:rgba(60,40,30,.35)}
-  dialog h2{margin:0 0 8px;font-size:20px}
+  dialog{border:0;border-radius:16px;padding:20px;max-width:560px;width:94vw;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+  dialog::backdrop{background:rgba(20,30,60,.4)}
+  dialog h2{margin:0 0 10px;font-size:19px}
   dialog p,dialog li{font-size:14px}
-  dialog input{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;margin:6px 0 12px}
-  .dlg-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+  .form label{font-size:12.5px;color:var(--muted);display:grid;gap:3px}
+  .form .full{grid-column:1/-1}
+  .form input,.form select,.form textarea{width:100%}
+  .checks{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--ink)}
+  .checks label{display:inline-flex;gap:4px;align-items:center;color:var(--ink);font-size:14px}
+  .checks input{width:auto}
+  .dlg-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px}
+  .dlg-actions button{border:1.5px solid var(--line)}
+  .dlg-actions .primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:9px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+  .toast.show{opacity:1}
   footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 30px}
 </style>
 </head>
 <body>
-<header>
+<header><div class="hwrap">
   <div>
-    <h1>北部活動小雷達 <span>✿</span></h1>
-    <div class="sub">市集・節慶・藝文展演・動漫文創・快閃店・展會｜臺北・新北・基隆・桃園・新竹・宜蘭</div>
+    <h1>海風月刊・雙北活動雷達</h1>
+    <div class="sub">動漫｜熱門IP｜藝文｜音樂｜遊戲 — 展覽・快閃店・市集&活動・聯名</div>
   </div>
   <div class="actions">
-    <button class="primary" id="refreshBtn" title="叫 GitHub 立刻重新上網抓最新活動">⟳ 刷新活動</button>
-    <button class="icon-btn" id="settingsBtn" title="刷新設定">⚙︎</button>
+    <button id="addBtn" hidden>＋ 新增活動</button>
+    <button class="primary" id="refreshBtn" hidden>⟳ 刷新場館資料</button>
+    <button id="settingsBtn" title="管理設定">⚙︎</button>
   </div>
-</header>
+</div></header>
 
-<section class="panel">
+<div class="wrap">
+  <div class="views" id="views" hidden>
+    <button data-v="approved" class="on">已上架 <small id="nA"></small></button>
+    <button data-v="pending">待確認 <small id="nP"></small></button>
+    <button data-v="hidden">已隱藏 <small id="nH"></small></button>
+  </div>
+  <div class="types" id="types">
+    <button data-t="" class="on">全部</button>
+    <button data-t="展覽">展覽</button>
+    <button data-t="快閃店">快閃店</button>
+    <button data-t="市集&活動">市集&活動</button>
+    <button data-t="聯名">聯名</button>
+  </div>
   <div class="filters">
     <div class="row">
-      <input type="search" id="q" placeholder="搜尋活動名稱、地點、關鍵字…（例如：快閃、市集、華山）">
-      <select id="city" aria-label="縣市"><option value="">全部縣市</option></select>
-      <select id="when" aria-label="時間">
+      <input type="search" id="q" placeholder="搜尋名稱、地點（例：吉伊卡哇、華山、A11）">
+      <select id="city"><option value="">台北＋新北</option><option>臺北市</option><option>新北市</option></select>
+      <select id="when">
         <option value="">所有日期</option>
-        <option value="today">今天</option>
+        <option value="now">現在進行中</option>
         <option value="weekend">這個週末</option>
         <option value="7">7 天內</option>
-        <option value="30">30 天內</option>
+        <option value="thismonth">這個月</option>
+        <option value="nextmonth">下個月</option>
       </select>
-      <select id="sort" aria-label="排序">
+      <select id="sort">
         <option value="soon">近期優先</option>
-        <option value="end">快結束的優先</option>
+        <option value="end">快結束優先</option>
         <option value="new">最新開始</option>
       </select>
     </div>
-    <div class="row" id="tagRow"><label>類型</label></div>
+    <div class="row" id="tagRow"><label>細類</label></div>
   </div>
-</section>
-<div class="status" id="status">載入中…</div>
+  <div class="status" id="status">載入中…</div>
+</div>
 <main id="list"></main>
-
-<footer>資料來源：文化部藝文活動開放資料、交通部觀光署觀光活動開放資料。每天早上自動更新，活動資訊以主辦單位公告為準。</footer>
+<footer>資料來源：華山1914、松山文創園區、南港展覽館、台北世貿、中正紀念堂、科教館官網，以及海風月刊整理。活動資訊以主辦單位公告為準。</footer>
 
 <dialog id="settings">
-  <h2>⚙︎ 刷新設定</h2>
-  <p>網站每天早上會自動更新。如果想<b>隨時按「刷新活動」立刻更新</b>，需要貼上一次 GitHub 金鑰（只存在你這台裝置的瀏覽器裡，不會上傳到別處）：</p>
+  <h2>⚙︎ 管理設定</h2>
+  <p>貼上 GitHub 金鑰後，就能在網站上<b>審核活動（上架／隱藏）、編輯、新增活動</b>，以及<b>按刷新立刻更新</b>。金鑰只存在這台裝置的瀏覽器裡。</p>
   <ol>
     <li>打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 新增金鑰頁面</a></li>
     <li>Repository access 選 <b>Only select repositories → ocean</b></li>
-    <li>Permissions 中把 <b>Actions</b> 設為 <b>Read and write</b></li>
+    <li>Permissions 中把 <b>Contents</b> 和 <b>Actions</b> 都設為 <b>Read and write</b></li>
     <li>按 Generate token，複製後貼在下面</li>
   </ol>
-  <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off">
+  <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off" style="width:100%">
   <div class="dlg-actions">
-    <button id="clearToken">清除金鑰</button>
+    <button id="clearToken">登出（清除金鑰）</button>
     <button id="closeSettings">取消</button>
     <button class="primary" id="saveToken">儲存</button>
   </div>
 </dialog>
 
+<dialog id="editor">
+  <h2 id="edTitle">編輯活動</h2>
+  <div class="form">
+    <label class="full">活動名稱<input id="f_title"></label>
+    <label>主分類<select id="f_type"><option>展覽</option><option>快閃店</option><option>市集&amp;活動</option><option>聯名</option></select></label>
+    <label>縣市<select id="f_city"><option>臺北市</option><option>新北市</option></select></label>
+    <div class="full" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
+    <label>開始日期<input type="date" id="f_start"></label>
+    <label>結束日期<input type="date" id="f_end"></label>
+    <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
+    <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
+    <label>活動票價<input id="f_price" placeholder="免費入場／NT$390起"></label>
+    <label class="full">圖片網址<input id="f_image" placeholder="https://…"></label>
+    <label class="full">官方連結（官網／IG／FB）<input id="f_link" placeholder="https://…"></label>
+    <label class="full">備註／介紹<textarea id="f_desc" rows="2"></textarea></label>
+  </div>
+  <div class="dlg-actions">
+    <button id="edCancel">取消</button>
+    <button class="primary" id="edSave">儲存並上架</button>
+  </div>
+</dialog>
+<div class="toast" id="toast"></div>
+
 <script>
-const OWNER = "ying0528", REPO = "ocean", WORKFLOW = "update-events.yml", BRANCH = "main";
-const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/events.json`;
-const PAGE_SIZE = 48;
-const TAG_ORDER = ["市集","節慶","動漫","文創","可愛小物","快閃店","展會","展覽","藝文展演","音樂","表演","親子","講座"];
-const EMOJI = {"市集":"🧺","節慶":"🏮","動漫":"🎮","文創":"✂️","可愛小物":"🧸","快閃店":"🛍️","展會":"🎪","展覽":"🖼️","藝文展演":"🎭","音樂":"🎵","表演":"💃","親子":"🎈","講座":"🎤"};
-const TINT = ["#ffe3ea","#dcf6ef","#fff1cc","#e7e4ff","#ffe9d6"];
+const OWNER="ying0528", REPO="ocean", BRANCH="main", WORKFLOW="update-events.yml";
+const RAW=f=>`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${f}?t=${Date.now()}`;
+const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
+const TYPES=["展覽","快閃店","市集&活動","聯名"], TAGS=["動漫","熱門IP","藝文","音樂","遊戲","其他"];
+const EMOJI={"展覽":"🖼️","快閃店":"🛍️","市集&活動":"🎪","聯名":"🤝"};
+const PAGE=48;
+const $=s=>document.querySelector(s);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
 
-const $ = s => document.querySelector(s);
-const store = {
-  get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },
-  set(k,v){ try{ v==null ? localStorage.removeItem(k) : localStorage.setItem(k,v) }catch(e){} }
-};
-let DATA = {events:[]}, activeTags = new Set(), shown = PAGE_SIZE;
+let scraped={events:[]}, manual={events:[]}, cur={status:{},edits:{},added:[]}, curSha=null;
+let ALL=[], view="approved", type="", tags=new Set(), shown=PAGE;
+const token=()=>store.get("gh_token");
+const isAdmin=()=>!!token();
 
-function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
-function safeUrl(u){ return /^https?:\/\//i.test(u||"") ? u : ""; }
-function d(s){ if(!s) return null; const [y,m,dd] = s.split("-").map(Number); return new Date(y,m-1,dd); }
-function today(){ const t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); }
-const WD = "日一二三四五六";
-function fmt(dt){ return `${dt.getMonth()+1}/${dt.getDate()}（${WD[dt.getDay()]}）`; }
-function dateText(e){
-  const s = d(e.startDate), en = d(e.endDate);
-  if(!s && !en) return "";
-  if(!en || +s === +en) return fmt(s||en);
-  return `${fmt(s)} – ${fmt(en)}`;
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:""}
+function d(s){if(!s)return null;const[y,m,dd]=s.split("-").map(Number);return new Date(y,m-1,dd)}
+function today(){const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())}
+function iso(dt){return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`}
+const WD="日一二三四五六";
+function md(dt,withYear){return `${withYear?dt.getFullYear()+"/":""}${dt.getMonth()+1}/${dt.getDate()}`}
+function period(e){
+  const s=d(e.startDate)||d(e.endDate),en=d(e.endDate)||s,t0=today();
+  if(!s)return"";
+  const yr=x=>x.getFullYear()!==t0.getFullYear();
+  if(+s===+en)return `${md(s,yr(s))}（${WD[s.getDay()]}）`;
+  return `${s<=t0?"即日起":md(s,yr(s))}-${md(en,yr(en))}`;
 }
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400)}
+function b64(str){return btoa(unescape(encodeURIComponent(str)))}
+function unb64(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
+function hdr(){return{"Authorization":`Bearer ${token()}`,"Accept":"application/vnd.github+json"}}
 
-async function loadData(bust){
-  const q = bust ? `?t=${Date.now()}` : "";
-  for (const url of [RAW + q, "events.json" + q]) {
+async function fetchJSON(f){
+  for(const u of [RAW(f), f+"?t="+Date.now()]){
+    try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}
+  }
+  return null;
+}
+async function loadCuration(){
+  if(isAdmin()){ // 管理者從 API 讀，拿到最新版和 sha
     try{
-      const r = await fetch(url, {cache: bust ? "no-store" : "default"});
-      if(!r.ok) continue;
-      const j = await r.json();
-      if(j && Array.isArray(j.events)) { DATA = j; return true; }
+      const r=await fetch(`${API}/contents/curation.json?ref=${BRANCH}`,{headers:hdr(),cache:"no-store"});
+      if(r.ok){const j=await r.json();curSha=j.sha;return JSON.parse(unb64(j.content))}
     }catch(e){}
   }
-  return false;
+  return await fetchJSON("curation.json");
+}
+async function loadAll(){
+  const [a,b,c]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),loadCuration()]);
+  scraped=a||{events:[]}; manual=b||{events:[]};
+  cur=Object.assign({status:{},edits:{},added:[]},c||{});
+  merge();
+}
+function merge(){
+  const map=new Map();
+  for(const e of [...(scraped.events||[]),...(manual.events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
+  ALL=[...map.values()].map(e=>{
+    const x={...e,...(cur.edits[e.id]||{})};
+    x.status=cur.status[e.id]||e.status||"pending";
+    if(!Array.isArray(x.tags)||!x.tags.length)x.tags=["其他"];
+    if(!TYPES.includes(x.type))x.type="展覽";
+    return x;
+  }).filter(e=>!e.city||e.city==="臺北市"||e.city==="新北市");
 }
 
-function buildFilters(){
-  const cities = [...new Set(DATA.events.map(e => e.city).filter(Boolean))];
-  const sel = $("#city"), cur = sel.value;
-  sel.innerHTML = `<option value="">全部縣市</option>` + cities.map(c => `<option>${esc(c)}</option>`).join("");
-  sel.value = cur;
-  const counts = {};
-  DATA.events.forEach(e => (e.tags||[]).forEach(t => counts[t] = (counts[t]||0) + 1));
-  const tags = Object.keys(counts).sort((a,b) => {
-    const ia = TAG_ORDER.indexOf(a), ib = TAG_ORDER.indexOf(b);
-    return (ia<0?99:ia) - (ib<0?99:ib) || counts[b]-counts[a];
-  });
-  $("#tagRow").innerHTML = `<label>類型</label>` + tags.map(t =>
-    `<button class="chip ${activeTags.has(t)?"on":""}" data-tag="${esc(t)}">${EMOJI[t]||"✨"} ${esc(t)} <small>${counts[t]}</small></button>`).join("");
-}
-
-function filtered(){
-  const q = $("#q").value.trim().toLowerCase(), city = $("#city").value, when = $("#when").value;
-  const t0 = today();
-  let from = null, to = null;
-  if(when === "today"){ from = to = t0; }
-  else if(when === "weekend"){
-    const dow = t0.getDay();
-    from = new Date(t0); from.setDate(t0.getDate() + (dow === 0 ? -1 : 6 - dow));
-    to = new Date(from); to.setDate(from.getDate() + 1);
-    if(dow === 0) from = t0;
-  } else if(when){ from = t0; to = new Date(t0); to.setDate(t0.getDate() + Number(when)); }
-
-  let list = DATA.events.filter(e => {
-    if(city && e.city !== city) return false;
-    if(activeTags.size && !(e.tags||[]).some(t => activeTags.has(t))) return false;
-    const s = d(e.startDate) || d(e.endDate), en = d(e.endDate) || s;
-    if(en && en < t0) return false;
-    if(from && (en < from || s > to)) return false;
-    if(q){
-      const blob = [e.title,e.venue,e.address,e.city,e.description,(e.tags||[]).join(" ")].join(" ").toLowerCase();
-      if(!q.split(/\s+/).every(w => blob.includes(w))) return false;
+// ---- 儲存審核結果到 GitHub（curation.json） ----
+let saveTimer=null, saving=false, dirty=false;
+function queueSave(){dirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(save,1200)}
+async function save(retry=0){
+  if(saving){queueSave();return}
+  saving=true;dirty=false;
+  try{
+    const body={message:"更新活動審核 "+new Date().toLocaleString("zh-TW"),content:b64(JSON.stringify(cur,null,1)),branch:BRANCH};
+    if(curSha)body.sha=curSha;
+    const r=await fetch(`${API}/contents/curation.json`,{method:"PUT",headers:hdr(),body:JSON.stringify(body)});
+    if((r.status===409||r.status===422)&&retry<2){ // 別處改過：讀最新的再合併
+      const mine=cur, latest=await loadCuration();
+      if(latest){
+        cur={status:{...latest.status,...mine.status},edits:{...latest.edits,...mine.edits},
+             added:[...(latest.added||[]).filter(a=>!(mine.added||[]).some(b=>b.id===a.id)),...(mine.added||[])]};
+      }
+      saving=false;return save(retry+1);
     }
+    if(r.status===401||r.status===403||r.status===404)throw new Error("金鑰沒有寫入權限（Contents 要設 Read and write）");
+    if(!r.ok)throw new Error("儲存失敗（"+r.status+"）");
+    curSha=(await r.json()).content.sha;
+    toast("已儲存 ✓");
+  }catch(err){toast("⚠︎ "+err.message);dirty=true}
+  finally{saving=false}
+}
+window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();e.returnValue=""}});
+function setStatus(id,st){cur.status[id]=st;merge();render();queueSave()}
+
+// ---- 篩選與畫面 ----
+function inWhen(e){
+  const w=$("#when").value; if(!w)return true;
+  const t0=today(), s=d(e.startDate)||d(e.endDate), en=d(e.endDate)||s;
+  if(!s)return false;
+  let from,to;
+  if(w==="now"){from=to=t0}
+  else if(w==="weekend"){const dow=t0.getDay();from=new Date(t0);from.setDate(t0.getDate()+(dow===0?-1:6-dow));to=new Date(from);to.setDate(from.getDate()+1);if(dow===0)from=t0}
+  else if(w==="7"){from=t0;to=new Date(t0);to.setDate(t0.getDate()+7)}
+  else if(w==="thismonth"){from=t0;to=new Date(t0.getFullYear(),t0.getMonth()+1,0)}
+  else if(w==="nextmonth"){from=new Date(t0.getFullYear(),t0.getMonth()+1,1);to=new Date(t0.getFullYear(),t0.getMonth()+2,0)}
+  return !(en<from||s>to);
+}
+function curView(){return isAdmin()?view:"approved"}
+function notEnded(e){const en=d(e.endDate)||d(e.startDate);return !en||en>=today()}
+function filtered(){
+  const q=$("#q").value.trim().toLowerCase(), city=$("#city").value, v=curView();
+  return ALL.filter(e=>{
+    if(e.status!==v||!notEnded(e))return false;
+    if(type&&e.type!==type)return false;
+    if(city&&e.city&&e.city!==city)return false;
+    if(tags.size&&!e.tags.some(t=>tags.has(t)))return false;
+    if(!inWhen(e))return false;
+    if(q){const blob=[e.title,e.venue,e.description,e.type,e.tags.join(" ")].join(" ").toLowerCase();if(!q.split(/\s+/).every(w=>blob.includes(w)))return false}
     return true;
   });
-  const mode = $("#sort").value, ts = t0.toISOString().slice(0,10);
-  const eff = e => { const sd = e.startDate || e.endDate || "9999"; return sd < ts ? ts : sd; };
-  if(mode === "end") list.sort((a,b) => (a.endDate||"9999").localeCompare(b.endDate||"9999"));
-  else if(mode === "new") list.sort((a,b) => (b.startDate||"").localeCompare(a.startDate||""));
-  // 近期優先：今天/即將開始的在前；同一天內，短期活動優先（長期展覽排後面）
-  else list.sort((a,b) => eff(a).localeCompare(eff(b)) || (a.endDate||"9999").localeCompare(b.endDate||"9999"));
-  return list;
+}
+function sorted(list){
+  const mode=$("#sort").value, ts=iso(today());
+  const eff=e=>{const s=e.startDate||e.endDate||"9999";return s<ts?ts:s};
+  // 待確認：跟主題有關的（細類不只是「其他」）排前面
+  const rel=e=>view==="pending"&&e.tags.every(t=>t==="其他")?1:0;
+  if(mode==="end")return list.sort((a,b)=>rel(a)-rel(b)||(a.endDate||"9").localeCompare(b.endDate||"9"));
+  if(mode==="new")return list.sort((a,b)=>rel(a)-rel(b)||(b.startDate||"").localeCompare(a.startDate||""));
+  return list.sort((a,b)=>rel(a)-rel(b)||eff(a).localeCompare(eff(b))||(a.endDate||"9").localeCompare(b.endDate||"9"));
 }
 
-function card(e, i){
-  const t0 = today(), s = d(e.startDate), en = d(e.endDate) || s;
-  let badge = "";
-  if(s && s > t0){ const days = Math.round((s - t0)/864e5); badge = days <= 7 ? `<span class="badge soon">${days===0?"今天":days+" 天後"}開始</span>` : ""; }
-  else if(en){ const left = Math.round((en - t0)/864e5); badge = left === 0 ? `<span class="badge soon">今天最後一天</span>` : left <= 7 ? `<span class="badge soon">剩 ${left} 天</span>` : `<span class="badge">進行中</span>`; }
-  const firstTag = (e.tags||[])[0];
-  const img = safeUrl(e.image);
-  const link = safeUrl(e.link);
-  const place = [e.venue, e.address].filter(Boolean).join(" ");
-  const map = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.address || e.venue)}` : "";
-  return `<article class="card">
-    <div class="thumb" style="background:${TINT[i % TINT.length]}">
-      <span>${EMOJI[firstTag] || "✨"}</span>
-      ${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
-      ${badge}
-    </div>
+function card(e){
+  const t0=today(),s=d(e.startDate),en=d(e.endDate)||s;
+  let badge="";
+  if(s&&s>t0){const n=Math.round((s-t0)/864e5);badge=n<=7?`<span class="badge soon">${n===0?"今天":n+" 天後"}開始</span>`:""}
+  else if(en){const n=Math.round((en-t0)/864e5);badge=n===0?`<span class="badge soon">最後一天</span>`:n<=7?`<span class="badge soon">剩 ${n} 天</span>`:""}
+  const img=safeUrl(e.image),link=safeUrl(e.link);
+  const sub=e.tags.filter(t=>t!=="其他").join("｜");
+  const id=esc(e.id);
+  const admin=isAdmin()?`<div class="admin">
+      ${e.status!=="approved"?`<button class="ok" data-act="approve" data-id="${id}">✓ 上架</button>`:""}
+      ${e.status!=="hidden"?`<button class="no" data-act="hide" data-id="${id}">✕ 隱藏</button>`:""}
+      ${e.status!=="pending"?`<button data-act="pending" data-id="${id}">↺ 待確認</button>`:""}
+      <button data-act="edit" data-id="${id}">✎ 編輯</button>
+      <span class="src">${esc(e.source||"")}</span></div>`:"";
+  return `<article class="card ${esc(e.status)}">
+    <div class="label"><span class="t-${esc(e.type)}">${esc(e.type==="快閃店"?"快閃":e.type)}</span>${sub?` <span class="sub2">｜${esc(sub)}</span>`:""}</div>
+    <div class="thumb"><span>${EMOJI[e.type]||"✨"}</span>${img?`<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}${badge}</div>
     <div class="body">
       <div class="title">${esc(e.title)}</div>
-      <div class="meta">
-        <div>📅 ${esc(dateText(e))}</div>
-        ${e.time ? `<div>🕒 ${esc(e.time)}</div>` : ""}
-        ${e.venue || e.city ? `<div>📍 ${esc(e.city||"")}${e.venue ? "・" + esc(e.venue) : ""}</div>` : ""}
-        ${e.price ? `<div>🎫 ${esc(e.price)}</div>` : ""}
+      <div class="info">
+        ${e.price?`<div><b>活動票價｜</b>${esc(e.price)}</div>`:""}
+        ${e.venue?`<div><b>活動地點｜</b>${esc(e.venue)}</div>`:""}
+        <div><b>活動期間｜</b>${esc(period(e))}</div>
+        ${e.hours?`<div><b>營業時間｜</b>${esc(e.hours)}</div>`:""}
       </div>
-      <div class="tags">${(e.tags||[]).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
-      ${e.description ? `<div class="desc">${esc(e.description)}</div>` : ""}
+      ${e.description?`<div class="desc">${esc(e.description)}</div>`:""}
       <div class="foot">
-        ${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">活動網頁 ↗</a>` : ""}
-        ${map ? `<a class="map" href="${esc(map)}" target="_blank" rel="noopener">地圖</a>` : ""}
+        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官方資訊 ↗</a>`:""}
+        ${e.venue?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.venue)}" target="_blank" rel="noopener">地圖</a>`:""}
+        <button data-act="copy" data-id="${id}">複製文案</button>
       </div>
-    </div>
-  </article>`;
+      ${admin}
+    </div></article>`;
 }
 
+function buildTagRow(){
+  const counts={};
+  ALL.filter(e=>e.status===curView()&&notEnded(e)&&(!type||e.type===type)).forEach(e=>e.tags.forEach(t=>counts[t]=(counts[t]||0)+1));
+  $("#tagRow").innerHTML=`<label>細類</label>`+TAGS.map(t=>`<button class="chip ${tags.has(t)?"on":""}" data-tag="${t}">${t} <small>${counts[t]||0}</small></button>`).join("");
+}
 function render(){
-  const list = filtered();
-  const items = list.slice(0, shown).map(card).join("");
-  $("#list").innerHTML = list.length
-    ? items + (list.length > shown ? `<div class="more"><button id="moreBtn">再顯示更多（還有 ${list.length - shown} 筆）</button></div>` : "")
-    : `<div class="empty">${DATA.events.length ? "找不到符合條件的活動，換個篩選試試看 🔍" : "目前還沒有活動資料，按右上角「刷新活動」抓一次吧！"}</div>`;
-  const up = DATA.updatedAt ? new Date(DATA.updatedAt) : null;
-  $("#status").innerHTML = `<span>共 ${list.length} 筆活動</span>` +
-    (up ? `<span>最後更新：${up.toLocaleString("zh-TW",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</span>` : "") +
-    ((DATA.errors||[]).length ? `<span class="warn">⚠︎ 部分來源這次沒抓到，顯示的是能取得的資料</span>` : "");
+  const list=sorted(filtered());
+  buildTagRow();
+  if(isAdmin()){
+    const c=s=>ALL.filter(e=>e.status===s&&notEnded(e)).length;
+    $("#nA").textContent=c("approved");$("#nP").textContent=c("pending");$("#nH").textContent=c("hidden");
+  }
+  $("#list").innerHTML=list.length
+    ? list.slice(0,shown).map(card).join("")+(list.length>shown?`<div class="more"><button id="moreBtn">再顯示更多（還有 ${list.length-shown} 筆）</button></div>`:"")
+    : `<div class="empty">${isAdmin()&&view==="approved"&&!ALL.some(e=>e.status==="approved")?"還沒有上架的活動，到「待確認」挑選要上架的活動吧！":"沒有符合條件的活動 🔍"}</div>`;
+  const up=scraped.updatedAt?new Date(scraped.updatedAt):null;
+  const failed=Object.entries(scraped.sources||{}).filter(([k,v])=>typeof v==="string").map(([k])=>k);
+  $("#status").innerHTML=`<span>共 ${list.length} 筆</span>`+
+    (up?`<span>場館資料更新：${up.toLocaleString("zh-TW",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</span>`:"")+
+    (isAdmin()&&failed.length?`<span class="warn">⚠︎ 這次沒抓到：${esc(failed.join("、"))}</span>`:"")+
+    (isAdmin()&&view==="pending"&&list.length?`<span class="bulk"><button data-act="bulkApprove">列出的全部上架</button> <button data-act="bulkHide">列出的全部隱藏</button></span>`:"");
 }
 
-// ---- 刷新：觸發 GitHub Actions ----
+// ---- 複製文案（海風月刊卡片格式） ----
+function copyText(e){
+  const sub=e.tags.filter(t=>t!=="其他").join("｜");
+  const lines=[`${e.type==="快閃店"?"快閃":e.type}${sub?"｜"+sub:""}`,e.title,""];
+  if(e.price)lines.push(`活動票價｜${e.price}`);
+  if(e.venue)lines.push(`活動地點｜${e.venue}`);
+  lines.push(`活動期間｜${period(e)}`);
+  if(e.hours)lines.push(`營業時間｜${e.hours}`);
+  navigator.clipboard.writeText(lines.join("\n")).then(()=>toast("已複製文案"),()=>toast("無法複製"));
+}
+
+// ---- 編輯 / 新增 ----
+let editingId=null;
+function openEditor(e){
+  editingId=e?e.id:null;
+  $("#edTitle").textContent=e?"編輯活動":"新增活動";
+  $("#f_tags").innerHTML=TAGS.map(t=>`<label><input type="checkbox" value="${t}" ${e&&e.tags.includes(t)?"checked":""}> ${t}</label>`).join("");
+  const v=(k,def="")=>e?(e[k]||def):def;
+  $("#f_title").value=v("title");$("#f_type").value=v("type","快閃店");$("#f_city").value=v("city","臺北市");
+  $("#f_start").value=v("startDate");$("#f_end").value=v("endDate");$("#f_venue").value=v("venue");
+  $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_desc").value=v("description");
+  $("#editor").showModal();
+}
+$("#edCancel").onclick=()=>$("#editor").close();
+$("#edSave").onclick=()=>{
+  const data={title:$("#f_title").value.trim(),type:$("#f_type").value,city:$("#f_city").value,
+    tags:[...document.querySelectorAll("#f_tags input:checked")].map(i=>i.value),
+    startDate:$("#f_start").value,endDate:$("#f_end").value||$("#f_start").value,venue:$("#f_venue").value.trim(),
+    hours:$("#f_hours").value.trim(),price:$("#f_price").value.trim(),image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),description:$("#f_desc").value.trim()};
+  if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
+  if(!data.tags.length)data.tags=["其他"];
+  if(editingId){cur.edits[editingId]=data;cur.status[editingId]="approved"}
+  else{const id="m-"+Date.now().toString(36);cur.added=cur.added||[];cur.added.push({id,source:"手動新增",...data});cur.status[id]="approved"}
+  $("#editor").close();merge();render();queueSave();
+};
+
+// ---- 刷新場館資料（觸發 GitHub Actions） ----
 async function refresh(){
-  const btn = $("#refreshBtn");
-  const token = store.get("gh_token");
-  if(!token){
-    $("#settings").showModal();
-    return;
-  }
-  const api = `https://api.github.com/repos/${OWNER}/${REPO}/actions`;
-  const h = {"Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json"};
-  btn.disabled = true;
-  const setBtn = txt => btn.innerHTML = `<span class="spin">⟳</span> ${txt}`;
+  const btn=$("#refreshBtn"),h=hdr();
+  btn.disabled=true;const set=t=>btn.innerHTML=`<span class="spin">⟳</span> ${t}`;
   try{
-    setBtn("請 GitHub 開始抓…");
-    const startedAt = new Date(Date.now() - 5000).toISOString();
-    const r = await fetch(`${api}/workflows/${WORKFLOW}/dispatches`, {method:"POST", headers:h, body: JSON.stringify({ref: BRANCH})});
-    if(r.status === 401 || r.status === 403 || r.status === 404) throw new Error("金鑰無效或權限不足，請到 ⚙︎ 重新設定");
-    if(!r.ok) throw new Error("GitHub 回應錯誤（" + r.status + "）");
-    let run = null;
-    for(let i = 0; i < 90; i++){            // 最多等約 6 分鐘
-      await new Promise(res => setTimeout(res, 4000));
-      const rr = await fetch(`${api}/workflows/${WORKFLOW}/runs?event=workflow_dispatch&per_page=5`, {headers:h, cache:"no-store"});
-      if(!rr.ok) continue;
-      const runs = (await rr.json()).workflow_runs || [];
-      run = runs.find(x => x.created_at >= startedAt) || run;
-      if(!run){ setBtn("排隊中…"); continue; }
-      if(run.status !== "completed"){ setBtn("上網抓活動中…"); continue; }
+    set("請 GitHub 開始抓…");
+    const started=new Date(Date.now()-5000).toISOString();
+    const r=await fetch(`${API}/actions/workflows/${WORKFLOW}/dispatches`,{method:"POST",headers:h,body:JSON.stringify({ref:BRANCH})});
+    if([401,403,404].includes(r.status))throw new Error("金鑰沒有 Actions 權限，請到 ⚙︎ 重新設定");
+    if(!r.ok)throw new Error("GitHub 回應錯誤（"+r.status+"）");
+    let run=null;
+    for(let i=0;i<120;i++){
+      await new Promise(x=>setTimeout(x,5000));
+      const rr=await fetch(`${API}/actions/workflows/${WORKFLOW}/runs?event=workflow_dispatch&per_page=5`,{headers:h,cache:"no-store"});
+      if(!rr.ok)continue;
+      run=((await rr.json()).workflow_runs||[]).find(x=>x.created_at>=started)||run;
+      if(!run){set("排隊中…");continue}
+      if(run.status!=="completed"){set("抓取場館資料中…");continue}
       break;
     }
-    if(!run || run.status !== "completed") throw new Error("更新還在進行，稍後重新整理頁面就會看到");
-    if(run.conclusion !== "success") throw new Error("這次抓取失敗，請稍後再試");
-    setBtn("載入新資料…");
-    await new Promise(res => setTimeout(res, 3000));
-    await loadData(true); buildFilters(); render();
-    btn.innerHTML = "✓ 已更新";
-  }catch(err){
-    alertBox(err.message);
-    btn.innerHTML = "⟳ 刷新活動";
-  }finally{
-    btn.disabled = false;
-    setTimeout(() => btn.innerHTML = "⟳ 刷新活動", 4000);
-  }
-}
-function alertBox(msg){
-  $("#status").insertAdjacentHTML("afterbegin", `<span class="warn">⚠︎ ${esc(msg)}</span>`);
+    if(!run||run.status!=="completed")throw new Error("還在更新中，稍後重新整理頁面");
+    if(run.conclusion!=="success")throw new Error("這次抓取失敗，請稍後再試");
+    set("載入新資料…");await new Promise(x=>setTimeout(x,3000));
+    await loadAll();render();toast("場館資料已更新，新活動在「待確認」");
+  }catch(err){toast("⚠︎ "+err.message)}
+  finally{btn.disabled=false;btn.innerHTML="⟳ 刷新場館資料"}
 }
 
 // ---- 事件 ----
-$("#refreshBtn").onclick = refresh;
-$("#settingsBtn").onclick = () => { $("#tokenInput").value = store.get("gh_token") || ""; $("#settings").showModal(); };
-$("#closeSettings").onclick = () => $("#settings").close();
-$("#saveToken").onclick = () => { const v = $("#tokenInput").value.trim(); store.set("gh_token", v || null); $("#settings").close(); if(v) refresh(); };
-$("#clearToken").onclick = () => { store.set("gh_token", null); $("#tokenInput").value = ""; };
-["#q","#city","#when","#sort"].forEach(s => $(s).addEventListener("input", () => { shown = PAGE_SIZE; render(); }));
-$("#tagRow").addEventListener("click", ev => {
-  const b = ev.target.closest(".chip"); if(!b) return;
-  const t = b.dataset.tag; activeTags.has(t) ? activeTags.delete(t) : activeTags.add(t);
-  b.classList.toggle("on"); shown = PAGE_SIZE; render();
+function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#refreshBtn").hidden=!a}
+$("#refreshBtn").onclick=refresh;
+$("#addBtn").onclick=()=>openEditor(null);
+$("#settingsBtn").onclick=()=>{$("#tokenInput").value=token()||"";$("#settings").showModal()};
+$("#closeSettings").onclick=()=>$("#settings").close();
+$("#saveToken").onclick=async()=>{store.set("gh_token",$("#tokenInput").value.trim()||null);$("#settings").close();applyAdminUI();await loadAll();render();if(isAdmin())toast("已進入管理模式")};
+$("#clearToken").onclick=async()=>{store.set("gh_token",null);$("#tokenInput").value="";$("#settings").close();view="approved";applyAdminUI();await loadAll();render()};
+["#q","#city","#when","#sort"].forEach(s=>$(s).addEventListener("input",()=>{shown=PAGE;render()}));
+$("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;type=b.dataset.t;document.querySelectorAll("#types button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
+$("#views").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;view=b.dataset.v;document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
+$("#tagRow").onclick=ev=>{const b=ev.target.closest(".chip");if(!b)return;const t=b.dataset.tag;tags.has(t)?tags.delete(t):tags.add(t);shown=PAGE;render()};
+document.body.addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-act]");if(!b)return;
+  const id=b.dataset.id,e=ALL.find(x=>x.id===id),act=b.dataset.act;
+  if(act==="approve")setStatus(id,"approved");
+  else if(act==="hide")setStatus(id,"hidden");
+  else if(act==="pending")setStatus(id,"pending");
+  else if(act==="edit")openEditor(e);
+  else if(act==="copy")copyText(e);
+  else if(act==="bulkApprove"||act==="bulkHide"){
+    const list=filtered();
+    list.forEach(x=>cur.status[x.id]=act==="bulkApprove"?"approved":"hidden");merge();render();queueSave();
+    toast(`已${act==="bulkApprove"?"上架":"隱藏"} ${list.length} 筆`);
+  }
 });
-$("#list").addEventListener("click", ev => { if(ev.target.id === "moreBtn"){ shown += PAGE_SIZE; render(); } });
+$("#list").addEventListener("click",ev=>{if(ev.target.id==="moreBtn"){shown+=PAGE;render()}});
 
-(async () => { await loadData(true); buildFilters(); render(); })();
+(async()=>{applyAdminUI();await loadAll();render()})();
 </script>
 </body>
 </html>
