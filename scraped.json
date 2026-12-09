@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T18:32+08:00",
- "count": 39,
+ "updatedAt": "2026-12-09T18:35+08:00",
+ "count": 51,
  "sources": {
-  "華山文創園區": 0,
+  "華山文創園區": 12,
   "松山文創園區": 16,
   "南港展覽館": 2,
   "台北世貿": 16,
@@ -67,6 +67,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30",
    "description": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-7f0fe3ef5279",
+   "title": "醲蒸餾所",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/NONG_1920x1080.jpg",
+   "startDate": "2026-10-14",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 中4E館 配電室",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/醲蒸餾所",
+   "description": "醲蒸餾所 以「FROM RICE TO GIN」為主題，從台灣米出發，延伸至山林、茶香、果實與海洋風味，呈現台灣在地原料轉化為琴酒的風景。現場可試飲多款酒款，依喜好挑選適合自己的台灣琴酒，從高山一路喝到海邊。",
+   "source": "huashan"
   },
   {
    "id": "songshan-66a60ccdd3d2",
@@ -195,6 +213,24 @@
    "source": "ntsec"
   },
   {
+   "id": "huashan-8b6ba469c8bd",
+   "title": "Hello Kitty台灣感性 快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
+   "startDate": "2026-11-09",
+   "endDate": "2026-12-12",
+   "hours": "15:00-19:00",
+   "venue": "華山文創園區 中5B館 鍋爐室",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店",
+   "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…",
+   "source": "huashan"
+  },
+  {
    "id": "cksmh-4c2b9b886464",
    "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
    "type": "展覽",
@@ -229,6 +265,42 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be",
    "description": "在科技與 AI 走入校園、學習發生在任何地方的時代，我們反覆想起的，仍是和同學在教室裡度過的時光、老師課堂上的笑話與關心、動手做出一件事的成就感⋯⋯。",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-d2453e62d274",
+   "title": "未來市 X MUCHAT",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/MUCHATX%E6%9C%AA%E4%BE%86%E5%B8%82_%E5%BD%A2%E8%B1%A12_1920X1080.jpg",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-17",
+   "hours": "",
+   "venue": "華山文創園區 中1A館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/未來市 X MUCHAT",
+   "description": "Be you with Muchat. MUCHAT用手作溫度，將每個獨立而美好的部分融入生活的時刻，從布料、金屬配件、圖騰形狀等，精選大膽簡約的設計元素，將經典與流行完美結合，重新定義全新風格，創作關於MUCHAT輕復古小時髦的帽款與配件，讓每個單品都有自己的聲音，我們希望超越大家對穿搭的期待，展現迷人驚艷的自我風格…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-b6f982a85144",
+   "title": "未來市 X 酷比人Cubebot",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%85%B7%E6%AF%94%E4%BA%BA%EF%BC%B8%E6%9C%AA%E4%BE%86%E5%BC%8F1920x1080.jpg",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-17",
+   "hours": "",
+   "venue": "華山文創園區 中1A館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/未來市 X  酷比人Cubebot",
+   "description": "一個方塊，可以變成多少種模樣？ 來自美國的 Cubebot 酷比人，以山毛櫸木與彈性繩巧妙結合，從立方體變身為能自由擺出各種姿勢的木製機器人。 伸展、坐下、揮揮手，每一個姿勢，都能展現不同的個性；再動動腦，挑戰將它收回方塊。 兼具木質溫度與設計巧思，酷比人既能拿在手中把玩，也能擺在書桌、床頭或層架，為日常增添一點趣味。…",
+   "source": "huashan"
   },
   {
    "id": "songshan-c99ea18dca3c",
@@ -321,6 +393,24 @@
    "source": "cksmh"
   },
   {
+   "id": "huashan-ba29cc6ebcbe",
+   "title": "家扶基金會家庭寄養安置服務45週年特展",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%AE%B6%E6%89%B6_45_%E9%80%B1%E5%B9%B4%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%99%E7%89%B9%E5%B1%95_%E6%8E%A8%E5%BB%A3%E6%96%87%E5%AE%A31920x1080.jpg",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 中7B館 維修工場",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/家扶基金會家庭寄養安置服務45週年特展",
+   "description": "家扶寄養45週年特展《REST 家的休止符》 我們總以為「家」像是一首熟悉的旋律，自然地順著節拍演奏下去。直到某天，旋律在失序與變調中突然停下，有些孩子不得不暫時離開原本的家… 這些停頓讓人感到不知所措，卻忘了在樂譜上「休止符」也是樂章的一部分 休止符不是結束，而是在停頓裡，重新找回呼吸的節奏，等待下一段旋律的到來 而…",
+   "source": "huashan"
+  },
+  {
    "id": "ntsec-a581d51d0ce2",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
@@ -337,6 +427,24 @@
    "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
    "source": "ntsec"
+  },
+  {
+   "id": "huashan-1cbc31ad120c",
+   "title": "2026 GAMFORCE 電競嘉年華",
+   "type": "市集&活動",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GF2026_%E8%8F%AF%E5%B1%B1banner_1920x1080.jpg",
+   "startDate": "2026-12-10",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 東2A館 / 東2B館 / 東2C館 / 東2D館",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/2026 GAMFORCE",
+   "description": "2026 GAMFORCE 電競嘉年華 登場!! 秉持「打造聚會 創造機會」的活動精神，以電腦為出發點創造無限可能的電競嘉年華展會！今年帶來更多AI應用挑戰、打造專屬電競房、多款遊戲體驗、攤位限定活動都在 2026 GAMFORCE。 全台最大的電腦連鎖通路──原價屋 不論是尋找最新產品還是升級電腦設備，原價屋攤位能滿…",
+   "source": "huashan"
   },
   {
    "id": "tainex-161d252c553c",
@@ -428,6 +536,96 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-d4583c37e4d9",
+   "title": "Garmin Playground 運動生活遊樂場",
+   "type": "快閃店",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1920(W)%20x%201080(H)_0_1.jpg",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 中4B館 米酒作業場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/Garmin Playground",
+   "description": "《Garmin Playground 運動生活遊樂場》12/12–12/13 華山登場！ 立刻報名體驗，跟著 Garmin 一起 Play Harder 認真玩！ 華山中4B館 將變身期間限定 《Garmin Playground 運動生活遊樂場》 ，集結 七大免費互動體驗 × 九大跨界主題課程 ，從日常健康、城市路跑…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-8f7602a777f1",
+   "title": "Uber East 十週年",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-12-09%20104347.png",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/Uber East 十週年",
+   "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-d9f87fc349c6",
+   "title": "人生一定要做的一件好事 青年公益實踐計畫 × 國際青年永續年會",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1920_1080_1.jpg",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "華山文創園區 西1館 第二乾餾場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/人生一定要做的一件好事   青年公益實踐計畫 × 國際青年永續年會",
+   "description": "【🔆人生一定要做的一件好事】 年度最具影響力的青年公益行動盛會，熱烈開放報名！ 每個人心中，都有一件想親自實踐的好事！ 今年，「青年公益實踐計畫」與「 國際青年永續年會」再度攜手，以「人生一定要做的一 件好事」為主題，邀請青年行動者與永續實踐者，分享如何將關懷化為行動，讓改變持續 發生。🫶 📢四大亮點，一起解鎖好…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-3a96d4b7be0d",
+   "title": "方寸之間",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1080x1080_1.jpg",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-12",
+   "hours": "",
+   "venue": "華山文創園區 東3B烏梅劇院",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/umaytheater/performance/方寸之間",
+   "description": "方寸之間 Fragments of Sound 踢踏 X 電聲 X 影像——以聲響與影像勾勒生命的旅程 在聲音與靜默之間，我們聽見了什麼？ 《方寸之間》是一場結合踢踏舞、街舞身體語彙、電子聲響、影像與詩性文本的跨領域創作。 作品以「聲音的碎片」為核心，從身體的律動、聲響的生成與影像的流動出發，探索記憶、情感、生命延續與…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-917e4f39738b",
+   "title": "華山文旅學《淡水河流域共創》",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/960x540px_%E8%8F%AF%E5%B1%B1%E6%96%87%E6%97%85%E5%AD%B8_%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5.jpg",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-12",
+   "hours": "",
+   "venue": "華山文創園區 中3館 2樓拱廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://www.huashan1914.com/exhibition/淡水河流域共創",
+   "description": "華山文旅學-淡水河流域共創",
+   "source": "huashan"
   },
   {
    "id": "songshan-21fa2d1bf08d",
@@ -536,6 +734,25 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6",
    "description": "石頭離山,沿途收藏多少風景?我們以《東東咚企》作答。東華藝創系第 14 屆畢業製作,帶著東岸淬鍊的作品,誠摯邀您走進松菸,與我們相遇。這一次,石頭崩離山體,從花蓮一路滾向臺北,將東岸故事帶往遠方。我們",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-de924a2e5f53",
+   "title": "【華山論戲】戲夢三十年，國光正青春",
+   "type": "市集&活動",
+   "tags": [
+    "音樂",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E8%AB%96%E6%88%B2%E5%A0%B1%E5%90%8D%E7%B6%B2%201080x540.jpg",
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-17",
+   "hours": "",
+   "venue": "華山文創園區 中3館2樓拱廳",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/umaytheater/performance/【華山論戲】戲夢三十年，國光正青春",
+   "description": "給下一輪京崑盛世的備忘錄 三十年，對一個劇團而言，是一段歷史的累積，也是下一個世代的起點。 傳統戲曲是高度依賴「人傳人」的藝術，因此國光的人才梯隊，不只是「發掘培育」，更是一場關於世代交替、教習傳演的長期工程。不只演員如此，前臺、編導、音樂、舞臺技術、節目製作與行銷等環節，皆需要有人接棒、有人傳承，才能讓一個劇團持續運…",
+   "source": "huashan"
   },
   {
    "id": "twtc-e1fa076a7b93",
@@ -953,6 +1170,78 @@
    "hours": "",
    "price": "",
    "description": "2027智慧城市展暨2050淨零城市展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.huashan1914.com/exhibition/醲蒸餾所": {
+   "image": "https://files.huashan1914.com/NONG_banner_1600x700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "醲蒸餾所 以「FROM RICE TO GIN」為主題，從台灣米出發，延伸至山林、茶香、果實與海洋風味，呈現台灣在地原料轉化為琴酒的風景。現場可試飲多款酒款，依喜好挑選適合自己的台灣琴酒，從高山一路喝到海邊。"
+  },
+  "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店": {
+   "image": "https://files.huashan1914.com/華山官網_1600x700.jpg",
+   "hours": "15:00-19:00",
+   "price": "免費入場",
+   "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…"
+  },
+  "https://www.huashan1914.com/exhibition/未來市 X MUCHAT": {
+   "image": "https://files.huashan1914.com/MUCHATX未來市_形象1_1024X768.jpg",
+   "hours": "",
+   "price": "",
+   "description": "Be you with Muchat. MUCHAT用手作溫度，將每個獨立而美好的部分融入生活的時刻，從布料、金屬配件、圖騰形狀等，精選大膽簡約的設計元素，將經典與流行完美結合，重新定義全新風格，創作關於MUCHAT輕復古小時髦的帽款與配件，讓每個單品都有自己的聲音，我們希望超越大家對穿搭的期待，展現迷人驚艷的自我風格…"
+  },
+  "https://www.huashan1914.com/exhibition/未來市 X  酷比人Cubebot": {
+   "image": "https://files.huashan1914.com/酷比人Ｘ未來式1024x768.jpg",
+   "hours": "",
+   "price": "",
+   "description": "一個方塊，可以變成多少種模樣？ 來自美國的 Cubebot 酷比人，以山毛櫸木與彈性繩巧妙結合，從立方體變身為能自由擺出各種姿勢的木製機器人。 伸展、坐下、揮揮手，每一個姿勢，都能展現不同的個性；再動動腦，挑戰將它收回方塊。 兼具木質溫度與設計巧思，酷比人既能拿在手中把玩，也能擺在書桌、床頭或層架，為日常增添一點趣味。…"
+  },
+  "https://www.huashan1914.com/exhibition/家扶基金會家庭寄養安置服務45週年特展": {
+   "image": "https://files.huashan1914.com/家扶_45_週年寄養安置服務特展_推廣文宣1920x1080.jpg",
+   "hours": "",
+   "price": "免費入場",
+   "description": "家扶寄養45週年特展《REST 家的休止符》 我們總以為「家」像是一首熟悉的旋律，自然地順著節拍演奏下去。直到某天，旋律在失序與變調中突然停下，有些孩子不得不暫時離開原本的家… 這些停頓讓人感到不知所措，卻忘了在樂譜上「休止符」也是樂章的一部分 休止符不是結束，而是在停頓裡，重新找回呼吸的節奏，等待下一段旋律的到來 而…"
+  },
+  "https://www.huashan1914.com/exhibition/2026 GAMFORCE": {
+   "image": "https://files.huashan1914.com/GF2026_華山banner_1920x1080.jpg",
+   "hours": "",
+   "price": "免費入場",
+   "description": "2026 GAMFORCE 電競嘉年華 登場!! 秉持「打造聚會 創造機會」的活動精神，以電腦為出發點創造無限可能的電競嘉年華展會！今年帶來更多AI應用挑戰、打造專屬電競房、多款遊戲體驗、攤位限定活動都在 2026 GAMFORCE。 全台最大的電腦連鎖通路──原價屋 不論是尋找最新產品還是升級電腦設備，原價屋攤位能滿…"
+  },
+  "https://www.huashan1914.com/exhibition/Garmin Playground": {
+   "image": "https://files.huashan1914.com/1200(W) x 800(H) _0.jpg",
+   "hours": "",
+   "price": "",
+   "description": "《Garmin Playground 運動生活遊樂場》12/12–12/13 華山登場！ 立刻報名體驗，跟著 Garmin 一起 Play Harder 認真玩！ 華山中4B館 將變身期間限定 《Garmin Playground 運動生活遊樂場》 ，集結 七大免費互動體驗 × 九大跨界主題課程 ，從日常健康、城市路跑…"
+  },
+  "https://www.huashan1914.com/exhibition/Uber East 十週年": {
+   "image": "https://files.huashan1914.com/螢幕擷取畫面 2026-12-09 104402.png",
+   "hours": "",
+   "price": "",
+   "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…"
+  },
+  "https://www.huashan1914.com/exhibition/人生一定要做的一件好事   青年公益實踐計畫 × 國際青年永續年會": {
+   "image": "https://files.huashan1914.com/1600_700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "【🔆人生一定要做的一件好事】 年度最具影響力的青年公益行動盛會，熱烈開放報名！ 每個人心中，都有一件想親自實踐的好事！ 今年，「青年公益實踐計畫」與「 國際青年永續年會」再度攜手，以「人生一定要做的一 件好事」為主題，邀請青年行動者與永續實踐者，分享如何將關懷化為行動，讓改變持續 發生。🫶 📢四大亮點，一起解鎖好…"
+  },
+  "https://www.huashan1914.com/umaytheater/performance/方寸之間": {
+   "image": "https://files.huashan1914.com/1920x1080_4.jpg",
+   "hours": "",
+   "price": "",
+   "description": "方寸之間 Fragments of Sound 踢踏 X 電聲 X 影像——以聲響與影像勾勒生命的旅程 在聲音與靜默之間，我們聽見了什麼？ 《方寸之間》是一場結合踢踏舞、街舞身體語彙、電子聲響、影像與詩性文本的跨領域創作。 作品以「聲音的碎片」為核心，從身體的律動、聲響的生成與影像的流動出發，探索記憶、情感、生命延續與…"
+  },
+  "https://www.huashan1914.com/exhibition/淡水河流域共創": {
+   "image": "https://files.huashan1914.com/960x540px_華山文旅學_淡水河流域共創.jpg",
+   "hours": "",
+   "price": "免費",
+   "description": "華山文旅學-淡水河流域共創"
+  },
+  "https://www.huashan1914.com/umaytheater/performance/【華山論戲】戲夢三十年，國光正青春": {
+   "image": "https://files.huashan1914.com/華山論戲講座_1200Wx800H px.jpg",
+   "hours": "",
+   "price": "",
+   "description": "給下一輪京崑盛世的備忘錄 三十年，對一個劇團而言，是一段歷史的累積，也是下一個世代的起點。 傳統戲曲是高度依賴「人傳人」的藝術，因此國光的人才梯隊，不只是「發掘培育」，更是一場關於世代交替、教習傳演的長期工程。不只演員如此，前臺、編導、音樂、舞臺技術、節目製作與行銷等環節，皆需要有人接棒、有人傳承，才能讓一個劇團持續運…"
   }
  }
 }
