@@ -183,43 +183,123 @@ def from_culture():
 
 
 # ---------------- 觀光署 ----------------
+TOURISM_DATASET_API = "https://data.gov.tw/api/v2/rest/dataset/7778"
+TOURISM_CANDIDATES = [
+    "https://media.taiwan.net.tw/XMLReleaseALL_public/Activity_C_f.json",
+    "https://media.taiwan.net.tw/XMLReleaseALL_public/activity_C_f.json",
+]
+
+
+def tourism_urls():
+    """從政府資料開放平台查出目前的 JSON 下載網址。"""
+    urls = []
+    try:
+        meta = fetch_json(TOURISM_DATASET_API, tries=2)
+        res = (meta.get("result") or meta) if isinstance(meta, dict) else {}
+        for d in res.get("distribution") or []:
+            u = d.get("resourceDownloadUrl") or d.get("downloadURL") or ""
+            fmt = (d.get("resourceFormat") or d.get("format") or "").upper()
+            if u and ("JSON" in fmt or u.lower().endswith(".json")):
+                urls.append(u)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 查詢資料集網址失敗：{e}", file=sys.stderr)
+    return urls + [u for u in TOURISM_CANDIDATES if u not in urls]
+
+
+def find_records(data):
+    """在任意巢狀 JSON 裡找出活動清單。"""
+    if isinstance(data, list):
+        if data and isinstance(data[0], dict) and any(k in data[0] for k in ("EventName", "Name")):
+            return data
+        for x in data:
+            r = find_records(x)
+            if r:
+                return r
+    elif isinstance(data, dict):
+        for v in data.values():
+            r = find_records(v)
+            if r:
+                return r
+    return []
+
+
+def first(v, *keys):
+    """取第一個非空值；支援 list / dict 巢狀。"""
+    if isinstance(v, list):
+        for x in v:
+            r = first(x, *keys)
+            if r:
+                return r
+        return ""
+    if isinstance(v, dict):
+        for k in keys:
+            r = v.get(k)
+            if isinstance(r, (dict, list)):
+                r = first(r, *keys)
+            if r:
+                return r
+        return ""
+    return v or ""
+
+
 def from_tourism():
     print("觀光署 觀光活動…")
-    data = fetch_json(TOURISM_URL)
-    infos = []
-    if isinstance(data, dict):
-        head = data.get("XML_Head") or data
-        infos = ((head.get("Infos") or {}).get("Info")) or head.get("Info") or []
-    elif isinstance(data, list):
-        infos = data
+    data, last = None, None
+    for url in tourism_urls():
+        try:
+            data = fetch_json(url, tries=2)
+            print(f"  使用 {url}")
+            break
+        except Exception as e:  # noqa: BLE001
+            last = e
+    if data is None:
+        raise RuntimeError(f"所有網址都失敗：{last}")
     out = []
-    for ev in infos:
-        title = clean_text(ev.get("Name"), 120)
+    recs = find_records(data)
+    print(f"  原始筆數 {len(recs)}；欄位：{list(recs[0].keys())[:25] if recs else '無'}")
+    for ev in recs:
+        title = clean_text(ev.get("EventName") or ev.get("Name"), 120)
         if not title:
             continue
-        start = parse_date(ev.get("Start"))
-        end = parse_date(ev.get("End")) or start
+        s_raw = ev.get("StartDateTime") or ev.get("Start")
+        e_raw = ev.get("EndDateTime") or ev.get("End")
+        start = parse_date(s_raw)
+        end = parse_date(e_raw) or start
         if not keep(start, end):
             continue
-        city = find_city(ev.get("Region"), ev.get("Add"), ev.get("Location"))
+        addr_obj = ev.get("PostalAddress") or {}
+        if isinstance(addr_obj, dict):
+            addr = "".join(str(addr_obj.get(k) or "") for k in ("City", "Town", "StreetAddress"))
+            addr_city = addr_obj.get("City") or ""
+        else:
+            addr, addr_city = str(addr_obj), ""
+        addr = addr or ev.get("Add") or ""
+        located = ev.get("LocatedCities")
+        located = " ".join(located) if isinstance(located, list) else str(located or "")
+        city = find_city(addr_city, located, ev.get("Region"), addr, ev.get("Location"))
         if not city:
             continue
         desc = clean_text(ev.get("Description"))
-        t = parse_time(ev.get("Start"))
-        t2 = parse_time(ev.get("End"))
+        classes = ev.get("EventClasses") or [ev.get("Class1"), ev.get("Class2")]
+        image = first(ev.get("Images"), "URL", "Url", "url") or ev.get("Picture1") or ev.get("Picture2") or ""
+        fee = ev.get("FeeInfo") or ev.get("Charge") or ""
+        if ev.get("IsAccessibleForFree") in (True, "true", "True", 1, "1") and not fee:
+            fee = "免費"
+        venue = ev.get("Location") or ""
+        t, t2 = parse_time(s_raw), parse_time(e_raw)
         out.append({
-            "id": "t-" + str(ev.get("Id") or uid(title, start)),
+            "id": "t-" + str(ev.get("EventID") or ev.get("Id") or uid(title, start)),
             "title": title,
-            "tags": make_tags("", title, desc, ev.get("Class1"), ev.get("Class2")) or ["節慶"],
-            "image": ev.get("Picture1") or ev.get("Picture2") or "",
+            "tags": make_tags("", title, desc, json.dumps(classes, ensure_ascii=False)) or ["節慶"],
+            "image": image if isinstance(image, str) else "",
             "startDate": start.isoformat() if start else "",
             "endDate": end.isoformat() if end else "",
             "time": f"{t}–{t2}" if t and t2 and t != t2 else t,
-            "venue": clean_text(ev.get("Location"), 60),
-            "address": clean_text(ev.get("Add"), 80),
+            "venue": clean_text(venue if isinstance(venue, str) else "", 60),
+            "address": clean_text(addr, 80),
             "city": city,
-            "price": clean_text(ev.get("Charge"), 60),
-            "link": ev.get("Website") or "",
+            "price": clean_text(fee if isinstance(fee, str) else "", 60),
+            "link": first(ev.get("WebsiteURL"), "URL") or ev.get("Website") or "",
             "description": desc,
             "source": "觀光署",
         })
