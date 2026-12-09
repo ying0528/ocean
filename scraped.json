@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T18:35+08:00",
- "count": 51,
+ "updatedAt": "2026-12-09T18:38+08:00",
+ "count": 73,
  "sources": {
-  "華山文創園區": 12,
+  "華山文創園區": 34,
   "松山文創園區": 16,
   "南港展覽館": 2,
   "台北世貿": 16,
@@ -69,6 +69,79 @@
    "source": "songshan"
   },
   {
+   "id": "huashan-0c44f64d6a09",
+   "title": "李亭香",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/S__90046467_26072515373489831.jpg",
+   "startDate": "2026-07-28",
+   "endDate": "2027-05-31",
+   "hours": "",
+   "venue": "華山文創園區 芳釀所",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/event-李亭香",
+   "description": "大稻埕百年餅店「李亭香」 7/28 正式進駐華山芳釀所 在台北大稻埕，有一陣飄散了百年的餅香，那是創立於 1895 年的「李亭香」。 當年在迪化街的李家亭仔腳下，總是傳出陣陣誘人的香氣，這份深植人心的溫暖美味，因而得名「李亭香」。 走過清代、日治到現代的百年時光，我們將古法秘方與現代美學完美交融，無論是象徵平安與福氣的…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-081e2a477d08",
+   "title": "大春煉皂 華山限定特展",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/Dachun_1080px_1.jpg",
+   "startDate": "2026-09-07",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "華山文創園區 芳釀所",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/event-大春煉皂華山限定特展",
+   "description": "1923 年，日本人井上權七與李水土及其他5人共同於大稻埕創立「台灣石鹼合資會社」。當時日本人將清潔的概念引進台灣，旗下品牌「大春石鹼」以生活必需品為主要發展方向。日本人離台之後，李水土阿公全權承接了自日本師傅習得的製皂技術，秉持「與土地共生」的理念持續經營。時至今日，大春的肥皂依然為台灣人承載著歷久不褪的時代香氣與記…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-2fd56909ea8d",
+   "title": "波鳥",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/bobirdpromo_%E5%B7%A5%E4%BD%9C%E5%8D%80%E5%9F%9F%201%20%E8%A4%87%E6%9C%AC%20(1)%20(1)%20(1).png",
+   "startDate": "2026-10-01",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "華山文創園區 芳釀所",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/波鳥",
+   "description": "努力孵蛋、孕育創作。在鳥蛋跟石頭之間，永遠選擇站在鳥蛋這邊。 / 波鳥以自然生態為題，形塑肌理。將日常觀察，轉譯為面貌萬千的飾品。很珍貴，也 很靠近生活。",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-4f39c1a20454",
+   "title": "幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1600x700.jpg",
+   "startDate": "2026-10-09",
+   "endDate": "2026-12-20",
+   "hours": "",
+   "venue": "華山文創園區 東3A館 / 藝術西街",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
+   "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。",
+   "source": "huashan"
+  },
+  {
    "id": "huashan-7f0fe3ef5279",
    "title": "醲蒸餾所",
    "type": "展覽",
@@ -105,6 +178,24 @@
    "source": "songshan"
   },
   {
+   "id": "huashan-10033f973c79",
+   "title": "《風景正在發生 Landscapes in the Making 》 台灣藝術家五人聯展A Group Exhibition of Five Taiwanese Artists",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A2%A8%E6%99%AF%E6%AD%A3%E5%9C%A8%E7%99%BC%E7%94%9F_%E8%8F%AF%E5%B1%B1_1080x800%20(3).jpg",
+   "startDate": "2026-10-21",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "華山文創園區 西7-2館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/多納藝術",
+   "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子。 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…",
+   "source": "huashan"
+  },
+  {
    "id": "songshan-91816da783be",
    "title": "咒術迴戰 快閃店",
    "type": "快閃店",
@@ -139,6 +230,60 @@
    "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6164",
    "description": "",
    "source": "ntsec"
+  },
+  {
+   "id": "huashan-9e463e0ddd5f",
+   "title": "Mr.Donothing in 華山 1914",
+   "type": "展覽",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
+   "startDate": "2026-10-30",
+   "endDate": "2027-01-05",
+   "hours": "",
+   "venue": "華山文創園區 中3B 1F 玻璃屋",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/MrDonothingin華山1914",
+   "description": "MrDonothing in 華山 1914",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-2975981948c7",
+   "title": "《看不見的刻度》10/30 深刻登場，揭開工藝背後無形的時間重量",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA-1920x1080px.png",
+   "startDate": "2026-10-30",
+   "endDate": "2027-01-12",
+   "hours": "",
+   "venue": "華山文創園區 芳釀所",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/看不見的刻度展",
+   "description": "當我們為一件工藝品、一件獨立設計服飾或一場展演駐足時，目光往往停留在它最終呈現的完美姿態。然而，那些支撐著美學誕生的無數個日夜、反覆推敲的廢棄草稿、雙手留下的繭，以及沉澱於器物中的文化底蘊，究竟該如何被標價、被看見？ 華山1914文化創意園區將於 10月30日至明年1月12日 ，結合芳釀所展售空間，推出視覺展覽——《看…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-f85729a2c303",
+   "title": "雪系町期間限定快閃店",
+   "type": "快閃店",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%9C%96%E7%89%871.png",
+   "startDate": "2026-10-30",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "華山文創園區 小確幸前廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/雪系町期間限定快閃店",
+   "description": "在只有春冬兩季的雪國小町 每㇐顆生甜甜圈， 都來自雪國小町的手作日常， 手工細細揉出雪般柔軟、輕盈，且富含層次的生甜甜圈。 甜香緩緩升起，是時間靜靜流動的證明， 也是它為日常注入溫柔魔法的方式。 如今，這份療癒將被延續，每顆圈圈背後有著.... ㇐句藏在心裡的話， ㇐種你想保留的小確幸， ㇐場走進故事與風格的五感之旅。…",
+   "source": "huashan"
   },
   {
    "id": "cksmh-c5bdf39cfb33",
@@ -393,6 +538,24 @@
    "source": "cksmh"
   },
   {
+   "id": "huashan-25710c7c2603",
+   "title": "DOGA",
+   "type": "快閃店",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%BB%A3%E5%91%8A%E9%80%9A%E7%94%A81920x1080.jpg",
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-12",
+   "hours": "",
+   "venue": "華山文創園區 芳釀所",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/DOGA",
+   "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…",
+   "source": "huashan"
+  },
+  {
    "id": "huashan-ba29cc6ebcbe",
    "title": "家扶基金會家庭寄養安置服務45週年特展",
    "type": "市集&活動",
@@ -500,6 +663,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa",
    "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-3746fbc134dc",
+   "title": "HOUSE CATS CLUB in Taiwan",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/W1600xH700%20.jpg",
+   "startDate": "2026-12-11",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "華山文創園區 中4B館 米酒作業場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/小器生活華山店",
+   "description": "「HOUSE CATS CLUB」是東京生活選物店「Orné de Feuilles」旗下品牌「Orneko」與插畫家 HONGAMA 攜手推出的企劃，以家貓們的日常生活為靈感，描繪牠們不為人知的趣味故事。 企劃以 5 隻個性鮮明的家貓為主角，透過充滿幽默感的插畫與生活情境，呈現貓咪們獨特的性格與魅力，打造一個家貓們偷…",
+   "source": "huashan"
   },
   {
    "id": "songshan-f16a8f03281a",
@@ -664,6 +845,24 @@
    "source": "twtc"
   },
   {
+   "id": "huashan-e1d3325d1b5a",
+   "title": "GOOD OLD DAYS 生活選物 聯名好物 快閃",
+   "type": "聯名",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GODS_1600x700.jpg",
+   "startDate": "2026-12-16",
+   "endDate": "2027-02-15",
+   "hours": "",
+   "venue": "華山文創園區 中4E館 配電室",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/goodolddays",
+   "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。",
+   "source": "huashan"
+  },
+  {
    "id": "cksmh-e85b0a3e10c3",
    "title": "鳩安居歲月-張克齊藝術回顧展",
    "type": "展覽",
@@ -773,6 +972,24 @@
    "source": "twtc"
   },
   {
+   "id": "huashan-74fc4baa336f",
+   "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
+   "startDate": "2026-12-17",
+   "endDate": "2027-01-31",
+   "hours": "11:00~19:00",
+   "venue": "華山文創園區 中7A館 維修工場",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+   "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…",
+   "source": "huashan"
+  },
+  {
    "id": "twtc-6837231a0aef",
    "title": "2026台北金融科技展",
    "type": "市集&活動",
@@ -789,6 +1006,24 @@
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28255",
    "description": "",
    "source": "twtc"
+  },
+  {
+   "id": "huashan-fc24896207b4",
+   "title": "San-X Universe Happiness to You",
+   "type": "展覽",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "hours": "",
+   "venue": "華山文創園區 中7B館 維修工場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+   "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…",
+   "source": "huashan"
   },
   {
    "id": "songshan-757b9d2c261d",
@@ -845,6 +1080,100 @@
    "source": "twtc"
   },
   {
+   "id": "huashan-1115a873666f",
+   "title": "LINE Rangers 銀河特派任務－多慧應援作戰",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/web_1_banner1600x700.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "",
+   "venue": "華山文創園區 華山劇場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/LINE Rangers",
+   "description": "✨ 李多慧 12/19（六）現身華山！一起展開銀河應援任務！ 🚀 人氣啦啦隊女神李多慧即將現身華山劇場，與粉絲近距離互動！💖 《LINE Rangers 銀河特攻隊》將於 12/19（六）–12/20（日）在華山劇場舉辦「銀河特派任務－多慧應援作戰」，邀請大家一起加入銀河冒險！ 🌟 活動精彩亮點 💃 李多慧限定…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-fff3528d9b81",
+   "title": "散步遊者市集 新歲與歡慶",
+   "type": "市集&活動",
+   "tags": [
+    "音樂",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85_banner-1920x1080.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "",
+   "venue": "華山文創園區 中三前廣場 / 忠孝三角",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶 ",
+   "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-eeac731033f7",
+   "title": "死亡筆記本【正義的對決】沉浸體驗展",
+   "type": "市集&活動",
+   "tags": [
+    "動漫",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2027-04-06",
+   "hours": "展區 11:00 - 19:00（18:00 停止售票及進場）",
+   "venue": "華山文創園區 西1館 第二乾餾場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展",
+   "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-dd0edd7b71bb",
+   "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+   "type": "快閃店",
+   "tags": [
+    "動漫",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96-1920x1080.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2027-04-06",
+   "hours": "展區 11:00 - 19:00（18:00 停止售票及進場）",
+   "venue": "華山文創園區 中4B館 米酒作業場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+   "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-74302300da1a",
+   "title": "《與幾米頭碰頭》全境式沉浸互動展",
+   "type": "市集&活動",
+   "tags": [
+    "熱門IP",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%B9%BE%E7%B1%B3%E6%B2%89%E6%B5%B8%E5%B1%95_%E5%AE%98%E7%B6%B2banner%20%E8%88%87%E6%B4%BB%E5%8B%95%E5%85%A7%E9%A0%81%E4%B8%BB%E5%9C%96_1600%20x%20700.jpg",
+   "startDate": "2026-12-24",
+   "endDate": "2027-02-14",
+   "hours": "",
+   "venue": "華山文創園區 東3A館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
+   "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…",
+   "source": "huashan"
+  },
+  {
    "id": "songshan-3416f56b92d5",
    "title": "TPAF 台灣耳機文化節 2026 台北展",
    "type": "市集&活動",
@@ -861,6 +1190,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
    "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-55c9076f072d",
+   "title": "國家地理影像方舟20週年特展",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/PhotoArk_%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
+   "startDate": "2026-12-25",
+   "endDate": "2027-04-06",
+   "hours": "",
+   "venue": "華山文創園區 東2C館 / 東2D館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/國家地理影像方舟20週年特展",
+   "description": "國家地理影像方舟20周年特展｜即將登台！ 如果有一天，世界上再也看不見你熟悉的動物， 我們還能為牠們留下什麼？ 20 年來，國家地理攝影師 Joel Sartore 透過鏡頭，為無數珍稀物種留下珍貴影像，記錄牠們獨一無二的生命故事。 這一次，「國家地理影像方舟20周年特展」即將首度登台！ 走進鏡頭，凝視生命。 從微小的…",
+   "source": "huashan"
   },
   {
    "id": "songshan-ba29b228113e",
@@ -915,6 +1262,61 @@
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=30570",
    "description": "",
    "source": "twtc"
+  },
+  {
+   "id": "huashan-c45ad8fbffae",
+   "title": "膽大黨 Animation Works展",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
+   "startDate": "2026-12-25",
+   "endDate": "2027-04-06",
+   "hours": "每日10:00-18:00 (17:30停止售票入場)",
+   "venue": "華山文創園區 東2A館 / 東2B館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/DAN DA DAN",
+   "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-f28e6324d368",
+   "title": "小屏風兒童戲劇節",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/(%E5%B0%8F%E6%AA%94)IG%201080x1350%20_150dpi_%201125.2026.jpg",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-26",
+   "hours": "",
+   "venue": "華山文創園區 中3館2樓拱廳",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/umaytheater/performance/ 小屏風兒童戲劇節 ",
+   "description": "今年冬天，最不能錯過的兒童戲劇派對來啦！ 12月26日請帶著您家的寶貝一起走進華山拱廳，跟著小屏風的孩子們一起看戲、玩戲、大玩想像力！ 這一天，我們不只要讓孩子看見戲劇的魅力，更要邀請每個大朋友、小朋友親自走進戲劇的世界！ 🎭 七場精彩戲劇演出 🎨 四大戲劇遊戲互動體驗 🎉 滿滿的歡笑、驚喜與感動！ 最重要的是活…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-a341af2c67d2",
+   "title": "貓樂園市集 | 2026第三屆冬日祈福市集",
+   "type": "市集&活動",
+   "tags": [
+    "熱門IP",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA_%E8%8F%AF%E5%B1%B1%E5%AE%98%E7%B6%B2_1920x1080.jpg",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "華山文創園區 中三前廣場 / 忠孝三角",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
+   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
+   "source": "huashan"
   },
   {
    "id": "tainex-a7c1e2577757",
@@ -1242,6 +1644,138 @@
    "hours": "",
    "price": "",
    "description": "給下一輪京崑盛世的備忘錄 三十年，對一個劇團而言，是一段歷史的累積，也是下一個世代的起點。 傳統戲曲是高度依賴「人傳人」的藝術，因此國光的人才梯隊，不只是「發掘培育」，更是一場關於世代交替、教習傳演的長期工程。不只演員如此，前臺、編導、音樂、舞臺技術、節目製作與行銷等環節，皆需要有人接棒、有人傳承，才能讓一個劇團持續運…"
+  },
+  "https://www.huashan1914.com/exhibition/event-李亭香": {
+   "image": "https://files.huashan1914.com/S__90046467_26072515373489831.jpg",
+   "hours": "",
+   "price": "",
+   "description": "大稻埕百年餅店「李亭香」 7/28 正式進駐華山芳釀所 在台北大稻埕，有一陣飄散了百年的餅香，那是創立於 1895 年的「李亭香」。 當年在迪化街的李家亭仔腳下，總是傳出陣陣誘人的香氣，這份深植人心的溫暖美味，因而得名「李亭香」。 走過清代、日治到現代的百年時光，我們將古法秘方與現代美學完美交融，無論是象徵平安與福氣的…"
+  },
+  "https://www.huashan1914.com/exhibition/event-大春煉皂華山限定特展": {
+   "image": "https://files.huashan1914.com/Dachun_1080px_1.jpg",
+   "hours": "",
+   "price": "",
+   "description": "1923 年，日本人井上權七與李水土及其他5人共同於大稻埕創立「台灣石鹼合資會社」。當時日本人將清潔的概念引進台灣，旗下品牌「大春石鹼」以生活必需品為主要發展方向。日本人離台之後，李水土阿公全權承接了自日本師傅習得的製皂技術，秉持「與土地共生」的理念持續經營。時至今日，大春的肥皂依然為台灣人承載著歷久不褪的時代香氣與記…"
+  },
+  "https://www.huashan1914.com/exhibition/波鳥": {
+   "image": "https://files.huashan1914.com/bobirdpromo_工作區域 1 複本 (1) (1) (1).png",
+   "hours": "",
+   "price": "",
+   "description": "努力孵蛋、孕育創作。在鳥蛋跟石頭之間，永遠選擇站在鳥蛋這邊。 / 波鳥以自然生態為題，形塑肌理。將日常觀察，轉譯為面貌萬千的飾品。很珍貴，也 很靠近生活。"
+  },
+  "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場": {
+   "image": "https://files.huashan1914.com/1920x1080_2.jpg",
+   "hours": "",
+   "price": "",
+   "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。"
+  },
+  "https://www.huashan1914.com/exhibition/多納藝術": {
+   "image": "https://files.huashan1914.com/風景正在發生_華山_1080x800 (2).jpg",
+   "hours": "",
+   "price": "",
+   "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子。 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…"
+  },
+  "https://www.huashan1914.com/exhibition/MrDonothingin華山1914": {
+   "image": "https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
+   "hours": "",
+   "price": "",
+   "description": "MrDonothing in 華山 1914"
+  },
+  "https://www.huashan1914.com/exhibition/看不見的刻度展": {
+   "image": "https://files.huashan1914.com/主視覺-1600x700px.png",
+   "hours": "",
+   "price": "",
+   "description": "當我們為一件工藝品、一件獨立設計服飾或一場展演駐足時，目光往往停留在它最終呈現的完美姿態。然而，那些支撐著美學誕生的無數個日夜、反覆推敲的廢棄草稿、雙手留下的繭，以及沉澱於器物中的文化底蘊，究竟該如何被標價、被看見？ 華山1914文化創意園區將於 10月30日至明年1月12日 ，結合芳釀所展售空間，推出視覺展覽——《看…"
+  },
+  "https://www.huashan1914.com/exhibition/雪系町期間限定快閃店": {
+   "image": "https://files.huashan1914.com/圖片1.png",
+   "hours": "",
+   "price": "",
+   "description": "在只有春冬兩季的雪國小町 每㇐顆生甜甜圈， 都來自雪國小町的手作日常， 手工細細揉出雪般柔軟、輕盈，且富含層次的生甜甜圈。 甜香緩緩升起，是時間靜靜流動的證明， 也是它為日常注入溫柔魔法的方式。 如今，這份療癒將被延續，每顆圈圈背後有著.... ㇐句藏在心裡的話， ㇐種你想保留的小確幸， ㇐場走進故事與風格的五感之旅。…"
+  },
+  "https://www.huashan1914.com/exhibition/DOGA": {
+   "image": "https://files.huashan1914.com/廣告通用1200x1200.jpg",
+   "hours": "",
+   "price": "",
+   "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…"
+  },
+  "https://www.huashan1914.com/exhibition/小器生活華山店": {
+   "image": "https://files.huashan1914.com/W1600xH700 .jpg",
+   "hours": "",
+   "price": "",
+   "description": "「HOUSE CATS CLUB」是東京生活選物店「Orné de Feuilles」旗下品牌「Orneko」與插畫家 HONGAMA 攜手推出的企劃，以家貓們的日常生活為靈感，描繪牠們不為人知的趣味故事。 企劃以 5 隻個性鮮明的家貓為主角，透過充滿幽默感的插畫與生活情境，呈現貓咪們獨特的性格與魅力，打造一個家貓們偷…"
+  },
+  "https://www.huashan1914.com/exhibition/goodolddays": {
+   "image": "https://files.huashan1914.com/GODS_1600x700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。"
+  },
+  "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所": {
+   "image": "https://files.huashan1914.com/館宣_1600-700_1.jpg",
+   "hours": "11:00~19:00",
+   "price": "免費入場",
+   "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
+  },
+  "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You": {
+   "image": "https://files.huashan1914.com/華山廣宣_1600x700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
+  },
+  "https://www.huashan1914.com/exhibition/LINE Rangers": {
+   "image": "https://files.huashan1914.com/IG_01.png",
+   "hours": "",
+   "price": "",
+   "description": "✨ 李多慧 12/19（六）現身華山！一起展開銀河應援任務！ 🚀 人氣啦啦隊女神李多慧即將現身華山劇場，與粉絲近距離互動！💖 《LINE Rangers 銀河特攻隊》將於 12/19（六）–12/20（日）在華山劇場舉辦「銀河特派任務－多慧應援作戰」，邀請大家一起加入銀河冒險！ 🌟 活動精彩亮點 💃 李多慧限定…"
+  },
+  "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶 ": {
+   "image": "https://files.huashan1914.com/散步遊者_banner-1920x1080.jpg",
+   "hours": "",
+   "price": "",
+   "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…"
+  },
+  "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展": {
+   "image": "https://files.huashan1914.com/【P01】官網Banner與活動內頁主圖_1600x700.jpg",
+   "hours": "展區 11:00 - 19:00（18:00 停止售票及進場）",
+   "price": "",
+   "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…"
+  },
+  "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展": {
+   "image": "https://files.huashan1914.com/【P01】華山宣傳圖_官網Banner-活動內頁主圖-1600x700_1.jpg",
+   "hours": "展區 11:00 - 19:00（18:00 停止售票及進場）",
+   "price": "",
+   "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…"
+  },
+  "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展": {
+   "image": "https://files.huashan1914.com/幾米沉浸展_官網banner 與活動內頁主圖_1600 x 700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…"
+  },
+  "https://www.huashan1914.com/exhibition/國家地理影像方舟20週年特展": {
+   "image": "https://files.huashan1914.com/PhotoArk_華山_1600x700.jpg",
+   "hours": "",
+   "price": "",
+   "description": "國家地理影像方舟20周年特展｜即將登台！ 如果有一天，世界上再也看不見你熟悉的動物， 我們還能為牠們留下什麼？ 20 年來，國家地理攝影師 Joel Sartore 透過鏡頭，為無數珍稀物種留下珍貴影像，記錄牠們獨一無二的生命故事。 這一次，「國家地理影像方舟20周年特展」即將首度登台！ 走進鏡頭，凝視生命。 從微小的…"
+  },
+  "https://www.huashan1914.com/exhibition/DAN DA DAN": {
+   "image": "https://files.huashan1914.com/DANDADAN_1080X1080.jpg",
+   "hours": "每日10:00-18:00 (17:30停止售票入場)",
+   "price": "",
+   "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
+  },
+  "https://www.huashan1914.com/umaytheater/performance/ 小屏風兒童戲劇節 ": {
+   "image": "https://files.huashan1914.com/(小檔)1920x1080 _150dpi_1125.2026.jpg",
+   "hours": "",
+   "price": "免費入場",
+   "description": "今年冬天，最不能錯過的兒童戲劇派對來啦！ 12月26日請帶著您家的寶貝一起走進華山拱廳，跟著小屏風的孩子們一起看戲、玩戲、大玩想像力！ 這一天，我們不只要讓孩子看見戲劇的魅力，更要邀請每個大朋友、小朋友親自走進戲劇的世界！ 🎭 七場精彩戲劇演出 🎨 四大戲劇遊戲互動體驗 🎉 滿滿的歡笑、驚喜與感動！ 最重要的是活…"
+  },
+  "https://www.huashan1914.com/exhibition/ 貓樂園市集": {
+   "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
+   "hours": "",
+   "price": "",
+   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
   }
  }
 }
