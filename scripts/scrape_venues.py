@@ -230,9 +230,18 @@ def img_of(el, base):
 # ---------------- 各場館 ----------------
 def huashan():
     out, seen = [], set()
-    for page in range(1, 6):
-        url = "https://www.huashan1914.com/w/huashan1914/exhibition" + (f"?page={page}" if page > 1 else "")
+    first = "https://www.huashan1914.com/w/huashan1914/exhibition"
+    queue, visited = [first], set()
+    while queue and len(visited) < 8:
+        url = queue.pop(0)
+        if url in visited:
+            continue
+        visited.add(url)
         sp = soup(url)
+        for pa in sp.find_all("a", href=re.compile(r"[?&]page=\d+")):
+            pu = urllib.parse.urljoin(url, pa["href"])
+            if "exhibition" in pu and pu not in visited and pu not in queue:
+                queue.append(pu)
         new = 0
         for a in sp.find_all("a", href=True):
             href = urllib.parse.urljoin(url, a["href"])
@@ -260,8 +269,6 @@ def huashan():
                       image=img_of(card, url))
             if ev:
                 out.append(ev)
-        if not new:
-            break
     return out
 
 
