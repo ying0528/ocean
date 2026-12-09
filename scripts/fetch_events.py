@@ -303,7 +303,7 @@ def from_tourism():
             "image": image if isinstance(image, str) else "",
             "startDate": start.isoformat() if start else "",
             "endDate": end.isoformat() if end else "",
-            "time": f"{t}–{t2}" if t and t2 and t != t2 else t,
+            "time": f"{t}–{t2}" if t and t2 and t2 > t and t2 != "23:59" else t,
             "venue": clean_text(venue if isinstance(venue, str) else "", 60),
             "address": clean_text(addr, 80),
             "city": city,

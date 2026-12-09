@@ -89,8 +89,9 @@
         <option value="30">30 天內</option>
       </select>
       <select id="sort" aria-label="排序">
-        <option value="start">依開始日期</option>
+        <option value="soon">近期優先</option>
         <option value="end">快結束的優先</option>
+        <option value="new">最新開始</option>
       </select>
     </div>
     <div class="row" id="tagRow"><label>類型</label></div>
@@ -198,8 +199,12 @@ function filtered(){
     }
     return true;
   });
-  const key = $("#sort").value === "end" ? "endDate" : "startDate";
-  list.sort((a,b) => (a[key]||"9999").localeCompare(b[key]||"9999"));
+  const mode = $("#sort").value, ts = t0.toISOString().slice(0,10);
+  const eff = e => { const sd = e.startDate || e.endDate || "9999"; return sd < ts ? ts : sd; };
+  if(mode === "end") list.sort((a,b) => (a.endDate||"9999").localeCompare(b.endDate||"9999"));
+  else if(mode === "new") list.sort((a,b) => (b.startDate||"").localeCompare(a.startDate||""));
+  // 近期優先：今天/即將開始的在前；同一天內，短期活動優先（長期展覽排後面）
+  else list.sort((a,b) => eff(a).localeCompare(eff(b)) || (a.endDate||"9999").localeCompare(b.endDate||"9999"));
   return list;
 }
 
