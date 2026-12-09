@@ -26,6 +26,7 @@ TODAY = datetime.now(TW).date()
 HORIZON = TODAY + timedelta(days=150)
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "scraped.json"
+CACHE_VERSION = 2  # 改了內頁解析規則就 +1，讓快取重抓
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -154,7 +155,7 @@ TYPE_RULES = [
 TAG_RULES = [
     ("動漫", r"伊藤潤二|手塚治虫|藤子|動畫|動漫|漫畫|ACG|acg|アニメ|聲優|cosplay|COSPLAY|角川|ufotable|吉伊卡哇|ちいかわ|CHIIKAWA|chiikawa|咒術|排球少年|鬼滅|航海王|海賊王|進擊的巨人|間諜家家酒|蠟筆小新|哆啦|多啦|柯南|鏈鋸人|膽大黨|藥師少女|死亡筆記本|防風少年|東京復仇者|新世紀福音戰士|EVA|鋼彈|鋼之鍊金術師|獵人|HUNTER|家庭教師|櫻桃小丸子|美少女戰士|火影|七龍珠|JOJO|迪士尼|Disney|皮克斯|吉卜力|宮崎駿|真珠美人魚|寶可夢|Pokémon|Pokemon|POKEMON"),
     ("熱門IP", r"Hello Kitty|HELLO KITTY|Kitty|三麗鷗|Sanrio|SANRIO|San-X|拉拉熊|角落生物|史努比|Snoopy|SNOOPY|米飛兔|Miffy|幾米|LINE FRIENDS|BT21|Mr\.? ?Donothing|麵包超人|蛋黃哥|卡娜赫拉|小熊維尼|維尼|姆明|嚕嚕米|Moomin|茶小熊|反應過激的貓|史努比|波隆那|好想兔|貓貓蟲|咖波|大耳狗|酷洛米|美樂蒂|布丁狗|MAINICHIHAMUCHIMA|早午餐兄弟|路遙圓創|ANKYUNGMANDOO|IP"),
-    ("遊戲", r"遊戲|電競|GAME|Game|game|SEGA|任天堂|Nintendo|PlayStation|電玩|桌遊|GAMFORCE|Steam"),
+    ("遊戲", r"卡牌|TCG|萬代|BANDAI|遊戲|電競|GAME|Game|game|SEGA|任天堂|Nintendo|PlayStation|電玩|桌遊|GAMFORCE|Steam"),
     ("音樂", r"音樂|演唱|樂團|LIVE|Live|耳機|爵士|DJ|偶像|演奏"),
     ("藝文", r"藝術|藝文|設計|插畫|文創|書|攝影|美術|工藝|畢業展|文學|博物|劇|舞|沉浸|光影|手作|紙博|文具"),
 ]
@@ -233,6 +234,10 @@ def huashan():
         url = "https://www.huashan1914.com/w/huashan1914/exhibition" + (f"?page={page}" if page > 1 else "")
         sp = soup(url)
         new = 0
+        if page == 1:
+            hrefs = [x["href"] for x in sp.find_all("a", href=True)]
+            print(f"    [華山除錯] 標題={txt(sp.title)[:40]} 連結數={len(hrefs)} 含exhibition="
+                  f"{[h for h in hrefs if 'exhibition' in h][:6]}")
         for a in sp.find_all("a", href=True):
             href = urllib.parse.urljoin(url, a["href"])
             if not re.search(r"huashan1914\.com/(?:w/huashan1914/)?(exhibition|umaytheater/performance)/[^?]", href):
@@ -381,7 +386,11 @@ def ntsec():
         href = urllib.parse.urljoin(url, a["href"])
         if href in seen or href.rstrip("/") == url:
             continue
-        card = card_of(a, 5)
+        if not (re.search(r"detail\.aspx", href) or "ntsec.gov.tw" not in href):
+            continue
+        card = card_of(a, 4)
+        if len(card.find_all("a", href=True)) > 3:
+            continue
         t = txt(card)
         # 跳過「發布日期」，找展期
         m2 = re.search(r"(展期|展覽期間|展覽日期|即日起)", t)
@@ -393,7 +402,12 @@ def ntsec():
         seen.add(href)
         h = card.find(re.compile(r"^h[1-6]$"))
         title = txt(h) if h else (a.get("title") or txt(a))
-        title = re.sub(r"^\d{4}\.\d{2}\.\d{2}\s*", "", title)[:80]
+        title = re.sub(r"^\d{4}\.\d{2}\.\d{2}\s*", "", title)
+        title = re.split(r"\s*(?:展覽日期|展覽期間|展期|即日起)", title)[0]
+        half = len(title) // 2  # 標題重複兩次的情況
+        if half > 3 and title[:half].strip() == title[half:].strip():
+            title = title[:half]
+        title = title.strip()[:80]
         ev = make("ntsec", title, s, e, href, "國立臺灣科學教育館", image=img_of(card, url))
         if ev:
             out.append(ev)
@@ -466,13 +480,13 @@ def detail(link):
     if img and ("socialshare" in img or "logo" in img.lower()):
         img = ""
     body = txt(sp.find("main") or sp.body)
-    hours = re.search(r"(?:營業|開放|展覽|活動|參觀)時間\s*[:：｜|]?\s*([^。；\n]{4,40})", body)
-    price = re.search(r"(?:票價|門票|售價|入場)\s*[:：｜|]?\s*([^。；\n]{2,40})", body)
+    hours = re.search(r"(?:營業|開放|展覽|活動|參觀|展出)時間\s*[:：｜|]?\s*([^。；\n]{0,14}?\d{1,2}\s*[:：]\s*\d{2}\s*[-–~～至]\s*\d{1,2}\s*[:：]\s*\d{2}(?:\s*[（(][^）)]{0,20}[）)])?)", body)
+    price = re.search(r"(?:票價|門票|售價|入場費|費用)\s*[:：｜|]?\s*([^。；\n]{0,24}?(?:免費|NT\$?\s*\d[\d,]*|\$\s*\d[\d,]*|\d[\d,]*\s*元)(?:\s*起)?)", body)
     desc = meta(sp, "og:description", "description")
     return {
         "image": urllib.parse.urljoin(link, img) if img else "",
         "hours": hours[1].strip() if hours else "",
-        "price": price[1].strip() if price else ("免費" if re.search(r"免費(參觀|入場)", body) else ""),
+        "price": price[1].strip(" ：:|｜") if price else ("免費入場" if re.search(r"免費(參觀|入場)", body) else ""),
         "description": re.sub(r"\s+", " ", desc)[:200],
     }
 
@@ -480,7 +494,9 @@ def detail(link):
 def enrich(events):
     cache = {}
     try:
-        cache = json.loads(OUT.read_text(encoding="utf-8")).get("detailCache") or {}
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+        if old.get("cacheVersion") == CACHE_VERSION:
+            cache = old.get("detailCache") or {}
     except Exception:  # noqa: BLE001
         pass
     todo = [e for e in events if e["link"].startswith("http") and e["link"] not in cache]
@@ -541,6 +557,7 @@ def main():
         "count": len(uniq),
         "sources": report,
         "events": uniq,
+        "cacheVersion": CACHE_VERSION,
         "detailCache": cache,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"完成：共 {len(uniq)} 筆 → {OUT.name}")
