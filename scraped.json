@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:41+08:00",
+ "updatedAt": "2026-12-09T18:43+08:00",
  "count": 73,
  "sources": {
   "華山文創園區": 34,
@@ -7,11 +7,7 @@
   "南港展覽館": 2,
   "台北世貿": 16,
   "中正紀念堂": 9,
-  "科教館": 4,
-  "圓山花博": "失敗：https://www.taipei-expopark.tw/: HTTPSConnectionPool(host='www.taipei-expopark.tw', port=443): Max retries exceeded with",
-  "微風廣場": "失敗：https://www.breezecenter.com/events: 404 Client Error: Not Found for url: https://www.breeze.com.tw/events",
-  "南港LaLaport": "失敗：https://mitsui-shopping-park.com.tw/lalaport/nangang/news/: 404 Client Error: Not Found for url: https://mitsui-shopping",
-  "板橋435藝文特區": "失敗：https://435.culture.ntpc.gov.tw/: HTTPSConnectionPool(host='435.culture.ntpc.gov.tw', port=443): Max retries exceeded wi"
+  "科教館": 4
  },
  "events": [
   {
