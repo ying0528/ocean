@@ -161,10 +161,17 @@ TAG_RULES = [
 ]
 
 
+def title_type(title):
+    """只看標題判斷主分類；判斷不出來回傳 None。"""
+    return next((t for t, p in TYPE_RULES if re.search(p, title or "")), None)
+
+
 def classify(*texts, default_type="展覽"):
     blob = " ".join(t for t in texts if t)
-    typ = next((t for t, p in TYPE_RULES if re.search(p, blob)), default_type)
-    tags = [t for t, p in TAG_RULES if re.search(p, blob)]
+    typ = title_type(texts[0] if texts else "") or next(
+        (t for t, p in TYPE_RULES if re.search(p, blob)), default_type)
+    tags = [t for t, p in TAG_RULES if re.search(p, texts[0] if texts else "")] or \
+           [t for t, p in TAG_RULES if re.search(p, blob)]
     return typ, (tags or ["其他"])
 
 
@@ -522,8 +529,8 @@ def enrich(events):
         # 內頁介紹也拿來判斷分類
         if d.get("description"):
             typ, tags = classify(e["title"], d["description"], default_type=e["type"])
-            if e["type"] == "展覽" and typ != "展覽":
-                e["type"] = typ
+            if not title_type(e["title"]) and e["source"] not in ("tainex", "twtc"):
+                e["type"] = typ  # 標題看不出來，才用介紹判斷
             if e["tags"] == ["其他"]:
                 e["tags"] = tags
     links = {e["link"] for e in events}
