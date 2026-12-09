@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北部活動小雷達</title>
+<style>
+  :root{
+    --bg:#fff8f1; --card:#ffffff; --ink:#3b2f2f; --muted:#8a7a72;
+    --pink:#ff8fab; --pink-soft:#ffe3ea; --mint:#7fd6c2; --mint-soft:#dcf6ef;
+    --sun:#ffc857; --sun-soft:#fff1cc; --line:#f0e2d8; --shadow:0 6px 18px rgba(120,80,60,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.55}
+  header{padding:28px 20px 8px;max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+  h1{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:.02em}
+  h1 span{color:var(--pink)}
+  .sub{color:var(--muted);font-size:14px;margin-top:4px}
+  .actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  button,.btn{font:inherit;border:0;border-radius:999px;padding:9px 16px;cursor:pointer;background:var(--card);color:var(--ink);box-shadow:var(--shadow);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+  button.primary{background:var(--pink);color:#fff;font-weight:600}
+  button:disabled{opacity:.6;cursor:wait}
+  .icon-btn{padding:9px 11px}
+  .spin{display:inline-block;animation:spin 1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .panel{max-width:1180px;margin:14px auto 0;padding:0 20px}
+  .filters{background:var(--card);border-radius:20px;padding:14px 16px;box-shadow:var(--shadow);display:grid;gap:12px}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .row label{font-size:13px;color:var(--muted);margin-right:2px}
+  input[type=search],select{font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:#fffdfb;color:var(--ink)}
+  input[type=search]{flex:1;min-width:200px}
+  .chip{border:1.5px solid var(--line);background:#fffdfb;box-shadow:none;padding:5px 12px;font-size:14px}
+  .chip.on{background:var(--pink-soft);border-color:var(--pink);color:#c2456a;font-weight:600}
+  .status{max-width:1180px;margin:10px auto 0;padding:0 20px;font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+  .status .warn{color:#b5651d}
+
+  main{max-width:1180px;margin:0 auto;padding:16px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s}
+  .card:hover{transform:translateY(-3px)}
+  .thumb{aspect-ratio:16/10;background:var(--sun-soft);position:relative;overflow:hidden;display:grid;place-items:center;font-size:54px}
+  .thumb img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+  .badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+  .badge.soon{background:var(--sun);color:#5a3d00}
+  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .title{font-weight:700;font-size:17px;line-height:1.35}
+  .meta{font-size:14px;color:#5d4d46;display:grid;gap:2px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+  .tag{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--mint-soft);color:#2f7d6c}
+  .desc{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .foot{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+  .foot a{font-size:13px;text-decoration:none;border-radius:999px;padding:5px 12px;background:var(--pink-soft);color:#c2456a;font-weight:600}
+  .foot a.map{background:var(--mint-soft);color:#2f7d6c}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0;font-size:16px}
+  .more{grid-column:1/-1;display:flex;justify-content:center}
+
+  dialog{border:0;border-radius:20px;padding:22px;max-width:520px;width:92vw;box-shadow:0 20px 60px rgba(0,0,0,.2);color:var(--ink)}
+  dialog::backdrop{background:rgba(60,40,30,.35)}
+  dialog h2{margin:0 0 8px;font-size:20px}
+  dialog p,dialog li{font-size:14px}
+  dialog input{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;margin:6px 0 12px}
+  .dlg-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 30px}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>北部活動小雷達 <span>✿</span></h1>
+    <div class="sub">市集・節慶・藝文展演・動漫文創・快閃店・展會｜臺北・新北・基隆・桃園・新竹・宜蘭</div>
+  </div>
+  <div class="actions">
+    <button class="primary" id="refreshBtn" title="叫 GitHub 立刻重新上網抓最新活動">⟳ 刷新活動</button>
+    <button class="icon-btn" id="settingsBtn" title="刷新設定">⚙︎</button>
+  </div>
+</header>
+
+<section class="panel">
+  <div class="filters">
+    <div class="row">
+      <input type="search" id="q" placeholder="搜尋活動名稱、地點、關鍵字…（例如：快閃、市集、華山）">
+      <select id="city" aria-label="縣市"><option value="">全部縣市</option></select>
+      <select id="when" aria-label="時間">
+        <option value="">所有日期</option>
+        <option value="today">今天</option>
+        <option value="weekend">這個週末</option>
+        <option value="7">7 天內</option>
+        <option value="30">30 天內</option>
+      </select>
+      <select id="sort" aria-label="排序">
+        <option value="start">依開始日期</option>
+        <option value="end">快結束的優先</option>
+      </select>
+    </div>
+    <div class="row" id="tagRow"><label>類型</label></div>
+  </div>
+</section>
+<div class="status" id="status">載入中…</div>
+<main id="list"></main>
+
+<footer>資料來源：文化部藝文活動開放資料、交通部觀光署觀光活動開放資料。每天早上自動更新，活動資訊以主辦單位公告為準。</footer>
+
+<dialog id="settings">
+  <h2>⚙︎ 刷新設定</h2>
+  <p>網站每天早上會自動更新。如果想<b>隨時按「刷新活動」立刻更新</b>，需要貼上一次 GitHub 金鑰（只存在你這台裝置的瀏覽器裡，不會上傳到別處）：</p>
+  <ol>
+    <li>打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 新增金鑰頁面</a></li>
+    <li>Repository access 選 <b>Only select repositories → ocean</b></li>
+    <li>Permissions 中把 <b>Actions</b> 設為 <b>Read and write</b></li>
+    <li>按 Generate token，複製後貼在下面</li>
+  </ol>
+  <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off">
+  <div class="dlg-actions">
+    <button id="clearToken">清除金鑰</button>
+    <button id="closeSettings">取消</button>
+    <button class="primary" id="saveToken">儲存</button>
+  </div>
+</dialog>
+
+<script>
+const OWNER = "ying0528", REPO = "ocean", WORKFLOW = "update-events.yml", BRANCH = "main";
+const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/events.json`;
+const PAGE_SIZE = 48;
+const TAG_ORDER = ["市集","節慶","動漫","文創","可愛小物","快閃店","展會","展覽","藝文展演","音樂","表演","親子","講座"];
+const EMOJI = {"市集":"🧺","節慶":"🏮","動漫":"🎮","文創":"✂️","可愛小物":"🧸","快閃店":"🛍️","展會":"🎪","展覽":"🖼️","藝文展演":"🎭","音樂":"🎵","表演":"💃","親子":"🎈","講座":"🎤"};
+const TINT = ["#ffe3ea","#dcf6ef","#fff1cc","#e7e4ff","#ffe9d6"];
+
+const $ = s => document.querySelector(s);
+const store = {
+  get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },
+  set(k,v){ try{ v==null ? localStorage.removeItem(k) : localStorage.setItem(k,v) }catch(e){} }
+};
+let DATA = {events:[]}, activeTags = new Set(), shown = PAGE_SIZE;
+
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function safeUrl(u){ return /^https?:\/\//i.test(u||"") ? u : ""; }
+function d(s){ if(!s) return null; const [y,m,dd] = s.split("-").map(Number); return new Date(y,m-1,dd); }
+function today(){ const t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); }
+const WD = "日一二三四五六";
+function fmt(dt){ return `${dt.getMonth()+1}/${dt.getDate()}（${WD[dt.getDay()]}）`; }
+function dateText(e){
+  const s = d(e.startDate), en = d(e.endDate);
+  if(!s && !en) return "";
+  if(!en || +s === +en) return fmt(s||en);
+  return `${fmt(s)} – ${fmt(en)}`;
+}
+
+async function loadData(bust){
+  const q = bust ? `?t=${Date.now()}` : "";
+  for (const url of [RAW + q, "events.json" + q]) {
+    try{
+      const r = await fetch(url, {cache: bust ? "no-store" : "default"});
+      if(!r.ok) continue;
+      const j = await r.json();
+      if(j && Array.isArray(j.events)) { DATA = j; return true; }
+    }catch(e){}
+  }
+  return false;
+}
+
+function buildFilters(){
+  const cities = [...new Set(DATA.events.map(e => e.city).filter(Boolean))];
+  const sel = $("#city"), cur = sel.value;
+  sel.innerHTML = `<option value="">全部縣市</option>` + cities.map(c => `<option>${esc(c)}</option>`).join("");
+  sel.value = cur;
+  const counts = {};
+  DATA.events.forEach(e => (e.tags||[]).forEach(t => counts[t] = (counts[t]||0) + 1));
+  const tags = Object.keys(counts).sort((a,b) => {
+    const ia = TAG_ORDER.indexOf(a), ib = TAG_ORDER.indexOf(b);
+    return (ia<0?99:ia) - (ib<0?99:ib) || counts[b]-counts[a];
+  });
+  $("#tagRow").innerHTML = `<label>類型</label>` + tags.map(t =>
+    `<button class="chip ${activeTags.has(t)?"on":""}" data-tag="${esc(t)}">${EMOJI[t]||"✨"} ${esc(t)} <small>${counts[t]}</small></button>`).join("");
+}
+
+function filtered(){
+  const q = $("#q").value.trim().toLowerCase(), city = $("#city").value, when = $("#when").value;
+  const t0 = today();
+  let from = null, to = null;
+  if(when === "today"){ from = to = t0; }
+  else if(when === "weekend"){
+    const dow = t0.getDay();
+    from = new Date(t0); from.setDate(t0.getDate() + (dow === 0 ? -1 : 6 - dow));
+    to = new Date(from); to.setDate(from.getDate() + 1);
+    if(dow === 0) from = t0;
+  } else if(when){ from = t0; to = new Date(t0); to.setDate(t0.getDate() + Number(when)); }
+
+  let list = DATA.events.filter(e => {
+    if(city && e.city !== city) return false;
+    if(activeTags.size && !(e.tags||[]).some(t => activeTags.has(t))) return false;
+    const s = d(e.startDate) || d(e.endDate), en = d(e.endDate) || s;
+    if(en && en < t0) return false;
+    if(from && (en < from || s > to)) return false;
+    if(q){
+      const blob = [e.title,e.venue,e.address,e.city,e.description,(e.tags||[]).join(" ")].join(" ").toLowerCase();
+      if(!q.split(/\s+/).every(w => blob.includes(w))) return false;
+    }
+    return true;
+  });
+  const key = $("#sort").value === "end" ? "endDate" : "startDate";
+  list.sort((a,b) => (a[key]||"9999").localeCompare(b[key]||"9999"));
+  return list;
+}
+
+function card(e, i){
+  const t0 = today(), s = d(e.startDate), en = d(e.endDate) || s;
+  let badge = "";
+  if(s && s > t0){ const days = Math.round((s - t0)/864e5); badge = days <= 7 ? `<span class="badge soon">${days===0?"今天":days+" 天後"}開始</span>` : ""; }
+  else if(en){ const left = Math.round((en - t0)/864e5); badge = left === 0 ? `<span class="badge soon">今天最後一天</span>` : left <= 7 ? `<span class="badge soon">剩 ${left} 天</span>` : `<span class="badge">進行中</span>`; }
+  const firstTag = (e.tags||[])[0];
+  const img = safeUrl(e.image);
+  const link = safeUrl(e.link);
+  const place = [e.venue, e.address].filter(Boolean).join(" ");
+  const map = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.address || e.venue)}` : "";
+  return `<article class="card">
+    <div class="thumb" style="background:${TINT[i % TINT.length]}">
+      <span>${EMOJI[firstTag] || "✨"}</span>
+      ${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+      ${badge}
+    </div>
+    <div class="body">
+      <div class="title">${esc(e.title)}</div>
+      <div class="meta">
+        <div>📅 ${esc(dateText(e))}</div>
+        ${e.time ? `<div>🕒 ${esc(e.time)}</div>` : ""}
+        ${e.venue || e.city ? `<div>📍 ${esc(e.city||"")}${e.venue ? "・" + esc(e.venue) : ""}</div>` : ""}
+        ${e.price ? `<div>🎫 ${esc(e.price)}</div>` : ""}
+      </div>
+      <div class="tags">${(e.tags||[]).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      ${e.description ? `<div class="desc">${esc(e.description)}</div>` : ""}
+      <div class="foot">
+        ${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">活動網頁 ↗</a>` : ""}
+        ${map ? `<a class="map" href="${esc(map)}" target="_blank" rel="noopener">地圖</a>` : ""}
+      </div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const list = filtered();
+  const items = list.slice(0, shown).map(card).join("");
+  $("#list").innerHTML = list.length
+    ? items + (list.length > shown ? `<div class="more"><button id="moreBtn">再顯示更多（還有 ${list.length - shown} 筆）</button></div>` : "")
+    : `<div class="empty">${DATA.events.length ? "找不到符合條件的活動，換個篩選試試看 🔍" : "目前還沒有活動資料，按右上角「刷新活動」抓一次吧！"}</div>`;
+  const up = DATA.updatedAt ? new Date(DATA.updatedAt) : null;
+  $("#status").innerHTML = `<span>共 ${list.length} 筆活動</span>` +
+    (up ? `<span>最後更新：${up.toLocaleString("zh-TW",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</span>` : "") +
+    ((DATA.errors||[]).length ? `<span class="warn">⚠︎ 部分來源這次沒抓到，顯示的是能取得的資料</span>` : "");
+}
+
+// ---- 刷新：觸發 GitHub Actions ----
+async function refresh(){
+  const btn = $("#refreshBtn");
+  const token = store.get("gh_token");
+  if(!token){
+    $("#settings").showModal();
+    return;
+  }
+  const api = `https://api.github.com/repos/${OWNER}/${REPO}/actions`;
+  const h = {"Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json"};
+  btn.disabled = true;
+  const setBtn = txt => btn.innerHTML = `<span class="spin">⟳</span> ${txt}`;
+  try{
+    setBtn("請 GitHub 開始抓…");
+    const startedAt = new Date(Date.now() - 5000).toISOString();
+    const r = await fetch(`${api}/workflows/${WORKFLOW}/dispatches`, {method:"POST", headers:h, body: JSON.stringify({ref: BRANCH})});
+    if(r.status === 401 || r.status === 403 || r.status === 404) throw new Error("金鑰無效或權限不足，請到 ⚙︎ 重新設定");
+    if(!r.ok) throw new Error("GitHub 回應錯誤（" + r.status + "）");
+    let run = null;
+    for(let i = 0; i < 90; i++){            // 最多等約 6 分鐘
+      await new Promise(res => setTimeout(res, 4000));
+      const rr = await fetch(`${api}/workflows/${WORKFLOW}/runs?event=workflow_dispatch&per_page=5`, {headers:h, cache:"no-store"});
+      if(!rr.ok) continue;
+      const runs = (await rr.json()).workflow_runs || [];
+      run = runs.find(x => x.created_at >= startedAt) || run;
+      if(!run){ setBtn("排隊中…"); continue; }
+      if(run.status !== "completed"){ setBtn("上網抓活動中…"); continue; }
+      break;
+    }
+    if(!run || run.status !== "completed") throw new Error("更新還在進行，稍後重新整理頁面就會看到");
+    if(run.conclusion !== "success") throw new Error("這次抓取失敗，請稍後再試");
+    setBtn("載入新資料…");
+    await new Promise(res => setTimeout(res, 3000));
+    await loadData(true); buildFilters(); render();
+    btn.innerHTML = "✓ 已更新";
+  }catch(err){
+    alertBox(err.message);
+    btn.innerHTML = "⟳ 刷新活動";
+  }finally{
+    btn.disabled = false;
+    setTimeout(() => btn.innerHTML = "⟳ 刷新活動", 4000);
+  }
+}
+function alertBox(msg){
+  $("#status").insertAdjacentHTML("afterbegin", `<span class="warn">⚠︎ ${esc(msg)}</span>`);
+}
+
+// ---- 事件 ----
+$("#refreshBtn").onclick = refresh;
+$("#settingsBtn").onclick = () => { $("#tokenInput").value = store.get("gh_token") || ""; $("#settings").showModal(); };
+$("#closeSettings").onclick = () => $("#settings").close();
+$("#saveToken").onclick = () => { const v = $("#tokenInput").value.trim(); store.set("gh_token", v || null); $("#settings").close(); if(v) refresh(); };
+$("#clearToken").onclick = () => { store.set("gh_token", null); $("#tokenInput").value = ""; };
+["#q","#city","#when","#sort"].forEach(s => $(s).addEventListener("input", () => { shown = PAGE_SIZE; render(); }));
+$("#tagRow").addEventListener("click", ev => {
+  const b = ev.target.closest(".chip"); if(!b) return;
+  const t = b.dataset.tag; activeTags.has(t) ? activeTags.delete(t) : activeTags.add(t);
+  b.classList.toggle("on"); shown = PAGE_SIZE; render();
+});
+$("#list").addEventListener("click", ev => { if(ev.target.id === "moreBtn"){ shown += PAGE_SIZE; render(); } });
+
+(async () => { await loadData(true); buildFilters(); render(); })();
+</script>
+</body>
+</html>

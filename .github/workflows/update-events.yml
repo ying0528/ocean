@@ -1,0 +1,38 @@
+name: 更新活動資料
+
+on:
+  schedule:
+    - cron: "47 21 * * *"   # 每天台灣時間早上 5:47
+  workflow_dispatch:         # 網站上的「刷新」按鈕或手動執行
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-events
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取活動
+        run: python scripts/fetch_events.py
+
+      - name: 存回 repo
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add events.json
+          if git diff --cached --quiet; then
+            echo "資料沒有變化"
+          else
+            git commit -m "自動更新活動資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+            git push
+          fi
