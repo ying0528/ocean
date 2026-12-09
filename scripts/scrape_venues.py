@@ -234,27 +234,30 @@ def huashan():
         url = "https://www.huashan1914.com/w/huashan1914/exhibition" + (f"?page={page}" if page > 1 else "")
         sp = soup(url)
         new = 0
-        if page == 1:
-            hrefs = [x["href"] for x in sp.find_all("a", href=True)]
-            print(f"    [華山除錯] 標題={txt(sp.title)[:40]} 連結數={len(hrefs)} 含exhibition="
-                  f"{[h for h in hrefs if 'exhibition' in h][:6]}")
         for a in sp.find_all("a", href=True):
             href = urllib.parse.urljoin(url, a["href"])
             if not re.search(r"huashan1914\.com/(?:w/huashan1914/)?(exhibition|umaytheater/performance)/[^?]", href):
                 continue
             if href in seen:
                 continue
-            t = txt(a)
+            card = card_of(a, 4)
+            if len(card.find_all("a", href=re.compile(r"/(exhibition|umaytheater)/."))) > 2:
+                card = a
+            t = txt(card)
             s, e, m = parse_range(t)
             if not s:
                 continue
             seen.add(href)
             new += 1
-            title = t.split(m)[0].strip()
+            h = card.find(re.compile(r"^h[1-6]$")) or card.find(class_=re.compile("title|name", re.I))
+            title = txt(h) if h and not parse_range(txt(h))[0] else t.split(m)[0].strip()
+            if not title:
+                title = urllib.parse.unquote(href.rstrip("/").rsplit("/", 1)[-1])
             rest = t.split(m, 1)[1].replace(title, "", 1)
             rest = rest.replace("（另開新視窗）", "").strip()
+            rest = re.sub(r"\s+", " ", rest).strip()[:30]
             ev = make("huashan", title, s, e, href, "華山文創園區 " + rest if rest else "華山文創園區",
-                      image=img_of(a, url))
+                      image=img_of(card, url))
             if ev:
                 out.append(ev)
         if not new:
