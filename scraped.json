@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-09T18:29+08:00",
- "count": 48,
+ "updatedAt": "2026-12-09T18:32+08:00",
+ "count": 39,
  "sources": {
   "華山文創園區": 0,
   "松山文創園區": 16,
   "南港展覽館": 2,
   "台北世貿": 16,
   "中正紀念堂": 9,
-  "科教館": 13,
+  "科教館": 4,
   "圓山花博": "失敗：https://www.taipei-expopark.tw/: HTTPSConnectionPool(host='www.taipei-expopark.tw', port=443): Max retries exceeded with",
   "微風廣場": "失敗：https://www.breezecenter.com/events: 404 Client Error: Not Found for url: https://www.breeze.com.tw/events",
   "南港LaLaport": "失敗：https://mitsui-shopping-park.com.tw/lalaport/nangang/news/: 404 Client Error: Not Found for url: https://mitsui-shopping",
@@ -42,10 +42,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1795423946_cf728f8784a14346e9a7.jpg",
    "startDate": "2026-01-29",
    "endDate": "2027-06-30",
-   "hours": "週一至週日 10:00-18:00（17:00 最後入場），採線上購票場次預約制",
+   "hours": "週一至週日 10:00-18:00（17:00 最後入場）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "），採線上購票場次預約制 除夕休館，其餘必要之停止開放另行公告，請以活動官網及現",
+   "price": "",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2",
    "description": "XR 沉浸玩家",
    "source": "songshan"
@@ -63,7 +63,7 @@
    "hours": "",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "免費",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30",
    "description": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！",
    "source": "songshan"
@@ -78,10 +78,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1792051033_b243cb6763e3dabae692.jpg",
    "startDate": "2026-10-17",
    "endDate": "2027-03-26",
-   "hours": "10:00 – 19:00（例假日 11:00-20:00）週一休館 活動地點：",
+   "hours": "10:00 – 19:00（例假日 11:00-20:00）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "相關網站｜ 官網： https://sccp.tw/ss01lmIRr FB：",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消",
    "source": "songshan"
@@ -96,17 +96,17 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793865781_41f63d214ee9a7f31619.jpg",
    "startDate": "2026-10-28",
    "endDate": "2026-12-13",
-   "hours": "11：00 - 19：00（最後入場 18：30） 活動地點：台北松山文創園區「",
+   "hours": "11：00 - 19：00（最後入場 18：30）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "18：30） 活動地點：台北松山文創園區「藝巷空間」 ※注意事項： 10/28（",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2",
    "description": "超人氣動畫《咒術迴戰》快閃店即將於 2026 年 10 月 28 日（三），在台北松山文創園區「藝巷空間」盛大登場！本次快閃店特別以動畫三大核心篇章「懷玉・玉折」、「劇場版 0」以及「澀谷事變」為主題",
    "source": "songshan"
   },
   {
-   "id": "ntsec-210134a5c973",
-   "title": "無中生有料理站 展覽日期115/10/29-115/12/27",
+   "id": "ntsec-1a80fc8ff1bf",
+   "title": "無中生有料理站",
    "type": "展覽",
    "tags": [
     "其他"
@@ -153,14 +153,14 @@
    "hours": "",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "免費",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5",
    "description": "Art Window Project―Breathing Ocean: Water, Whenua, Us",
    "source": "songshan"
   },
   {
-   "id": "ntsec-32448a1aefba",
-   "title": "「想．玩：好奇球之旅」特展 展期：2026年11月7日至2027年11月14日",
+   "id": "ntsec-63dfabb38369",
+   "title": "「想．玩：好奇球之旅」特展",
    "type": "展覽",
    "tags": [
     "其他"
@@ -168,179 +168,17 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
    "startDate": "2026-11-07",
    "endDate": "2027-11-14",
-   "hours": "平日 09:00 - 17:00 假日及寒暑假 09:00 - 18:00（每週",
+   "hours": "平日 09:00 - 17:00",
    "venue": "國立臺灣科學教育館",
    "city": "臺北市",
-   "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費參觀科教館3-6樓常設展區喔！",
+   "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
    "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6182",
    "description": "",
    "source": "ntsec"
   },
   {
-   "id": "ntsec-7191ad58e693",
-   "title": "公共藝術",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=6153",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-f99c0b8a8d40",
-   "title": "大劇院",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "須知 上映影片簡介 小王子 上映時間：2025/10/01-2027/03/31",
-   "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=5848",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-e1afe595ab0d",
-   "title": "小黑盒沉浸式劇場",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=28",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-41dcd2ad30d8",
-   "title": "展覽與劇場",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/arrow-right.png",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=4",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-057f78ef5f3c",
-   "title": "左側鏈接區",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=25#sidebar",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-d1ba31426f3c",
-   "title": "已結束特展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "(114/09/16-114/09/22) 2025.06.09 《虎姑婆和他的",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=26",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-8d04353f75b0",
-   "title": "常設展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=27",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-8293eb0e692f",
-   "title": "微型展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=5904",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-3aa96f2bb294",
-   "title": "線上展覽與導覽",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
-   "startDate": "2026-11-07",
-   "endDate": "2027-11-14",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/list.aspx?a=30",
-   "description": "",
-   "source": "ntsec"
-  },
-  {
-   "id": "ntsec-accfd45e3355",
-   "title": "藥知道你是誰 — 探索藥與基因的科學解謎之旅 展覽期間：2026年11月7日（六）至 2027年10月31日（日）",
+   "id": "ntsec-8c251eac6a85",
+   "title": "藥知道你是誰 — 探索藥與基因的科學解謎之旅",
    "type": "展覽",
    "tags": [
     "其他"
@@ -348,10 +186,10 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6173_2.jpg",
    "startDate": "2026-11-07",
    "endDate": "2027-10-31",
-   "hours": "配合本館營業時間開放 最後入場時間： 每日閉館前30分鐘 展出地點： 本館8F中",
+   "hours": "",
    "venue": "國立臺灣科學教育館",
    "city": "臺北市",
-   "price": "時間： 每日閉館前30分鐘 展出地點： 本館8F中廊 票價： 入場免費 指導單位",
+   "price": "入場免費",
    "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6173",
    "description": "",
    "source": "ntsec"
@@ -384,10 +222,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793241312_a0d2b8265d67fcf24db5.jpg",
    "startDate": "2026-11-10",
    "endDate": "2027-02-14",
-   "hours": "週二至週日 10:00-18:00（週一休館） 展覽票價｜免費參觀 主辦單位｜教",
+   "hours": "週二至週日 10:00-18:00（週一休館）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "免費參觀 主辦單位｜教育部 承辦單位｜台灣設計研究院 策展單位｜美感細胞 Exh",
+   "price": "免費",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be",
    "description": "在科技與 AI 走入校園、學習發生在任何地方的時代，我們反覆想起的，仍是和同學在教室裡度過的時光、老師課堂上的笑話與關心、動手做出一件事的成就感⋯⋯。",
    "source": "songshan"
@@ -402,7 +240,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793587107_023bace865baa779abad.jpg",
    "startDate": "2026-11-17",
    "endDate": "2027-04-25",
-   "hours": "10:00 – 18:00（每週一休館） 主辦單位｜經濟部產業發展署 執行單位｜",
+   "hours": "10:00 – 18:00（每週一休館）",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -441,7 +279,7 @@
    "hours": "",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "免費",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d",
    "description": "THE ZODIAC｜十二生肖展",
    "source": "songshan"
@@ -483,8 +321,8 @@
    "source": "cksmh"
   },
   {
-   "id": "ntsec-9c6c78f30007",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅 《VR探索虛實穿越》小王子奇幻星旅 即日起至116年4月30日",
+   "id": "ntsec-a581d51d0ce2",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
@@ -510,7 +348,7 @@
    "image": "https://www.tainex.com.tw/tainex_asset_store/2026/05/thumbs/img_20260527_161130_f8aa4b79_thumb.jpg",
    "startDate": "2026-12-10",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "10:00-18:00（最後一日到16:00）",
    "venue": "南港展覽館1館",
    "city": "臺北市",
    "price": "",
@@ -528,10 +366,10 @@
    "image": "",
    "startDate": "2026-12-10",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "10:00 ~ 18:00",
    "venue": "南港展覽館1館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31246",
    "description": "",
    "source": "twtc"
@@ -550,7 +388,7 @@
    "hours": "",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "風收藏卡」、動漫紀念提袋、人物造型貼、周年紀念邀請函，豐富贈品全面放送！ 【全球",
+   "price": "",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa",
    "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！",
    "source": "songshan"
@@ -565,10 +403,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796118974_9be5ef3abb8fda27d036.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-17",
-   "hours": "9:00-17:00 - 活動地點：台北松山文創園區- 2F 文創交流中心 W2",
+   "hours": "9:00-17:00",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "，不論是否熟悉香氛，都歡迎走進展場，慢慢聞，慢慢走",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/5347b3aa-5d53-4148-8834-0176847b6e24",
    "description": "用氣味說人生故事，台灣公益聯盟視障香氛職人成果展「一生香遇」12/11 開展。 氣味，是跨越視覺、直抵記憶與情感的語言。 十位學員，把各自的生命故事調成十支香水，從新生、童年、年少、壯年到暮年，串",
    "source": "songshan"
@@ -583,10 +421,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796110868_e836e03de8378846180e.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-14",
-   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:",
+   "hours": "",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "一人僅能結帳一次，現場臨櫃禁止拆單",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！",
    "source": "songshan"
@@ -619,10 +457,10 @@
    "image": "",
    "startDate": "2026-12-13",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "08:00 ~ 18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642",
    "description": "",
    "source": "twtc"
@@ -655,10 +493,10 @@
    "image": "",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "",
+   "hours": "09:00 ~ 17:00",
    "venue": "南港展覽館1館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36030",
    "description": "",
    "source": "twtc"
@@ -673,10 +511,10 @@
    "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61193/AD/61193_0_0_203126.jpg",
    "startDate": "2026-12-17",
    "endDate": "2027-03-01",
-   "hours": "10：00–18：00（17：00停止售票及入場）*休展日:2026年12/21",
+   "hours": "10：00–18：00（17：00停止售票及入場）",
    "venue": "中正紀念堂 1展廳",
    "city": "臺北市",
-   "price": "）*休展日:2026年12/21（一）、12/28（一） 2027年1/4（一）",
+   "price": "新台幣300元",
    "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
    "description": "",
    "source": "cksmh"
@@ -691,10 +529,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796622685_efde78e8cb6aaf2b4f9f.jpg",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "2026/12/17 (四) – 2026/12/20 (日) 茶會暨頒獎儀式",
+   "hours": "10:00 – 18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "注意事項｜ 拍照規定：無規定 寵物入場：開放攜帶寵物入場，寵物可由飼主抱持或落地",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6",
    "description": "石頭離山,沿途收藏多少風景?我們以《東東咚企》作答。東華藝創系第 14 屆畢業製作,帶著東岸淬鍊的作品,誠摯邀您走進松菸,與我們相遇。這一次,石頭崩離山體,從花蓮一路滾向臺北,將東岸故事帶往遠方。我們",
    "source": "songshan"
@@ -709,10 +547,10 @@
    "image": "",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "",
+   "hours": "10:00 ~ 18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31781",
    "description": "",
    "source": "twtc"
@@ -727,10 +565,10 @@
    "image": "",
    "startDate": "2026-12-18",
    "endDate": "2026-12-19",
-   "hours": "",
+   "hours": "09:00 ~ 17:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28255",
    "description": "",
    "source": "twtc"
@@ -745,10 +583,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1787192363_36f29568018f9e26a2ca.jpg",
    "startDate": "2026-12-18",
    "endDate": "2026-12-20",
-   "hours": "11:00~19:00（18:40 最後入場） 活動地點：松山文創園區 2 號倉",
+   "hours": "11:00~19:00（18:40 最後入場）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "） 活動地點：松山文創園區 2 號倉庫 票務資訊：免費入場 注意事項｜ ➢ 市集",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1",
    "description": "活動以毛寵為核心主題，匯聚國內外以毛孩為靈感的藝術家、插畫創作者與寵物生活品牌，打造一場融合藝術展覽與市集文化的複合型展會。這不只是一場市集，更是一次屬於毛孩與人共同參與的藝術生活體驗。",
    "source": "songshan"
@@ -776,15 +614,15 @@
    "title": "2026萬代卡牌嘉年華",
    "type": "市集&活動",
    "tags": [
-    "其他"
+    "遊戲"
    ],
    "image": "",
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
-   "hours": "",
+   "hours": "09:00 ~ 17:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574",
    "description": "",
    "source": "twtc"
@@ -799,10 +637,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796615456_66aef47121183fcb08f4.jpg",
    "startDate": "2026-12-25",
    "endDate": "2026-12-27",
-   "hours": "10:00 – 18:00 活動地點：松菸文創園區 四號倉庫 票務資訊｜ 免費入",
+   "hours": "10:00 – 18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "注意事項｜ 可拍照、不可帶寵物 客服資訊｜ tpaf.org@gmail.com",
+   "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
    "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產",
    "source": "songshan"
@@ -817,10 +655,10 @@
    "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
    "startDate": "2026-12-25",
    "endDate": "2027-03-28",
-   "hours": "每日10:00-18:00（17:30 停止售票及入場） 展覽地點｜ 松山文創園",
+   "hours": "每日10:00-18:00（17:30 停止售票及入場）",
    "venue": "松山文創園區",
    "city": "臺北市",
-   "price": "） 展覽地點｜ 松山文創園區 2F 多功能展演廳 主辦單位｜ 聯合數位文創、Me",
+   "price": "",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（",
    "source": "songshan"
@@ -835,10 +673,10 @@
    "image": "",
    "startDate": "2026-12-25",
    "endDate": "2026-12-28",
-   "hours": "",
+   "hours": "10:00 ~ 18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28326",
    "description": "",
    "source": "twtc"
@@ -853,10 +691,10 @@
    "image": "",
    "startDate": "2026-12-25",
    "endDate": "2026-12-28",
-   "hours": "",
+   "hours": "10:00 ~ 18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "price": "",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=30570",
    "description": "",
    "source": "twtc"
@@ -880,35 +718,36 @@
    "source": "tainex"
   }
  ],
+ "cacheVersion": 2,
  "detailCache": {
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "週一至週日 10:00-18:00（17:00 最後入場），採線上購票場次預約制",
-   "price": "），採線上購票場次預約制 除夕休館，其餘必要之停止開放另行公告，請以活動官網及現",
+   "hours": "週一至週日 10:00-18:00（17:00 最後入場）",
+   "price": "",
    "description": "XR 沉浸玩家"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00 – 19:00（例假日 11:00-20:00）週一休館 活動地點：",
-   "price": "相關網站｜ 官網： https://sccp.tw/ss01lmIRr FB：",
+   "hours": "10:00 – 19:00（例假日 11:00-20:00）",
+   "price": "免費入場",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "11：00 - 19：00（最後入場 18：30） 活動地點：台北松山文創園區「",
-   "price": "18：30） 活動地點：台北松山文創園區「藝巷空間」 ※注意事項： 10/28（",
+   "hours": "11：00 - 19：00（最後入場 18：30）",
+   "price": "免費入場",
    "description": "超人氣動畫《咒術迴戰》快閃店即將於 2026 年 10 月 28 日（三），在台北松山文創園區「藝巷空間」盛大登場！本次快閃店特別以動畫三大核心篇章「懷玉・玉折」、「劇場版 0」以及「澀谷事變」為主題"
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6164": {
@@ -920,121 +759,67 @@
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": "Art Window Project―Breathing Ocean: Water, Whenua, Us"
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6182": {
    "image": "",
-   "hours": "平日 09:00 - 17:00 假日及寒暑假 09:00 - 18:00（每週",
-   "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費參觀科教館3-6樓常設展區喔！",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=6153": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/detail.aspx?a=5848": {
-   "image": "",
-   "hours": "",
-   "price": "須知 上映影片簡介 小王子 上映時間：2025/10/01-2027/03/31",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=28": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=4": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=25#sidebar": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=26": {
-   "image": "",
-   "hours": "",
-   "price": "(114/09/16-114/09/22) 2025.06.09 《虎姑婆和他的",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=27": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=5904": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": ""
-  },
-  "https://www.ntsec.gov.tw/article/list.aspx?a=30": {
-   "image": "",
-   "hours": "",
-   "price": "",
+   "hours": "平日 09:00 - 17:00",
+   "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
    "description": ""
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6173": {
    "image": "",
-   "hours": "配合本館營業時間開放 最後入場時間： 每日閉館前30分鐘 展出地點： 本館8F中",
-   "price": "時間： 每日閉館前30分鐘 展出地點： 本館8F中廊 票價： 入場免費 指導單位",
+   "hours": "",
+   "price": "入場免費",
    "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "週二至週日 10:00-18:00（週一休館） 展覽票價｜免費參觀 主辦單位｜教",
-   "price": "免費參觀 主辦單位｜教育部 承辦單位｜台灣設計研究院 策展單位｜美感細胞 Exh",
+   "hours": "週二至週日 10:00-18:00（週一休館）",
+   "price": "免費",
    "description": "在科技與 AI 走入校園、學習發生在任何地方的時代，我們反覆想起的，仍是和同學在教室裡度過的時光、老師課堂上的笑話與關心、動手做出一件事的成就感⋯⋯。"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00 – 18:00（每週一休館） 主辦單位｜經濟部產業發展署 執行單位｜",
+   "hours": "10:00 – 18:00（每週一休館）",
    "price": "",
    "description": "2026 Golden Pin Design Exhibition"
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61186": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": "THE ZODIAC｜十二生肖展"
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61189": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://oddradio.fonticket.com/search?openExternalBrowser=1": {
@@ -1045,32 +830,32 @@
   },
   "https://www.tainex.com.tw/event/678": {
    "image": "",
-   "hours": "",
+   "hours": "10:00-18:00（最後一日到16:00）",
    "price": "",
    "description": "2026台北國際建築建材暨產品展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31246": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "10:00 ~ 18:00",
+   "price": "",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "",
-   "price": "風收藏卡」、動漫紀念提袋、人物造型貼、周年紀念邀請函，豐富贈品全面放送！ 【全球",
+   "price": "",
    "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/5347b3aa-5d53-4148-8834-0176847b6e24": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "9:00-17:00 - 活動地點：台北松山文創園區- 2F 文創交流中心 W2",
-   "price": "，不論是否熟悉香氛，都歡迎走進展場，慢慢聞，慢慢走",
+   "hours": "9:00-17:00",
+   "price": "免費入場",
    "description": "用氣味說人生故事，台灣公益聯盟視障香氛職人成果展「一生香遇」12/11 開展。 氣味，是跨越視覺、直抵記憶與情感的語言。 十位學員，把各自的生命故事調成十支香水，從新生、童年、年少、壯年到暮年，串"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:",
-   "price": "一人僅能結帳一次，現場臨櫃禁止拆單",
+   "hours": "",
+   "price": "免費入場",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/09244ba5-b90c-4460-8a3d-bd1ae9209123": {
@@ -1081,86 +866,86 @@
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "08:00 ~ 18:00",
+   "price": "",
    "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36030": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "09:00 ~ 17:00",
+   "price": "",
    "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193": {
    "image": "",
-   "hours": "10：00–18：00（17：00停止售票及入場）*休展日:2026年12/21",
-   "price": "）*休展日:2026年12/21（一）、12/28（一） 2027年1/4（一）",
+   "hours": "10：00–18：00（17：00停止售票及入場）",
+   "price": "新台幣300元",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "2026/12/17 (四) – 2026/12/20 (日) 茶會暨頒獎儀式",
-   "price": "注意事項｜ 拍照規定：無規定 寵物入場：開放攜帶寵物入場，寵物可由飼主抱持或落地",
+   "hours": "10:00 – 18:00",
+   "price": "免費入場",
    "description": "石頭離山,沿途收藏多少風景?我們以《東東咚企》作答。東華藝創系第 14 屆畢業製作,帶著東岸淬鍊的作品,誠摯邀您走進松菸,與我們相遇。這一次,石頭崩離山體,從花蓮一路滾向臺北,將東岸故事帶往遠方。我們"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31781": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "10:00 ~ 18:00",
+   "price": "",
    "description": ""
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28255": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "09:00 ~ 17:00",
+   "price": "",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "11:00~19:00（18:40 最後入場） 活動地點：松山文創園區 2 號倉",
-   "price": "） 活動地點：松山文創園區 2 號倉庫 票務資訊：免費入場 注意事項｜ ➢ 市集",
+   "hours": "11:00~19:00（18:40 最後入場）",
+   "price": "免費入場",
    "description": "活動以毛寵為核心主題，匯聚國內外以毛孩為靈感的藝術家、插畫創作者與寵物生活品牌，打造一場融合藝術展覽與市集文化的複合型展會。這不只是一場市集，更是一次屬於毛孩與人共同參與的藝術生活體驗。"
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195": {
    "image": "",
    "hours": "",
-   "price": "免費",
+   "price": "免費入場",
    "description": ""
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "09:00 ~ 17:00",
+   "price": "",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00 – 18:00 活動地點：松菸文創園區 四號倉庫 票務資訊｜ 免費入",
-   "price": "注意事項｜ 可拍照、不可帶寵物 客服資訊｜ tpaf.org@gmail.com",
+   "hours": "10:00 – 18:00",
+   "price": "免費入場",
    "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "每日10:00-18:00（17:30 停止售票及入場） 展覽地點｜ 松山文創園",
-   "price": "） 展覽地點｜ 松山文創園區 2F 多功能展演廳 主辦單位｜ 聯合數位文創、Me",
+   "hours": "每日10:00-18:00（17:30 停止售票及入場）",
+   "price": "",
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28326": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "10:00 ~ 18:00",
+   "price": "",
    "description": ""
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=30570": {
    "image": "",
-   "hours": "",
-   "price": "方式及是否開放兒童入場，請逕洽主辦單位",
+   "hours": "10:00 ~ 18:00",
+   "price": "",
    "description": ""
   },
   "https://www.tainex.com.tw/event/739": {
