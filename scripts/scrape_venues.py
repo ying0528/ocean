@@ -2,7 +2,7 @@
 """抓取雙北各場館官網的展覽／快閃店／活動，輸出 scraped.json。
 
 固定抓取：華山1914、松山文創園區、南港展覽館、台北世貿、中正紀念堂、國立臺灣科學教育館
-試抓（不一定成功）：圓山花博、微風廣場、南港LaLaport、板橋435藝文特區
+圓山花博、微風、LaLaport、板橋435、百貨快閃等：由每週搜尋補充（manual.json）
 
 每筆活動會自動判斷：
   主分類 type：展覽／快閃店／市集&活動／聯名
@@ -467,15 +467,7 @@ SOURCES = [
     ("台北世貿", twtc),
     ("中正紀念堂", cksmh),
     ("科教館", ntsec),
-    # 試抓
-    ("圓山花博", lambda: generic("expopark", "https://www.taipei-expopark.tw/", "圓山花博公園",
-                                r"news|event|activity|info")),
-    ("微風廣場", lambda: generic("breeze", "https://www.breezecenter.com/events", "微風廣場",
-                                r"event|activity|news")),
-    ("南港LaLaport", lambda: generic("lalaport", "https://mitsui-shopping-park.com.tw/lalaport/nangang/news/",
-                                    "南港LaLaport", r"news|event")),
-    ("板橋435藝文特區", lambda: generic("b435", "https://435.culture.ntpc.gov.tw/", "板橋435藝文特區",
-                                     r"\d", city="新北市", default_type="展覽")),
+    # 圓山花博、微風廣場、南港LaLaport、板橋435：官網連不到或沒有固定列表，交給每週搜尋
 ]
 
 
