@@ -197,6 +197,10 @@ def tourism_urls():
         meta = fetch_json(TOURISM_DATASET_API, tries=2)
         res = (meta.get("result") or meta) if isinstance(meta, dict) else {}
         for d in res.get("distribution") or []:
+            print(f"  資料集資源：{d.get('resourceFormat') or d.get('format')} {d.get('resourceDownloadUrl') or d.get('downloadURL')}")
+        if not res.get("distribution"):
+            print(f"  資料集回應：{json.dumps(meta, ensure_ascii=False)[:600]}")
+        for d in res.get("distribution") or []:
             u = d.get("resourceDownloadUrl") or d.get("downloadURL") or ""
             fmt = (d.get("resourceFormat") or d.get("format") or "").upper()
             if u and ("JSON" in fmt or u.lower().endswith(".json")):
