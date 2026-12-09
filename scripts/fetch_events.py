@@ -14,6 +14,7 @@ import time
 import hashlib
 import io
 import zipfile
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -314,6 +315,60 @@ def from_tourism():
     return out
 
 
+OG_RE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]*content=["\']([^"\']+)'
+    r'|<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+    re.I,
+)
+
+
+def og_image(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ocean-events-bot)"})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            if "html" not in (r.headers.get("Content-Type") or "html"):
+                return ""
+            html = r.read(300_000).decode("utf-8", errors="replace")
+        m = OG_RE.search(html)
+        img = (m.group(1) or m.group(2)).strip() if m else ""
+        if img.startswith("//"):
+            img = "https:" + img
+        elif img.startswith("/"):
+            img = urllib.parse.urljoin(url, img)
+        return img if img.startswith("http") else ""
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def add_missing_images(events, limit=400):
+    """沒有圖片的活動，去活動網頁抓分享縮圖（og:image）。抓過的會記住。"""
+    from concurrent.futures import ThreadPoolExecutor
+    cache = {}
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+        cache = old.get("imageCache") or {}
+    except Exception:  # noqa: BLE001
+        pass
+    todo = []
+    for e in events:
+        if e["image"]:
+            continue
+        link = e.get("link") or ""
+        if link in cache:
+            e["image"] = cache[link]
+        elif link.startswith("http"):
+            todo.append(e)
+    todo = todo[:limit]
+    print(f"補抓圖片：{len(todo)} 筆…")
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        for e, img in zip(todo, ex.map(lambda x: og_image(x["link"]), todo)):
+            e["image"] = img
+            cache[e["link"]] = img
+    links = {e.get("link") for e in events}
+    main.image_cache = {k: v for k, v in cache.items() if k in links}
+    print(f"  → 有圖片的活動：{sum(1 for e in events if e['image'])}/{len(events)}")
+
+
 def main():
     events, errors = [], []
     for name, fn in (("文化部", from_culture), ("觀光署", from_tourism)):
@@ -338,12 +393,14 @@ def main():
         seen.add(k)
         uniq.append(e)
     uniq.sort(key=lambda e: (e["startDate"] or "9999", e["title"]))
+    add_missing_images(uniq)
 
     OUT.write_text(json.dumps({
         "updatedAt": datetime.now(TW).isoformat(timespec="minutes"),
         "count": len(uniq),
         "errors": errors,
         "events": uniq,
+        "imageCache": getattr(main, "image_cache", {}),
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"完成：共 {len(uniq)} 筆，寫入 {OUT}")
 
