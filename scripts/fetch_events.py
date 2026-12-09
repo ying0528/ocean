@@ -12,6 +12,8 @@ import re
 import sys
 import time
 import hashlib
+import io
+import zipfile
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -54,8 +56,13 @@ def fetch_json(url, tries=3):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ocean-events-bot)"})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=120) as r:
                 raw = r.read()
+            if raw[:2] == b"PK":  # zip 壓縮檔：取裡面最大的 .json
+                with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                    names = [n for n in z.namelist() if n.lower().endswith(".json")]
+                    names.sort(key=lambda n: z.getinfo(n).file_size, reverse=True)
+                    raw = z.read(names[0])
             text = raw.decode("utf-8-sig", errors="replace").strip()
             return json.loads(text)
         except Exception as e:  # noqa: BLE001
@@ -185,6 +192,7 @@ def from_culture():
 # ---------------- 觀光署 ----------------
 TOURISM_DATASET_API = "https://data.gov.tw/api/v2/rest/dataset/7778"
 TOURISM_CANDIDATES = [
+    "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Event-json.zip",
     "https://media.taiwan.net.tw/XMLReleaseALL_public/Activity_C_f.json",
     "https://media.taiwan.net.tw/XMLReleaseALL_public/activity_C_f.json",
 ]
@@ -197,13 +205,9 @@ def tourism_urls():
         meta = fetch_json(TOURISM_DATASET_API, tries=2)
         res = (meta.get("result") or meta) if isinstance(meta, dict) else {}
         for d in res.get("distribution") or []:
-            print(f"  資料集資源：{d.get('resourceFormat') or d.get('format')} {d.get('resourceDownloadUrl') or d.get('downloadURL')}")
-        if not res.get("distribution"):
-            print(f"  資料集回應：{json.dumps(meta, ensure_ascii=False)[:600]}")
-        for d in res.get("distribution") or []:
             u = d.get("resourceDownloadUrl") or d.get("downloadURL") or ""
             fmt = (d.get("resourceFormat") or d.get("format") or "").upper()
-            if u and ("JSON" in fmt or u.lower().endswith(".json")):
+            if u and ("JSON" in fmt or "json" in u.lower()):
                 urls.append(u)
     except Exception as e:  # noqa: BLE001
         print(f"  ! 查詢資料集網址失敗：{e}", file=sys.stderr)
