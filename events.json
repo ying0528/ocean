@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T18:01+08:00",
+ "updatedAt": "2026-12-09T18:03+08:00",
  "count": 449,
  "errors": [
-  "觀光署: 抓取失敗：https://media.taiwan.net.tw/XMLReleaseALL_public/activity_C_f.json (HTTP Error 404: Not Found)"
+  "觀光署: 所有網址都失敗：抓取失敗：https://media.taiwan.net.tw/XMLReleaseALL_public/activity_C_f.json (HTTP Error 404: Not Found)"
  ],
  "events": [
   {
