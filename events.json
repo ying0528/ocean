@@ -1,10 +1,26 @@
 {
- "updatedAt": "2026-12-09T18:04+08:00",
- "count": 449,
- "errors": [
-  "觀光署: 所有網址都失敗：抓取失敗：https://media.taiwan.net.tw/XMLReleaseALL_public/activity_C_f.json (HTTP Error 404: Not Found)"
- ],
+ "updatedAt": "2026-12-09T18:06+08:00",
+ "count": 500,
+ "errors": [],
  "events": [
+  {
+   "id": "t-Event_A15011300H_020610",
+   "title": "筑波霞浦林林自行車及舊草嶺環狀線自行車道完騎制霸活動",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://www.necoast-nsa.gov.tw/FileArtPic.ashx?id=654&w=960",
+   "startDate": "2025-05-08",
+   "endDate": "2126-02-26",
+   "time": "",
+   "venue": "",
+   "address": "新北市貢寮區福隆里外隆林街(北端入口)",
+   "city": "新北市",
+   "price": "",
+   "link": "https://www.necoast-nsa.gov.tw/News-Content.aspx?a=6&nid=1996&l=1",
+   "description": "凡取得【筑波霞浦林林自行車道】(日本茨城縣)及【舊草嶺環狀線自行車道】(臺灣)等2張完騎證書之參與者，即可兌換紀念品1份，數量有限送完為止；兌換方式可至本處福隆遊客中心或日本茨城縣指定網頁申請，如下：本處福隆遊客中心：現場出示2張完騎證書即可兌換。如已完成舊草嶺環狀線騎乘，因證書製作期間尚未取得證書者，由遊客中心櫃檯人…",
+   "source": "觀光署"
+  },
   {
    "id": "c-68ef6e8b07f374a51cc171c4",
    "title": "《定格微光》線上攝影展",
@@ -22,6 +38,24 @@
    "link": "https://www.waker.org.tw/",
    "description": "「那些微小卻讓人停下的瞬間，是我們一起創造的光景；當快門按下，也留下了被觸動的證據。」 【展覽資訊】 • 展出時間｜2025年10月15日 起（無期限展出） • 展出連結｜https://yuju869728.wixsite.com/waker 讓我們一起走進光影裡的故事，感受那份微光所帶來的力量與希望。 響應聯合國2…",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_382000000A_003655",
+   "title": "金工流轉—傳統與當代的交會",
+   "tags": [
+    "展覽"
+   ],
+   "image": "https://newtaipei.travel/image/69433/640x480",
+   "startDate": "2025-11-07",
+   "endDate": "2026-12-31",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市瑞芳區新北市立黃金博物館",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "本展覽以「金工流轉：傳統與當代的交會」為題，挑選本館典藏之傳統金飾42件與當代金工作品15件，規劃「珍藏老金飾」與「金工新藝象」兩展區，透過傳統與當代的並置，感受金屬工藝跨越時空與多元樣貌的魅力。",
+   "source": "觀光署"
   },
   {
    "id": "c-6955575326b32416dc3491e4",
@@ -867,6 +901,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_A15011300H_020611",
+   "title": "春遊東北角・壯圍迎新春 手作體驗與集章活動同步開跑",
+   "tags": [
+    "文創"
+   ],
+   "image": "https://www.necoast-nsa.gov.tw/UserFiles/image/news/20260209%20(6).jpg",
+   "startDate": "2026-02-09",
+   "endDate": "2126-02-26",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣壯圍鄉壯濱路二段196巷18號",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "https://www.necoast-nsa.gov.tw/Activity-News-Content.aspx?a=8&nid=2191&l=1",
+   "description": "春節連假就要走春！交通部觀光署東北角及宜蘭海岸國家風景區管理處(以下簡稱東北角管理處)春節初一（2/17）起至元宵節（3/3）期間，推出多項精彩活動，包括「春遊東北角 集章換限量小禮物」與「春節相約壯圍玩手作」，邀請民眾與家人朋友一起動手、慢遊東北角，度過充滿祝福與歡樂的春節假期。 集章換限量小禮物迎新年 初一（2/1…",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6a319df326b3243414ccd36d",
    "title": "林園拾光：穿越古城名園的百年風華",
    "tags": [
@@ -883,6 +935,24 @@
    "link": "",
    "description": "林園全新的常設展「林園拾光：穿越古城名園的百年風華」已於115年2月18日起正式開展囉！ 拾光，是拾起歷史留下的光，也是我們持續守護文化資產、讓記憶重新發亮的過程。 本次常設展從枋橋古城的建城歷程出發，帶您回顧板橋林家如何參與並形塑大臺北的發展軌跡，繼而了解林本源園邸的建造與發展脈絡，從園邸的誕生、進入公共視野，到歷經…",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_A15011000H_000287",
+   "title": "2026野柳石光-夜訪女王",
+   "tags": [
+    "表演"
+   ],
+   "image": "https://www.northguan-nsa.gov.tw/att/pic/11006092.jpg",
+   "startDate": "2026-02-26",
+   "endDate": "2126-02-26",
+   "time": "",
+   "venue": "",
+   "address": "新北市萬里區野柳里港東路167-1號",
+   "city": "新北市",
+   "price": "",
+   "link": "https://yehliu-nighttours.tw/mainssl/modules/MySpace/index.php?sn=yehliu&pg=ZC9751519",
+   "description": "野柳地質公園因獨特地質景觀與優質遊憩品質享譽國際，每年吸引大量國際旅客到訪，更受到國際媒體相繼報導，美國CNN曾譽為媲美太空以及獲選亞洲十大熱門打卡點。「野柳石光-夜訪女王」以夜間觀賞奇石地景，營造野柳夜間浪漫光環境為活動主軸，規劃具主題故事之光影互動及特效，搭配日間藝文表演、環境教育、地景保育課程等系列活動。",
+   "source": "觀光署"
   },
   {
    "id": "c-69fa478a26b3243414ccc5c1",
@@ -993,6 +1063,43 @@
    "link": "https://backcihu.tycg.gov.tw/index.aspx?openExternalBrowser=1",
    "description": "隱身於幽靜山水間的「後慈湖」，曾是歷史上運籌帷握的樞紐；如今，我們以嶄新的視角，再次輕扣這扇時光之門。《後慈湖．蔣生活》常設展，其中「蔣生活」的命名，意在雙關：既是講述「蔣家人的生活點滴」，也是邀您一同「講講生活」的本質。突破傳統史料的距離感，以生活化主題結合最新AI數位科技，重新喚醒這座空間的歷史記憶。從跨越時空的世…",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_382000000A_003811",
+   "title": "金鷹歸來：隆興閣掌中武林特展",
+   "tags": [
+    "展覽",
+    "表演"
+   ],
+   "image": "https://newtaipei.travel/image/71395/640x480",
+   "startDate": "2026-04-22",
+   "endDate": "2027-03-14",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市新莊區新莊文化藝術中心(2樓布袋戲文物館)",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "臺灣布袋戲歷經不同時期的發展，演變多樣演出型態、內涵，讓它得以不斷成長、深根，乃至茁壯，可說是臺灣三大偶戲中最具活力，且影響最為廣泛的一項戲劇藝術。在臺灣布袋戲發展歷程中，往往因師承不同而分出譜系，如洲、閣…等之別。然而在不同時代中創立的劇團，能傳承傳統；亦須開創格局。在雲林縣所謂「布袋戲故鄉」，有重要傳承系統，如「五…",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_003760",
+   "title": "阮ê海海人生-臺韓海洋文化交流特展",
+   "tags": [
+    "展覽"
+   ],
+   "image": "https://newtaipei.travel/image/71123/640x480",
+   "startDate": "2026-04-22",
+   "endDate": "2027-01-03",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市八里區博物館路200號",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "新北市擁有超過120公里多樣豐富的海岸線，這段區域的日常採集、漁撈與航行等海洋活動，累積珍貴的文化資產與全民記憶。本特展目標以新北市豐富的海洋生態與多樣人文地景為底蘊，結合考古研究，串連當代生活，深入探討臺灣與韓國海洋文化的人文內涵與生態永續。透過歷史與現代的交織，彰顯新北市的海洋文化資產及其傳承意義，並促進跨時代的文…",
+   "source": "觀光署"
   },
   {
    "id": "c-6a022afe26b3243414ccc75f",
@@ -1142,6 +1249,243 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_382000000A_003993",
+   "title": "馭風乘浪-古代南島船舶特展",
+   "tags": [
+    "展覽"
+   ],
+   "image": "https://newtaipei.travel/image/73123/640x480",
+   "startDate": "2026-07-24",
+   "endDate": "2027-05-09",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市八里區新北市立十三行博物館 第二特展廳",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "南島語族的傳統歌謠中常出現對「這裡」、「那裡」、「風」、「浪」的描寫，隱喻了數千年前祖先搭乘著船隻，馭風乘浪跨越太平洋的航海線索與遷徙記憶。海洋被視為神聖的空間，歌謠中包含向海洋、祖靈的祈禱，祈求平安及對海洋資源的尊敬。口傳的俚語也反映南島語族對於船的價值觀。",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_003888",
+   "title": "2026臺灣國際陶藝雙年展",
+   "tags": [
+    "展會",
+    "展覽"
+   ],
+   "image": "https://newtaipei.travel/image/71979/640x480",
+   "startDate": "2026-07-30",
+   "endDate": "2026-12-27",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市鶯歌區新北市立鶯歌陶瓷博物館 3樓特展室",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "由日本策展人大長智廣策劃，本展覽以「人與大地相會時」為主題，從當代陶藝出發，思考自然、生命、信仰、城市與文明如何在時間的流轉中彼此交會，開啟對人類存在與環境關係的重新觀看。透過「大地」、「循環」、「靈域」、「人工」4個子題，描繪人類如何在土地上生活、創造、信仰與延續文明，並藉由陶藝作為媒介，展開人與環境之間深層而持續的…",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_A15010000H_081733",
+   "title": "2026臺灣自行車旅遊節",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/b10127c3-1ab9-496b-b569-5fc41fe6c36a.jpg",
+   "startDate": "2026-09-01",
+   "endDate": "2026-12-31",
+   "time": "",
+   "venue": "",
+   "address": "臺北市松山區2026年活動地點尚未確定",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://taiwanbike.tw/",
+   "description": "臺灣的公路系統完善，再加上地形優勢，騎著自行車時還可邊欣賞沿路壯闊美景，在臺灣單車環島是最方便又享受的旅遊行程！「臺灣自行車節」系列活動就是以自行車旅遊活動，結合了各縣市的觀光與交通資源力量，呈現出多元與在地的文化旅遊特色。在好山好水的陪伴下，吸引全世界自行車愛好者都能來朝聖，提供國內外遊客們多樣豐富休憩旅遊體驗。 國…",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000346",
+   "title": "二結王公文化祭｜二結王公廟240週年系列活動",
+   "tags": [
+    "市集",
+    "節慶",
+    "表演"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28047/640x480_articles-image-7qr2sbjmska0cfrf3kv35a.jpg",
+   "startDate": "2026-09-19",
+   "endDate": "2026-12-23",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣五結鄉宜蘭境內",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "二結王公廟走過240年香火歲月，古公三王信仰長久守護地方，也承載著一代又一代居民與信徒的記憶。今年特別規劃三大慶典系列活動，結合祈安遶境、祈福法會、公益市集、平安福宴、王公論壇、音樂演出與煙火秀等，邀請全國信眾與鄉親朋友，共同迎接這場重要的文化盛會！",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_006675",
+   "title": "2026探索北橫永續遊程活動",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/116790/640x480",
+   "startDate": "2026-10-15",
+   "endDate": "2027-03-31",
+   "time": "",
+   "venue": "",
+   "address": "桃園市復興區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽風景管理處(03-3946061#127)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007097",
+   "title": "2026探索北橫｜搭乘北橫接駁趣・打卡集點換好禮",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/116743/640x480",
+   "startDate": "2026-10-15",
+   "endDate": "2026-12-31",
+   "time": "",
+   "venue": "",
+   "address": "桃園市復興區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "假期的北橫放鬆之旅，不用自己開車受累！搭乘假日免費接駁車輕鬆遊覽山林美景，還能拿限定好禮✨ 邊搭車邊玩，只要下載《遊桃園 APP》輕鬆定位打卡，集滿指定點數就能把限定好禮帶回家",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007099",
+   "title": "2026探索北橫｜北橫集好玩・兩點換好康",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/116745/640x480",
+   "startDate": "2026-10-16",
+   "endDate": "2026-12-31",
+   "time": "",
+   "venue": "",
+   "address": "桃園市復興區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "探索北橫山林風光，還能免費享用在地美味與特色體驗！豐富遊程邊玩邊集點，好康拿不完✨ 參考探索北橫遊程小旅行，走訪沿線景點並開啟《遊桃園 App》完成任務，只要集滿 2 點就能免費兌換在地好禮，讓旅程驚喜加倍",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004058",
+   "title": "碧潭地景裝置展-遇見小王子 漫遊碧潭間",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/73717/640x480",
+   "startDate": "2026-10-16",
+   "endDate": "2026-12-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市新店區碧潭風景區",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "【碧潭地景裝置展-遇見小王子 漫遊碧潭間】",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_006686",
+   "title": "2026大溪豆干旅遊節",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/116812/640x480",
+   "startDate": "2026-10-20",
+   "endDate": "2026-12-31",
+   "time": "",
+   "venue": "",
+   "address": "桃園市大溪區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽企劃暨國際科(03)3322101#6215)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004115",
+   "title": "金銀島——大航海時代東方的產金傳說",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/74435/640x480",
+   "startDate": "2026-10-22",
+   "endDate": "2027-08-22",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市瑞芳區金光路8號(新北市立黃金博物館 大地館3樓)",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "您有聽過「金銀島」的傳說嗎？",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007114",
+   "title": "2026天光威購節",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/116862/640x480",
+   "startDate": "2026-10-24",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "桃園市中壢區中壢銀河廣場（九和一街35號）",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽財團法人桃園市客家文化基金會(03-479-0322)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004083",
+   "title": "2026新北城市展",
+   "tags": [
+    "親子"
+   ],
+   "image": "https://newtaipei.travel/image/73797/640x480",
+   "startDate": "2026-10-29",
+   "endDate": "2026-12-27",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市三重區安芯路1號(三重安芯中心)",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "2026 新北城市展以「New Taipei Band：共奏未來」為主題，從新北多元的城市樣貌與日常生活出發，透過數位科技展演、城市願景、親子數位藝術、運動互動體驗、產業文化與在地美食等豐富內容，邀請市民從不同角度探索新北，感受城市發展與生活之間的連結。",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000176",
+   "title": "2026映像節(預計為11-12月辦理)",
+   "tags": [
+    "文創"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/27003/640x480_articles-image-ssdk922ko0i5-lf0ucnjmq.jpg",
+   "startDate": "2026-11-01",
+   "endDate": "2026-12-31",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣五結鄉中正路二段6之8號 (中興文化創意園區)",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "中興文化創意園區（以下簡稱本園區）自2017年試營運，即被賦予串連宜蘭縣內文化聚落、培養文化藝術軟實力與文創產業匯流旗艦基地之使命。",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6afbfa90eb43b0845c061f72",
    "title": "【療癒停靠站】AI 時代裡的手感溫度",
    "tags": [
@@ -1159,6 +1503,79 @@
    "link": "https://www.facebook.com/share/p/19j2Kb7B6u/",
    "description": "《療癒停靠站》松山機場登場 在AI時代找回藝術的手感溫度 在AI科技快速發展、資訊大量流動的時代，人們享受著科技帶來的便利，卻也更加渴望真實的情感連結。於臺北松山機場展出的《療癒停靠站》藝術展，以「AI時代裡的手感溫度」為核心，透過藝術創作，為來往旅人打造一處溫柔而富有情感的心靈停靠站。 機場是出發與抵達的交會點，也是…",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_376420000A_000363",
+   "title": "謝平安・龜遊傳藝｜跟著柑仔龜尋五福",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28165/640x480_articles-image-enisd3ccduaxumvmgqfm1g.jpg",
+   "startDate": "2026-11-03",
+   "endDate": "2027-01-03",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣五結鄉宜蘭傳藝園區魯班街及臨水街店家",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "柑仔龜帶你尋五福・走遍傳藝謝平安",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000376",
+   "title": "2026 紙廠電影院－中興57影展",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28200/640x480_articles-image-_bvfgwfut0crlsebe9icxa.jpg",
+   "startDate": "2026-11-07",
+   "endDate": "2026-12-12",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣五結鄉中興文化創意園區・57影視中心",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "️ 青春不只有一種模樣－在光影故事中，遇見每個階段的自己",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004068",
+   "title": "2026新北歡樂耶誕城",
+   "tags": [
+    "動漫",
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/73759/640x480",
+   "startDate": "2026-11-12",
+   "endDate": "2026-12-27",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市板橋區",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "2026新北歡樂耶誕城於11/13(五)盛大開城囉！萌幻「卡娜赫拉的小動物」，P助、粉紅兔兔，以及殭屍貓等人氣角色，一連45天化身最佳旅伴，邀請全台民眾搭乘奇幻熱氣球，展開一場充滿驚喜與想像的耶誕旅行，共度歡樂又夢幻的冬日「萌幻旅行」。",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004106",
+   "title": "形象與意境：泥塑的藝術語言-臺灣陶瓷雕塑學會聯展",
+   "tags": [
+    "展覽"
+   ],
+   "image": "https://newtaipei.travel/image/74366/640x480",
+   "startDate": "2026-11-12",
+   "endDate": "2026-12-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市鶯歌區文化路200號(鶯歌陶瓷博物館-陽光特展室)",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "陶瓷，不僅是生活中的實用器皿，更是承載當代美學與純粹藝術的雕塑媒材。「形象與意境：泥塑的藝術語言」為臺灣陶瓷雕塑學會會員聯展，匯聚國內多位陶藝藝術創作者。呼應本次展覽主題，藝術家們透過泥土溫潤的可塑性與高溫窯燒的淬鍊，在具象的「形象」捏塑與抽象的「意境」傳達之間，展開美學對話。",
+   "source": "觀光署"
   },
   {
    "id": "c-6ad706a2eb43549b707fe23e",
@@ -1197,6 +1614,96 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_382000000A_004082",
+   "title": "2026幻旅林園",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/73796/640x480",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市板橋區國定古蹟林本源園邸",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "百年古蹟化身光影秘境，邀你一起探索夜晚的林家花園！",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004080",
+   "title": "2026草嶺古道芒花季",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/73794/640x480",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市貢寮區草嶺古道沿線、福隆遊客中心至大里遊客中心及其周邊景點",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "每年秋季時節東北季風迎風吹拂，草嶺古道上漫山的白色芒花海有如點點飛絮，鋪上層疊巒山，為古道增色不少，每年吸引數萬遊客慕名前來。交通部觀光署東北角及宜蘭海岸國家風景區管理處，自2002年開始舉辦「芒花季」，112年獲觀光亮點獎-最佳國際推薦獎及10大活動體驗獎，今(115)年邁入第25年，本年度的芒花盛宴，除每周推出芒著…",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000382",
+   "title": "2026 草嶺古道芒花季",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28233/640x480_articles-image-kf2n_hsa5ksejxkirtyzyw.jpg",
+   "startDate": "2026-11-14",
+   "endDate": "2026-12-13",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣頭城鎮草嶺古道沿線、福隆遊客中心至大里遊客中心及其周邊景點",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "秋芒漫步草嶺古道－走進百年山徑，收藏山海間的金色秋景",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000365",
+   "title": "感恩十載謝平安系列活動｜文化展示Ｘ平安遶境Ｘ民俗體驗",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28167/640x480_articles-image-qx28yjvkjuqditr3z3jaqg.jpg",
+   "startDate": "2026-11-18",
+   "endDate": "2026-12-18",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣五結鄉宜蘭傳藝園區（廣孝堂、文昌祠、廟埕廣場、逗陣廣場）",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "「這一年，你最想感謝誰？」",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000375",
+   "title": "2026 礁溪溫泉燈花季",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28194/640x480_articles-image-i5kycn-dxuw46_5maqhh_a.png",
+   "startDate": "2026-11-19",
+   "endDate": "2027-02-21",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣礁溪鄉礁溪溫泉區",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "礁溪最亮的冬季派對來了！眾所期待的「2026礁溪溫泉燈花季」將於11月19日（四）閃耀登場！",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6ae19da726b3245efc753730",
    "title": "傳承─梓作坊師生斲琴展",
    "tags": [
@@ -1231,6 +1738,169 @@
    "link": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
    "description": "本展以臺灣水墨藝術教育的傳承與發展為核心，透過近代名家作品與黃光男教授的藝術創作，呈現水墨藝術在教學、創作與生命實踐中的多元面貌。從師法自然、寄情筆墨，到以物寓志、得意忘象，探索藝術家如何將生活經驗與情感思想轉化為獨特的心象表現，展現水墨藝術兼具審美與修身的精神內涵。藉由藝術教育與創作實踐的相互映照，引領觀眾理解傳統筆…",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_382000000A_004127",
+   "title": "府中15十五週年館慶「1 5ee More」",
+   "tags": [
+    "展覽",
+    "親子"
+   ],
+   "image": "https://newtaipei.travel/image/74472/640x480",
+   "startDate": "2026-11-30",
+   "endDate": "2026-12-31",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市板橋區府中路15號",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "光影交織15年，府中15迎來充滿活力的15歲生日！以「1 5ee MORE」為館慶精神，「1哥5弟」換上週年限定新裝，整個12月推出主題影展、特展、兒童影像工作坊及特別體驗，邀請大小朋友看電影、逛展覽、玩影像，一起成為這場青春電影的主角，在影像裡自由探索，發現更多精彩！",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004135",
+   "title": "日常魔法-電影院與我們的故事",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/74565/640x480",
+   "startDate": "2026-12-03",
+   "endDate": "2027-06-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市板橋區府中路15號(府中15 3F–5F 展覽室)",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "電影與電影院的登場為我們的日常娛樂施展了獨具魅力的魔法，為我們的日常生活、公共空間與世界想像帶來巨大的影響。",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_382000000A_004116",
+   "title": "115年冬季新北好茶",
+   "tags": [
+    "市集"
+   ],
+   "image": "https://newtaipei.travel/image/74436/640x480",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-20",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市坪林區新北市坪林茶業博物館旁廣場",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "《冬季新北好茶》一起來品好茶、逛市集、體驗茶文化魅力！",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376420000A_000383",
+   "title": "2026 冬戀蘭陽溫泉季",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.yilan.gov.tw/_api/content/images/articles/28235/640x480_articles-image-k1gb_lsj3umxpguvjy3sgg.png",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣礁溪鄉礁溪湯圍溝溫泉公園周邊",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "♨️ 2026冬戀蘭陽溫泉季－暖湯、音樂與璀璨燈海，感受宜蘭冬日浪漫",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007145",
+   "title": "《2026永續光環境創意展》",
+   "tags": [
+    "文創"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117542/640x480",
+   "startDate": "2026-12-04",
+   "endDate": "2027-03-01",
+   "time": "",
+   "venue": "",
+   "address": "桃園市中壢區中原文創園區10倉、戶外展區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽中原文創園區(03-4333833#220)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007147",
+   "title": "流動的空間—2026水彩的可能桃園水彩藝術展",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117852/640x480",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-27",
+   "time": "",
+   "venue": "",
+   "address": "桃園市桃園區桃園市政府文化局第一、二展覽室及2、3樓畫廊 (縣府路21號)",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭活動相關細節可電洽本府文化局 (03-3322592#8305)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_006854",
+   "title": "2026仙草嘉年華",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117329/640x480",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "桃園市楊梅區楊梅休閒農業區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "■相關內容請洽本府農業局03-3322101#5415、5416",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007127",
+   "title": "2026桃園富岡鐵道藝術生活節",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117271/640x480",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "桃園市楊梅區富岡火車站前廣場及周邊街區",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽本府文化局(03-3322592#8329)",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_376430000A_007134",
+   "title": "2026桃園藝術巡演楊梅場-FOCASA馬戲團《馬戲探險家》馬戲表演(配合富岡鐵道藝術 生活節)",
+   "tags": [
+    "表演"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117322/640x480",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "桃園市楊梅區富岡火車站前(富岡里成功路37 號)",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽桃園市政府文化局(03-3322592 #8313)",
+   "source": "觀光署"
   },
   {
    "id": "c-6aee09fa26b3245efc7537a5",
@@ -1495,6 +2165,27 @@
    "link": "https://www.opentix.life/program/2110249783535681537",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_382000000A_004126",
+   "title": "2026「LOVE匯新莊」學生社團耶誕音樂會",
+   "tags": [
+    "節慶",
+    "音樂",
+    "表演",
+    "親子"
+   ],
+   "image": "https://newtaipei.travel/image/74471/640x480",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-19",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市新莊區新莊宏匯廣場生活舞台",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "為增添耶誕跨年之節慶氣氛，特邀請本轄學校社團於宏匯廣場「生活舞台」區演出，結合宏匯廣場聖誕檔期行銷，預計吸引至少上千名民眾蒞臨同樂觀賞演出，並於活動後結伴同遊宏匯廣場享用美食，也就地利之便，添購禮物獎勵孩子傑出表現，增進家庭親子交流。",
+   "source": "觀光署"
   },
   {
    "id": "c-6ae8c3fa26b3245efc75377b",
@@ -1800,6 +2491,26 @@
    "link": "https://www.opentix.life/program/2095689964381159424",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_382000000A_004130",
+   "title": "新北歡樂耶誕城 萌幻巨星耶誕演唱會",
+   "tags": [
+    "節慶",
+    "音樂",
+    "表演"
+   ],
+   "image": "https://newtaipei.travel/image/74480/640x480",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市萬里區",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "超人氣歌手互尬拼場，從潮流到嘻哈、文青到R&B，今年更首度融合虛擬歌手，與當紅團體進行虛實共演！最精采的表演只在2026新北歡樂耶誕城!",
+   "source": "觀光署"
   },
   {
    "id": "c-6ac1380026b324165c32e58f",
@@ -2853,6 +3564,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_382000000A_004137",
+   "title": "2026深坑多福宴",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://newtaipei.travel/image/74644/640x480",
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-18",
+   "time": "16:00–15:59",
+   "venue": "",
+   "address": "新北市深坑區深坑街163號至集順廟135號",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "想在百年老街和家人、朋友一起吃辦桌嗎？今年12月18日，深坑老街將化身露天宴席，邀請大家圍坐圓桌，一次品嚐深坑在地名店、海灣假日酒店與總鋪師聯手打造的12道料理。",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6a435f1826b32427d0603f63",
    "title": "《神隱少女》舞台劇",
    "tags": [
@@ -3234,6 +3963,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_376430000A_007133",
+   "title": "2026桃園藝術巡演大園場-宋坤傳藝《酬神》擊樂表演",
+   "tags": [
+    "表演"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117320/640x480",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-19",
+   "time": "",
+   "venue": "",
+   "address": "桃園市大園區航空城博物館園區-05警戒區(桃航三路456巷60號)",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽桃園市政府文化局(03-3322592 #8313)",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6ad6504b26b3245efc7536ad",
    "title": "HSO市民管弦樂團定期音樂會系列二",
    "tags": [
@@ -3424,6 +4171,25 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_376430000A_007153",
+   "title": "中原文創聖誕節活動《逃跑薑餅人》",
+   "tags": [
+    "文創",
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117951/640x480",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-27",
+   "time": "",
+   "venue": "",
+   "address": "桃園市中壢區中原文創園區14倉",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽中原文創園區(03-4333833#220)",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6a8f1c1526b32434f4358069",
    "title": "來雲門共學 2026系列講座",
    "tags": [
@@ -3556,6 +4322,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_376430000A_007151",
+   "title": "桃園市客家文化館開館系列活動",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117943/640x480",
+   "startDate": "2026-12-19",
+   "endDate": "2027-01-30",
+   "time": "",
+   "venue": "",
+   "address": "桃園市龍潭區桃園市客家文化館 (中正路三林段500號)",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "￭相關細節可電洽客家事務局(03-4096682#5009)",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6a5125ff26b32427d0604198",
    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
    "tags": [
@@ -3611,6 +4395,24 @@
    "link": "https://www.opentix.life/program/2076992921786507264",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_A15010000H_081706",
+   "title": "2026臺北馬拉松",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/d33e38e7-f5a1-409a-af49-2b0e42814c08.jpg",
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-20",
+   "time": "",
+   "venue": "",
+   "address": "臺北市信義區臺北市市民廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.taipeicitymarathon.com/",
+   "description": "臺北馬拉松自西元1986年首次舉辦，為臺北市年度重要國際運動賽事，融合城市觀光，納入臺北各大特色地標。活動並取得國際馬拉松總會賽道認證及世界田徑總會菁英標籤認證，為臺灣第一個取得標籤認證的「市區馬拉松」賽事，每年吸引國內外許多菁英好手齊聚。※臺北馬拉松交通管制：詳情請參閱活動官網12/19，4點半至8點10分仁愛路12…",
+   "source": "觀光署"
   },
   {
    "id": "c-6a5125ed26b32427d0604190",
@@ -5197,6 +5999,45 @@
    "link": "https://www.opentix.life/program/2105917797508464641",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_376430000A_006685",
+   "title": "2027桃園跨年晚會",
+   "tags": [
+    "市集",
+    "節慶",
+    "音樂"
+   ],
+   "image": "https://travel.tycg.gov.tw/image/117911/640x480",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-01",
+   "time": "",
+   "venue": "",
+   "address": "桃園市大園區機捷A16橫山站旁航青路與群英大道口廣場",
+   "city": "桃園市",
+   "price": "",
+   "link": "",
+   "description": "今年最後一夜，桃園跨年邀你狂歡一整晚！11組實力卡司輪番登場，金曲、搖滾、嘻哈、流行音樂接力開唱，打造全場開麥的巨型合唱Party，還有超過60攤美食市集與璀璨煙火秀，歡迎大家12/31晚上7點來機捷A16橫山站旁，一起High唱、倒數迎接2027～",
+   "source": "觀光署"
+  },
+  {
+   "id": "t-Event_A15010000H_081802",
+   "title": "2027臺北最HIGH新年城-跨年晚會",
+   "tags": [
+    "節慶",
+    "表演"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/90ec97bc-2be3-4da8-8770-c2adedea5860.jpg",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-01",
+   "time": "",
+   "venue": "",
+   "address": "臺北市信義區臺北市市民廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
+   "description": "於臺北市政府前市民廣場舉辦大型展演活動，邀請國內外知名藝人及表演團體輪番表演，並搭配101新年大秀，與全世界民眾一起倒數迎向新年。",
+   "source": "觀光署"
   },
   {
    "id": "c-6af4a17a26b3245efc7537c0",
@@ -7474,6 +8315,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_A15010000H_081957",
+   "title": "2027 台北國際書展",
+   "tags": [
+    "展會"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/62603b1f-c189-48db-a0bf-2c0c3158c18a.jpg",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-21",
+   "time": "",
+   "venue": "",
+   "address": "臺北市信義區台北世界貿易中心展覽一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tibe.org.tw/",
+   "description": "以各種不同主題，帶領民眾進入閱讀的領域。並由各國輪流擔任書展主題國，並邀請各國出版社參加書展，使不同文化在書展會場中交流互動。每年均吸引來自超過30餘國、300家以上國內外出版社參展，50餘萬人次參觀，促進國內外出版、文化交流。",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6b18380026b3245efc753925",
    "title": "台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
    "tags": [
@@ -7588,6 +8447,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_A15010000H_081958",
+   "title": "2027 新北市平溪天燈節",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/5c8c089b-34a4-4de2-927f-8eb119be6aa1.jpg",
+   "startDate": "2027-02-20",
+   "endDate": "2027-02-27",
+   "time": "",
+   "venue": "",
+   "address": "新北市平溪區南山坪136號",
+   "city": "新北市",
+   "price": "",
+   "link": "https://newtaipei.travel/zh-tw/calendar/detail/3691",
+   "description": "新北市平溪天燈節自西元1999年辦理至今，儼然成為臺灣重要的國際意象，藉地方特色民俗文化，讓民眾體驗當地獨特的天燈文化，吸引國內外旅客造訪，活動更屢獲國際好評，如CNN、Discovery、國家地理雜誌，並獲讀者文摘推薦「40歲前要完成的40項旅遊清單」之一，除了將平溪地區在國際上的能見度再次提升，更將平溪帶向全世界！…",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6b0867d126b3245efc75389a",
    "title": "2027TIFA 假聲男高音雅各．奧林斯基《#LetsBaRock》",
    "tags": [
@@ -7623,6 +8500,26 @@
    "link": "https://www.opentix.life/program/2126228395618832385",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_A15010000H_082076",
+   "title": "2027新北燈會",
+   "tags": [
+    "文創",
+    "節慶",
+    "表演"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/ede35ac2-5e90-4843-a9eb-bc094ef15a79.jpg",
+   "startDate": "2027-02-20",
+   "endDate": "2027-03-08",
+   "time": "",
+   "venue": "",
+   "address": "新北市三重區新北大都會公園",
+   "city": "新北市",
+   "price": "",
+   "link": "",
+   "description": "自2018年舉辦，結合兩岸花燈工藝師傅，並邀請藝文團隊輪番上陣演出，開創兩岸傳統與創意燈藝之交流創舉，近年更邀請到日本東京都、宮城縣及青森縣等縣市共同參展，打造出台灣傳統燈節之品牌形象，並樹立新北市花燈特色，每年燈會皆吸引逾100萬以上遊客參觀。",
+   "source": "觀光署"
   },
   {
    "id": "c-6af7444326b3245efc7537d5",
@@ -8280,6 +9177,24 @@
    "source": "文化部"
   },
   {
+   "id": "t-Event_A15010000H_081964",
+   "title": "2027 臺北時裝週",
+   "tags": [
+    "節慶"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/4e074398-68c7-4bba-b017-f79c20d9f420.jpg",
+   "startDate": "2027-03-26",
+   "endDate": "2027-10-18",
+   "time": "",
+   "venue": "",
+   "address": "臺北市大安區空總臺灣當代文化實驗場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.facebook.com/tpefashionweek/?locale=zh_TW",
+   "description": "為扶植時尚產業創新發展及提升我國時尚產業國際能見度與形象，自西元2018年起開始辦理，迄今辦理9屆，定位成為亞洲四大時裝週(東京、首爾、上海、臺北)之一。",
+   "source": "觀光署"
+  },
+  {
    "id": "c-6b0867d326b3245efc7538a6",
    "title": "2027TIFA 哈希德．烏蘭登《無常之境》",
    "tags": [
@@ -8371,6 +9286,24 @@
    "link": "https://www.opentix.life/program/2117818490726178816",
    "description": "",
    "source": "文化部"
+  },
+  {
+   "id": "t-Event_A15010000H_082085",
+   "title": "2027宜蘭綠色博覽會",
+   "tags": [
+    "展會"
+   ],
+   "image": "https://www.taiwan.net.tw/att/event/7fb55ac1-9749-4384-a666-bfd9c2748837.jpg",
+   "startDate": "2027-03-28",
+   "endDate": "2027-05-10",
+   "time": "",
+   "venue": "",
+   "address": "宜蘭縣蘇澳鎮武荖坑路75號",
+   "city": "宜蘭縣",
+   "price": "",
+   "link": "",
+   "description": "宜蘭綠色博覽會於西元2000年創辦，融合文化藝術展演，創造園藝花卉地景，紮根環保生態教育，扶植農漁業產業轉型升級，帶動觀光休閒人潮，是宜蘭縣春季著名的大型環境教育旗艦活動。",
+   "source": "觀光署"
   },
   {
    "id": "c-6af7444326b3245efc7537d6",
