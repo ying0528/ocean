@@ -161,6 +161,23 @@ TAG_RULES = [
 ]
 
 
+# 不收的活動類型（海風月刊指定排除）：母嬰婦幼兒、華山烏梅劇院、公益、社會關懷、
+# 建築建造、金融、職涯發展、永續、宗教。只比對標題和地點，避免誤殺。
+EXCLUDE_RE = re.compile(
+    r"母嬰|婦幼|孕|嬰|幼兒|兒童|親子|寶寶|育兒"
+    r"|公益|基金會|寄養|慈善|義賣|關懷|弱勢|身障|長照|社福"
+    r"|建築|建材|營建|營造"
+    r"|金融|理財|投資|保險|銀行|證券|[Ff]in[Tt]ech"
+    r"|職涯|求職|就業|徵才|職場|履歷"
+    r"|永續|淨零|ESG|減碳|碳中和|環保|循環經濟|減塑|SDGs"
+    r"|宗教|佛教|佛事|媽祖|宮廟|教會|基督|禪修|法會|道教|天主")
+EXCLUDE_VENUE_RE = re.compile(r"烏梅劇院")
+
+
+def excluded(title, venue=""):
+    return bool(EXCLUDE_RE.search(title or "") or EXCLUDE_VENUE_RE.search(venue or ""))
+
+
 def title_type(title):
     """只看標題判斷主分類；判斷不出來回傳 None。"""
     return next((t for t, p in TYPE_RULES if re.search(p, title or "")), None)
@@ -184,6 +201,8 @@ def make(source, title, start, end, link, venue, image="", city="臺北市", def
     if not title or not (start or end):
         return None
     end = end or start
+    if excluded(title, venue):
+        return None
     if end < TODAY or (start and start > HORIZON):
         return None
     typ, tags = classify(title, extra, default_type=default_type)

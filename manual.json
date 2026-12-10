@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T12:30+08:00",
+ "updatedAt": "2026-12-10",
  "events": [
   {
    "id": "w-53b2a5e2e7",
@@ -1081,6 +1081,47 @@
    "source": "海風月刊提供",
    "status": "pending",
    "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-6eaba7ac86",
+   "image": "",
+   "hours": "",
+   "price": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "假面騎士空我 25 週年紀念：超 Kuuga 展",
+   "type": "展覽",
+   "tags": [
+    "動漫",
+    "熱門IP"
+   ],
+   "startDate": "2027-01-12",
+   "endDate": "2027-04-11",
+   "venue": "三創生活園區 6F INCUBASE Arena",
+   "city": "臺北市",
+   "link": "https://news.gamebase.com.tw/news/detail/99442112",
+   "description": "主辦：野獸國、INCUBASE Arena、東映。12/1 起 Klook 預售（早鳥票、真骨彫套票）。"
+  },
+  {
+   "id": "w-8778879d28",
+   "image": "",
+   "hours": "",
+   "price": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-05",
+   "endDate": "2027-01-10",
+   "venue": "臺北大巨蛋秀泰影城 2F 售票大廳",
+   "city": "臺北市",
+   "link": "https://zeekmagazine.com/archives/269076",
+   "description": "主辦：野獸國。電影 12/16 上映；憑票根滿額送海報。"
   }
  ]
 }
