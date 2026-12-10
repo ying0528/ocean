@@ -1032,6 +1032,46 @@
    "status": "pending",
    "foundAt": "2026-12-10",
    "imageTried": true
+  },
+  {
+   "id": "w-e9bf89344a",
+   "title": "JOGUMAN 快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-12-04",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "松山文創園區 創意空間",
+   "city": "臺北市",
+   "price": "",
+   "link": "",
+   "description": "網路搜尋不到，來源為官方社群",
+   "source": "海風月刊提供",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-fc09089361",
+   "title": "《甄嬛傳》快閃店：熹妃回宮",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-12-15",
+   "endDate": "",
+   "hours": "",
+   "venue": "地點待確認",
+   "city": "臺北市",
+   "price": "",
+   "link": "",
+   "description": "結束日期與地點待確認；網路搜尋不到，來源為官方社群",
+   "source": "海風月刊提供",
+   "status": "pending",
+   "foundAt": "2026-12-10"
   }
  ]
 }
