@@ -20,7 +20,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-6049377b01",
@@ -41,7 +42,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-199ce77396",
@@ -83,7 +85,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-96606fc3b5",
@@ -92,7 +95,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://img.skmbuy.com.tw/App_Images/727/Page/2026/1201/c9d4f82e-8f6e-4b53-8e8a-815e15f75954.jpg.webp",
    "startDate": "2026-10-24",
    "endDate": "2026-12-06",
    "hours": "",
@@ -104,7 +107,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-09c3e2e713",
@@ -158,7 +162,7 @@
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/16/35523366.png&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600",
    "startDate": "2026-11-16",
    "endDate": "2026-12-31",
-   "hours": "",
+   "hours": "1",
    "venue": "有點市 松菸旗艦店",
    "city": "臺北市",
    "price": "",
@@ -167,7 +171,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-42a8602bf3",
@@ -220,7 +225,7 @@
    "image": "https://jioujiou.tw/wp-content/uploads/2024/12/台北展覽.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "0",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "預售$298、展期$380",
@@ -229,7 +234,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-343104b222",
@@ -250,7 +256,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-5a94caee27",
@@ -271,7 +278,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-b7612b6501",
@@ -450,7 +458,7 @@
    "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/10/22220649/2026octmorefunbh3twevent42.webp",
    "startDate": "2026-10-23",
    "endDate": "2026-12-27",
-   "hours": "",
+   "hours": "0",
    "venue": "三創生活園區 SORA LINK 8F",
    "city": "臺北市",
    "price": "",
@@ -459,7 +467,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-edbeb0b488",
@@ -480,7 +489,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-5117dcabf3",
@@ -501,7 +511,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-23fef058dd",
@@ -522,7 +533,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-01087fc103",
@@ -564,7 +576,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-c2ca3c796d",
@@ -606,7 +619,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-45afaa710d",
@@ -627,7 +641,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-f14b4502b7",
@@ -648,7 +663,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-8e49cdac37",
@@ -689,7 +705,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-3f6443f471",
@@ -752,7 +769,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-2fa0b02d44",
@@ -773,7 +791,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-5c9e5b8546",
@@ -803,7 +822,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://assets.kktix.io/upload_images/596727/7589ec9a4aadde41_original.png",
    "startDate": "2026-12-04",
    "endDate": "2026-12-27",
    "hours": "11:30–19:30，週三公休",
@@ -815,7 +834,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-c6990ed761",
@@ -836,7 +856,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-e715b0e7a2",
@@ -865,10 +886,10 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://news.toranoana.jp/wp-content/uploads/2026/11/58d8d372faa9dedeec265f27601844c1.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-27",
-   "hours": "",
+   "hours": "一",
    "venue": "虎之穴台北店（台北市中正區開封街一段2號1F）",
    "city": "臺北市",
    "price": "",
@@ -877,7 +898,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-9411b95e08",
@@ -980,7 +1002,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-3035a34ce2",
@@ -1022,7 +1045,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-e9bf89344a",
@@ -1105,7 +1129,8 @@
    "city": "臺北市",
    "link": "https://zeekmagazine.com/archives/269076",
    "description": "主辦：野獸國。電影 12/16 上映；憑票根滿額送海報。",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-275a853c9c",
@@ -1125,11 +1150,13 @@
    "city": "臺北市",
    "link": "https://www.4gamers.com.tw/news/detail/83742/-jojos-bizarre-adventure-golden-wind-hechalou-tea",
    "price": "周邊加購 NT$118–548",
-   "description": "4款雙面角色杯；周邊兩波：12/5 撲克牌188、布加拉提提袋298、保溫袋118、T恤548；12/12 喬魯諾提袋298、性感手槍購物袋498。拍聯名杯＋人形立牌發 Threads 送 A3 海報。結束日未公布（售完為止）。"
+   "description": "4款雙面角色杯；周邊兩波：12/5 撲克牌188、布加拉提提袋298、保溫袋118、T恤548；12/12 喬魯諾提袋298、性感手槍購物袋498。拍聯名杯＋人形立牌發 Threads 送 A3 海報。結束日未公布（售完為止）。",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-e5a6a6fe20",
-   "image": "",
+   "image": "https://cdn2.ettoday.net/images/9033/e9033337.jpg",
    "hours": "",
    "source": "每週搜尋",
    "status": "pending",
@@ -1145,7 +1172,9 @@
    "city": "臺北市",
    "link": "https://travel.ettoday.net/article/3278394.htm",
    "price": "周邊加購 NT$19 起",
-   "description": "大杯飲料換聯名紙杯（11月底起，4款）；12/3 起保溫杯499、針織袋199等4款周邊；8家主題布置門市。結束日未公布（用完為止）。"
+   "description": "大杯飲料換聯名紙杯（11月底起，4款）；12/3 起保溫杯499、針織袋199等4款周邊；8家主題布置門市。結束日未公布（用完為止）。",
+   "imageTried": true,
+   "hoursTried": true
   }
  ]
 }
