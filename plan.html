@@ -24,7 +24,7 @@
   .step h2 small{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px}
   .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   input,select{font:inherit;padding:7px 10px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
-  .seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+  .seg{display:inline-flex;flex-wrap:wrap;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
   .seg button{border-radius:0;background:transparent}
   .seg button.on{background:var(--navy);color:#fff}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -75,6 +75,12 @@
         <button data-m="only">只看本週末</button>
       </span>
       <input type="search" id="q" placeholder="搜尋名稱、地點" style="flex:1;min-width:160px">
+    </div>
+    <div class="row" style="margin-top:8px" id="typeRow">
+      <span class="sub" style="color:var(--muted)">類型</span>
+      <span class="seg" id="types"><button data-t="" class="on">全部</button><button data-t="展覽">展覽</button><button data-t="快閃店">快閃店</button><button data-t="市集&amp;活動">市集&amp;活動</button><button data-t="聯名">聯名</button></span>
+      <span class="sub" style="color:var(--muted)">細類</span>
+      <span class="seg" id="tagsSeg"><button data-g="" class="on">全部</button><button data-g="動漫">動漫</button><button data-g="熱門IP">熱門IP</button><button data-g="藝文">藝文</button><button data-g="音樂">音樂</button><button data-g="遊戲">遊戲</button><button data-g="其他">其他</button></span>
     </div>
     <div class="sub" style="color:var(--muted);margin-top:6px" id="modeHint"></div>
   </section>
@@ -144,7 +150,7 @@ function placeOf(v){
   return (v.split(/[ （(，,]/)[0]||"其他地點").trim();
 }
 
-let EVENTS=[], mode="open", stops=[], titleEdited=false;
+let EVENTS=[], mode="open", stops=[], titleEdited=false, ftype="", ftag="";
 
 async function fetchJSON(f){
   for(const u of [RAW(f), f+"?t="+Date.now()]){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
@@ -168,7 +174,7 @@ function inWindow(e){
 }
 function visible(){
   const q=$("#q").value.trim().toLowerCase();
-  return EVENTS.filter(inWindow).filter(e=>!q||(e.title+" "+(e.venue||"")+" "+e.place).toLowerCase().includes(q));
+  return EVENTS.filter(inWindow).filter(e=>(!ftype||e.type===ftype)&&(!ftag||(e.tags||["其他"]).includes(ftag))).filter(e=>!q||(e.title+" "+(e.venue||"")+" "+e.place).toLowerCase().includes(q));
 }
 
 function evRow(e,checkbox,checked){
@@ -288,8 +294,10 @@ function hint(){
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
+  if(t.parentElement&&t.parentElement.id==="types"){ftype=t.dataset.t;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));renderPlaces();return}
+  if(t.parentElement&&t.parentElement.id==="tagsSeg"){ftag=t.dataset.g;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));renderPlaces();return}
   if(t.parentElement&&t.parentElement.id==="mode"){mode=t.dataset.m;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));hint();renderAll();return}
-  if(t.dataset.add){const p=t.dataset.add;const ids=EVENTS.filter(x=>x.place===p&&inWindow(x)).map(x=>x.id);
+  if(t.dataset.add){const p=t.dataset.add;const ids=visible().filter(x=>x.place===p).map(x=>x.id); // 依目前的類型／細類篩選預先勾選
     stops.push({place:p,label:p,time:"",picked:new Set(ids)});renderAll();return}
   const st=t.closest(".stop");
   if(st){const i=+st.dataset.i;
