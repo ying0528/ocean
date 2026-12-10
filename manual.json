@@ -1295,6 +1295,26 @@
    "city": "臺北市",
    "link": "https://www.artists.tw/gigs/city/taipei/",
    "description": "夜間聲浴場次需購票。"
+  },
+  {
+   "id": "w-ba08cc8a9e",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "新北歡樂耶誕城 萌幻巨星耶誕演唱會",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "18:00-22:00",
+   "price": "免費（依現場人流管制）",
+   "venue": "新北市市民廣場（板橋）",
+   "city": "新北市",
+   "link": "https://applealmond.com/posts/335194",
+   "description": "壓軸：盧廣仲、玖壹壹。"
   }
  ]
 }
