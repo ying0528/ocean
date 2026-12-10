@@ -295,26 +295,6 @@
    "imageTried": true
   },
   {
-   "id": "w-4e06d35c84",
-   "title": "《真珠美人魚》POP-UP SHOP",
-   "type": "快閃店",
-   "tags": [
-    "動漫"
-   ],
-   "image": "",
-   "startDate": "2026-12-18",
-   "endDate": "2027-04-06",
-   "hours": "",
-   "venue": "華山1914",
-   "city": "臺北市",
-   "price": "",
-   "link": "",
-   "description": "尚未找到官方或新聞來源，請確認",
-   "source": "每週搜尋",
-   "status": "pending",
-   "foundAt": "2026-12-10"
-  },
-  {
    "id": "w-43b95a59a6",
    "title": "台北蚤之市 第三十三回",
    "type": "市集&活動",
@@ -826,15 +806,16 @@
    "image": "",
    "startDate": "2026-12-04",
    "endDate": "2026-12-27",
-   "hours": "",
-   "venue": "草咖啡",
+   "hours": "11:30–19:30，週三公休",
+   "venue": "草咖啡 KUSA CAFE（台北市中正區博愛路52號1F）",
    "city": "臺北市",
-   "price": "",
-   "link": "",
-   "description": "尚未找到官方或新聞來源，請確認",
+   "price": "免費（首日及週末需 KKTIX 預約）",
+   "link": "https://kusa.kktix.cc/events/202612given00",
+   "description": "主辦：KUSA",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-c6990ed761",
