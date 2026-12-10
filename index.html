@@ -78,6 +78,14 @@
   .more button{border:1.5px solid var(--line)}
 
   dialog{border:0;border-radius:16px;padding:20px;max-width:560px;width:94vw;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+  .imgbox{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+  .imgdrop{border:2px dashed var(--line);border-radius:12px;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:var(--muted);font-size:13px;outline:none;overflow:hidden;caret-color:transparent}
+  .imgdrop:focus{border-color:var(--navy)}
+  .imgdrop img{max-width:100%;max-height:220px;border-radius:8px;display:block}
+  .imgbtns{display:flex;gap:6px;flex-wrap:wrap}
+  .imgbtns .pick,.imgbtns button{font:inherit;font-size:13px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+  .imgstatus{font-size:12.5px}
+  .imgstatus.err{color:#c2573a}
   dialog::backdrop{background:rgba(20,30,60,.4)}
   dialog h2{margin:0 0 10px;font-size:19px}
   dialog p,dialog li{font-size:14px}
@@ -177,7 +185,16 @@
     <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
     <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
     <label>活動票價<input id="f_price" placeholder="免費入場／NT$390起"></label>
-    <label class="full">圖片網址<input id="f_image" placeholder="https://…"></label>
+    <div class="full imgbox">圖片
+      <div class="imgdrop" id="imgDrop" contenteditable="true" spellcheck="false" aria-label="貼上圖片"><img id="imgPrev" alt="" hidden><span id="imgHint" contenteditable="false">複製圖片後，點這裡按「貼上」（電腦按 Ctrl+V／⌘V）</span></div>
+      <div class="imgbtns">
+        <label class="pick">🖼️ 從相簿選圖<input type="file" id="f_file" accept="image/*" hidden></label>
+        <button type="button" id="pasteBtn">📋 貼上剪貼簿圖片</button>
+        <button type="button" id="clearImg">移除圖片</button>
+      </div>
+      <input id="f_image" placeholder="或貼上圖片網址 https://…">
+      <div id="imgStatus" class="imgstatus"></div>
+    </div>
     <label class="full">官方連結（官網／IG／FB）<input id="f_link" placeholder="https://…"></label>
     <label class="full">備註／介紹<textarea id="f_desc" rows="2"></textarea></label>
   </div>
@@ -402,10 +419,60 @@ function openEditor(e){
   $("#f_title").value=v("title");$("#f_type").value=v("type","快閃店");$("#f_city").value=v("city","臺北市");
   $("#f_start").value=v("startDate");$("#f_end").value=v("endDate");$("#f_venue").value=v("venue");
   $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_desc").value=v("description");
+  showPrev(safeUrl(v("image")));imgMsg("");
   $("#editor").showModal();
 }
+// ---- 圖片：從相簿選、貼上 → 壓縮 → 上傳到 GitHub（images/） ----
+let uploading=false;
+function showPrev(url){const im=$("#imgPrev");if(url){im.src=url;im.hidden=false;$("#imgHint").hidden=true}else{im.hidden=true;im.removeAttribute("src");$("#imgHint").hidden=false}}
+function imgMsg(t,err){const el=$("#imgStatus");el.textContent=t||"";el.className="imgstatus"+(err?" err":"")}
+function shrink(file,max=1600){return new Promise((res,rej)=>{
+  const url=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");
+    c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);
+    g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(b=>b?res(b):rej(new Error("轉檔失敗")),"image/jpeg",.86)};
+  im.onerror=()=>rej(new Error("讀不到這張圖片"));im.src=url;})}
+function blob64(b){return new Promise(r=>{const f=new FileReader();f.onload=()=>r(String(f.result).split(",")[1]);f.readAsDataURL(b)})}
+async function uploadImage(file){
+  if(!file||!/^image\//.test(file.type)){imgMsg("這不是圖片檔",1);return}
+  if(!isAdmin()){imgMsg("上傳圖片需要管理金鑰",1);return}
+  uploading=true;$("#edSave").disabled=true;
+  const local=URL.createObjectURL(file);showPrev(local);imgMsg("上傳中…");
+  try{
+    const blob=await shrink(file),t=new Date();
+    const path=`images/${t.getFullYear()}${String(t.getMonth()+1).padStart(2,"0")}/${t.getTime().toString(36)}${Math.random().toString(36).slice(2,6)}.jpg`;
+    const r=await fetch(`${API}/contents/${path}`,{method:"PUT",headers:{...hdr(),"Content-Type":"application/json"},
+      body:JSON.stringify({message:"上傳活動圖片",content:await blob64(blob),branch:BRANCH})});
+    if(!r.ok)throw new Error("GitHub 回應 "+r.status);
+    const url=`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}`;
+    $("#f_image").value=url;imgMsg(`✓ 已上傳（${Math.round(blob.size/1024)} KB），記得按「儲存並上架」`);
+  }catch(e){imgMsg("上傳失敗："+e.message,1);showPrev($("#f_image").value.trim())}
+  finally{uploading=false;$("#edSave").disabled=false}
+}
+$("#f_file").onchange=e=>{const f=e.target.files[0];e.target.value="";uploadImage(f)};
+$("#imgDrop").addEventListener("paste",e=>{
+  e.preventDefault();
+  const item=[...(e.clipboardData?.items||[])].find(i=>i.type.startsWith("image/"));
+  if(item){uploadImage(item.getAsFile());return}
+  const txt=(e.clipboardData?.getData("text")||"").trim();
+  if(/^https?:\/\//.test(txt)){$("#f_image").value=txt;showPrev(txt);imgMsg("已填入圖片網址")}
+  else imgMsg("剪貼簿裡沒有圖片",1);
+});
+$("#imgDrop").addEventListener("beforeinput",e=>{if(e.inputType!=="insertFromPaste")e.preventDefault()});
+$("#imgDrop").addEventListener("drop",e=>{e.preventDefault();uploadImage(e.dataTransfer.files[0])});
+$("#imgDrop").addEventListener("dragover",e=>e.preventDefault());
+$("#pasteBtn").onclick=async()=>{
+  try{
+    const items=await navigator.clipboard.read();
+    for(const it of items){const t=it.types.find(x=>x.startsWith("image/"));if(t){const b=await it.getType(t);uploadImage(new File([b],"paste."+t.split("/")[1],{type:t}));return}}
+    imgMsg("剪貼簿裡沒有圖片",1);
+  }catch(e){imgMsg("瀏覽器不讓讀剪貼簿，請點上面的框框後按「貼上」",1)}
+};
+$("#clearImg").onclick=()=>{$("#f_image").value="";showPrev("");imgMsg("")};
+$("#f_image").addEventListener("input",()=>showPrev(safeUrl($("#f_image").value.trim())));
 $("#edCancel").onclick=()=>$("#editor").close();
 $("#edSave").onclick=()=>{
+  if(uploading){toast("圖片還在上傳，等一下");return}
   const data={title:$("#f_title").value.trim(),type:$("#f_type").value,city:$("#f_city").value,
     tags:[...document.querySelectorAll("#f_tags input:checked")].map(i=>i.value),
     startDate:$("#f_start").value,endDate:$("#f_end").value||$("#f_start").value,venue:$("#f_venue").value.trim(),

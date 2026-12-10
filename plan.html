@@ -239,7 +239,7 @@ function renderPages(){
   if(plan.stops.length<2)probs.push("行程至少要 2 個地點");
   plan.stops.forEach(s=>{if(!s.events.length)probs.push(`第 ${s.no} 站沒有勾選活動`)});
   const noImg=evs.filter(e=>!e.image).map(e=>e.title);
-  if(noImg.length)probs.push(`缺圖片（每個活動都要有圖）：${noImg.join("、")}——請先到活動雷達按「編輯」補圖片網址`);
+  if(noImg.length)probs.push(`缺圖片（每個活動都要有圖）：${noImg.join("、")}——請先到活動雷達按「編輯」，從相簿選圖或直接貼上圖片`);
   const noInfo=evs.filter(e=>!e.hours||!e.price).map(e=>e.title);
   if(noInfo.length)probs.push(`缺營業時間或票價：${noInfo.join("、")}（可以先送，Claude 會再查；查不到會標「請確認」）`);
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
