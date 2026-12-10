@@ -333,12 +333,12 @@
    "image": "",
    "startDate": "2026-12-24",
    "endDate": "2026-12-27",
-   "hours": "",
-   "venue": "華山1914",
+   "hours": "11:00-20:00",
+   "venue": "華山1914文創園區 華山劇場、金八廣場",
    "city": "臺北市",
    "price": "",
-   "link": "",
-   "description": "尚未找到官方或新聞來源，請確認",
+   "link": "https://tw.trip.com/guide/events/%E8%81%96%E8%AA%95%E7%AF%80.html",
+   "description": "",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -1315,6 +1315,227 @@
    "city": "新北市",
    "link": "https://applealmond.com/posts/335194",
    "description": "壓軸：盧廣仲、玖壹壹。"
+  },
+  {
+   "id": "w-bed6ff1784",
+   "title": "攤玩聖誕市集（第一週）",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-20",
+   "hours": "14:00-20:00",
+   "venue": "西門町電影公園",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-e2d7a2849d",
+   "title": "攤玩聖誕市集（聖誕連假）",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "hours": "14:00-20:00",
+   "venue": "西門町電影公園",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-c113c9cfef",
+   "title": "好日市集「聖誕節的形狀」",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "13:00-19:00",
+   "venue": "松山文創園區 文創大街",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://gds.apothecary1969.com/web/activity/activity.jsp",
+   "description": "送禮與心意主題策展市集",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-316aef61c3",
+   "title": "2026 北流耶誕小鎮",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "image": "",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "13:00-22:00",
+   "venue": "臺北流行音樂中心 陽光廣場",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5661849",
+   "description": "38 組音樂人演出＋市集",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-c641cb3e82",
+   "title": "台北風情聖誕嘉年華 飛行船市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "12:00-20:00",
+   "venue": "圓山花博公園 入口廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://jstmarket.tw/news/monthly-markets-202612",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-83d70e4f9e",
+   "title": "四四南村×新動「南村耶耶YA！」市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "11:00-18:00",
+   "venue": "四四南村",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://jstmarket.tw/news/monthly-markets-202612",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-f69aa61b90",
+   "title": "斜槓職人市集：聖誕童話·冬日好時光",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-20",
+   "hours": "13:00-20:00（僅 12/12-13、12/19-20）",
+   "venue": "美麗華 1F 海景大道",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twmarket.tw/2026-12-1212-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E7%BE%8E%E9%BA%97%E8%8F%AF-%E6%96%9C%E6%A7%93%E8%81%B7%E4%BA%BA%E5%B8%82%E9%9B%86%EF%BC%9A%E8%81%96%E8%AA%95%E7%AB%A5%E8%A9%B1%C2%B7%E5%86%AC%E6%97%A5/",
+   "description": "只有兩個週末開",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-96b6220b5f",
+   "title": "台北車站「星願奇蹟之森」限時耶誕市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "台北車站 大廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://jstmarket.tw/news/monthly-markets-202612",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-14c43e3fcc",
+   "title": "臺北最High新年城－2027跨年晚會",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "image": "",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-01",
+   "hours": "12/31 19:00-1/1 01:00",
+   "venue": "台北市政府前市民廣場",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://news.ebc.net.tw/news/living/584748",
+   "description": "A-Lin、YENA、盧廣仲、5566、八三夭、麋先生等；午夜 101 煙火",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-29a7d83366",
+   "title": "2027閃耀新北1314跨河煙火",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "image": "",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "hours": "16:00-21:15（煙火 20:27）",
+   "venue": "淡水金色水岸廣場",
+   "city": "新北市",
+   "price": "免費",
+   "link": "https://life.tw/new-year-eve",
+   "description": "市集、舞台：江美琪、范逸臣等",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-5d750e5282",
+   "title": "蔚藍檔案 Only7",
+   "type": "市集&活動",
+   "tags": [
+    "動漫",
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "hours": "",
+   "venue": "台北市客家文化中心",
+   "city": "臺北市",
+   "price": "NT$250",
+   "link": "https://www.doujin.com.tw/events",
+   "description": "主辦：黑面龍動漫潮流工作室",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
   }
  ]
 }
