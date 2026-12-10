@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:54+08:00",
+ "updatedAt": "2026-12-10T15:56+08:00",
  "count": 65,
  "sources": {
   "華山文創園區": 31,
@@ -38,7 +38,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1795423946_cf728f8784a14346e9a7.jpg",
    "startDate": "2026-01-29",
    "endDate": "2027-06-30",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -56,7 +56,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1783060163_9706d81259d5cc1398b9.jpg",
    "startDate": "2026-01-31",
    "endDate": "2026-12-31",
-   "hours": "9",
+   "hours": "19:00-22:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -74,7 +74,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/S__90046467_26072515373489831.jpg",
    "startDate": "2026-07-28",
    "endDate": "2027-05-31",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 芳釀所",
    "city": "臺北市",
    "price": "",
@@ -92,7 +92,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/Dachun_1080px_1.jpg",
    "startDate": "2026-09-07",
    "endDate": "2027-01-04",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 芳釀所",
    "city": "臺北市",
    "price": "",
@@ -110,7 +110,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/bobirdpromo_%E5%B7%A5%E4%BD%9C%E5%8D%80%E5%9F%9F%201%20%E8%A4%87%E6%9C%AC%20(1)%20(1)%20(1).png",
    "startDate": "2026-10-01",
    "endDate": "2027-01-04",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 芳釀所",
    "city": "臺北市",
    "price": "",
@@ -129,7 +129,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1600x700.jpg",
    "startDate": "2026-10-09",
    "endDate": "2026-12-20",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 東3A館 / 藝術西街",
    "city": "臺北市",
    "price": "",
@@ -147,7 +147,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/NONG_1920x1080.jpg",
    "startDate": "2026-10-14",
    "endDate": "2026-12-13",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中4E館 配電室",
    "city": "臺北市",
    "price": "",
@@ -165,7 +165,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1792051033_b243cb6763e3dabae692.jpg",
    "startDate": "2026-10-17",
    "endDate": "2027-03-26",
-   "hours": "0",
+   "hours": "10:00–19:00（例假日11:00-20:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -183,7 +183,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A2%A8%E6%99%AF%E6%AD%A3%E5%9C%A8%E7%99%BC%E7%94%9F_%E8%8F%AF%E5%B1%B1_1080x800%20(3).jpg",
    "startDate": "2026-10-21",
    "endDate": "2026-12-27",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 西7-2館",
    "city": "臺北市",
    "price": "",
@@ -201,7 +201,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793865781_41f63d214ee9a7f31619.jpg",
    "startDate": "2026-10-28",
    "endDate": "2026-12-13",
-   "hours": "1",
+   "hours": "11:00-19:00（最後入場 18:30）",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -219,7 +219,7 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6164_2.jpg",
    "startDate": "2026-10-29",
    "endDate": "2026-12-27",
-   "hours": "3",
+   "hours": "13:00-17:00",
    "venue": "國立臺灣科學教育館",
    "city": "臺北市",
    "price": "",
@@ -237,7 +237,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
    "startDate": "2026-10-30",
    "endDate": "2027-01-05",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中3B 1F 玻璃屋",
    "city": "臺北市",
    "price": "",
@@ -255,7 +255,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA-1920x1080px.png",
    "startDate": "2026-10-30",
    "endDate": "2027-01-12",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 芳釀所",
    "city": "臺北市",
    "price": "",
@@ -273,7 +273,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%9C%96%E7%89%871.png",
    "startDate": "2026-10-30",
    "endDate": "2027-01-04",
-   "hours": "0",
+   "hours": "2026202710.30(五)01.04(一)11:00~19:00假日時間：11:00-20:00",
    "venue": "華山文創園區 小確幸前廣場",
    "city": "臺北市",
    "price": "",
@@ -309,7 +309,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793351083_354fd9c525c1f2d17f93.jpg",
    "startDate": "2026-11-06",
    "endDate": "2027-01-03",
-   "hours": "1",
+   "hours": "11:00-23:15",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -327,7 +327,7 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
    "startDate": "2026-11-07",
    "endDate": "2027-11-14",
-   "hours": "日",
+   "hours": "平日09:00-17:00假日及寒暑假09:00-18:00",
    "venue": "國立臺灣科學教育館",
    "city": "臺北市",
    "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
@@ -363,7 +363,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
    "startDate": "2026-11-09",
    "endDate": "2026-12-12",
-   "hours": "0",
+   "hours": "202611.09(一)12.12(六)11:00~19:0011/09(一)活動時間：15:00-19:00（最後入場 18:30）",
    "venue": "華山文創園區 中5B館 鍋爐室",
    "city": "臺北市",
    "price": "免費入場",
@@ -381,7 +381,7 @@
    "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
    "startDate": "2026-11-10",
    "endDate": "2027-01-31",
-   "hours": "9",
+   "hours": "09:00-18:00",
    "venue": "中正紀念堂 中央通廊",
    "city": "臺北市",
    "price": "免費",
@@ -399,7 +399,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793241312_a0d2b8265d67fcf24db5.jpg",
    "startDate": "2026-11-10",
    "endDate": "2027-02-14",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費",
@@ -417,7 +417,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/MUCHATX%E6%9C%AA%E4%BE%86%E5%B8%82_%E5%BD%A2%E8%B1%A12_1920X1080.jpg",
    "startDate": "2026-11-13",
    "endDate": "2026-12-17",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中1A館",
    "city": "臺北市",
    "price": "",
@@ -435,7 +435,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%85%B7%E6%AF%94%E4%BA%BA%EF%BC%B8%E6%9C%AA%E4%BE%86%E5%BC%8F1920x1080.jpg",
    "startDate": "2026-11-13",
    "endDate": "2026-12-17",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中1A館",
    "city": "臺北市",
    "price": "",
@@ -453,7 +453,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793587107_023bace865baa779abad.jpg",
    "startDate": "2026-11-17",
    "endDate": "2027-04-25",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -507,7 +507,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%BB%A3%E5%91%8A%E9%80%9A%E7%94%A81920x1080.jpg",
    "startDate": "2026-12-01",
    "endDate": "2027-01-12",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 芳釀所",
    "city": "臺北市",
    "price": "",
@@ -525,7 +525,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GF2026_%E8%8F%AF%E5%B1%B1banner_1920x1080.jpg",
    "startDate": "2026-12-10",
    "endDate": "2026-12-13",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "華山文創園區 東2A館 / 東2B館 / 東2C館 / 東2D館",
    "city": "臺北市",
    "price": "免費入場",
@@ -598,7 +598,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/W1600xH700%20.jpg",
    "startDate": "2026-12-11",
    "endDate": "2027-01-03",
-   "hours": "2",
+   "hours": "12:00-21:00",
    "venue": "華山文創園區 中4B館 米酒作業場",
    "city": "臺北市",
    "price": "",
@@ -616,7 +616,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796118974_9be5ef3abb8fda27d036.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-17",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -634,7 +634,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796110868_e836e03de8378846180e.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-14",
-   "hours": "2",
+   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:00～17:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -652,7 +652,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1920(W)%20x%201080(H)_0_1.jpg",
    "startDate": "2026-12-12",
    "endDate": "2026-12-13",
-   "hours": "0",
+   "hours": "10:00-19:00",
    "venue": "華山文創園區 中4B館 米酒作業場",
    "city": "臺北市",
    "price": "",
@@ -670,7 +670,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-12-09%20104347.png",
    "startDate": "2026-12-12",
    "endDate": "2026-12-13",
-   "hours": "2",
+   "hours": "12:00-21:00",
    "venue": "華山文創園區 金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹",
    "city": "臺北市",
    "price": "",
@@ -688,7 +688,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/960x540px_%E8%8F%AF%E5%B1%B1%E6%96%87%E6%97%85%E5%AD%B8_%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5.jpg",
    "startDate": "2026-12-12",
    "endDate": "2026-12-12",
-   "hours": "4",
+   "hours": "14:00-17:00",
    "venue": "華山文創園區 中3館 2樓拱廳",
    "city": "臺北市",
    "price": "免費",
@@ -706,7 +706,7 @@
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "startDate": "2026-12-12",
    "endDate": "2026-12-12",
-   "hours": "4",
+   "hours": "14:00-16:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -724,7 +724,7 @@
    "image": "",
    "startDate": "2026-12-13",
    "endDate": "2026-12-13",
-   "hours": "8",
+   "hours": "08:00-18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
    "price": "",
@@ -742,7 +742,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GODS_1600x700.jpg",
    "startDate": "2026-12-16",
    "endDate": "2027-02-15",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中4E館 配電室",
    "city": "臺北市",
    "price": "",
@@ -778,7 +778,7 @@
    "image": "",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "venue": "南港展覽館1館",
    "city": "臺北市",
    "price": "",
@@ -796,7 +796,7 @@
    "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61193/AD/61193_0_0_203126.jpg",
    "startDate": "2026-12-17",
    "endDate": "2027-03-01",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "中正紀念堂 1展廳",
    "city": "臺北市",
    "price": "新台幣300元",
@@ -814,7 +814,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796622685_efde78e8cb6aaf2b4f9f.jpg",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -833,7 +833,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E8%AB%96%E6%88%B2%E5%A0%B1%E5%90%8D%E7%B6%B2%201080x540.jpg",
    "startDate": "2026-12-17",
    "endDate": "2026-12-17",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "venue": "華山文創園區 中3館2樓拱廳",
    "city": "臺北市",
    "price": "",
@@ -851,7 +851,7 @@
    "image": "",
    "startDate": "2026-12-17",
    "endDate": "2026-12-20",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
    "price": "",
@@ -869,7 +869,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
    "startDate": "2026-12-17",
    "endDate": "2027-01-31",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 中7A館 維修工場",
    "city": "臺北市",
    "price": "免費入場",
@@ -887,7 +887,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
    "startDate": "2026-12-18",
    "endDate": "2027-04-06",
-   "hours": "1",
+   "hours": "11:00-18:00",
    "venue": "華山文創園區 中7B館 維修工場",
    "city": "臺北市",
    "price": "",
@@ -905,7 +905,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1787192363_36f29568018f9e26a2ca.jpg",
    "startDate": "2026-12-18",
    "endDate": "2026-12-20",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -923,7 +923,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
    "startDate": "2026-12-18",
    "endDate": "2027-04-06",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 中5B館 鍋爐室",
    "city": "臺北市",
    "price": "免費入場",
@@ -959,7 +959,7 @@
    "image": "",
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "venue": "台北世貿一館",
    "city": "臺北市",
    "price": "",
@@ -996,7 +996,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/web_1_banner1600x700.jpg",
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
-   "hours": "0",
+   "hours": "10:00-17:00",
    "venue": "華山文創園區 華山劇場",
    "city": "臺北市",
    "price": "",
@@ -1015,7 +1015,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85_banner-1920x1080.jpg",
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
-   "hours": "0",
+   "hours": "00:00-18:30",
    "venue": "華山文創園區 中三前廣場 / 忠孝三角",
    "city": "臺北市",
    "price": "",
@@ -1034,7 +1034,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
    "startDate": "2026-12-19",
    "endDate": "2027-04-06",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 西1館 第二乾餾場",
    "city": "臺北市",
    "price": "",
@@ -1053,7 +1053,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96-1920x1080.jpg",
    "startDate": "2026-12-19",
    "endDate": "2027-04-06",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 中4B館 米酒作業場",
    "city": "臺北市",
    "price": "",
@@ -1072,7 +1072,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%B9%BE%E7%B1%B3%E6%B2%89%E6%B5%B8%E5%B1%95_%E5%AE%98%E7%B6%B2banner%20%E8%88%87%E6%B4%BB%E5%8B%95%E5%85%A7%E9%A0%81%E4%B8%BB%E5%9C%96_1600%20x%20700.jpg",
    "startDate": "2026-12-24",
    "endDate": "2027-02-14",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "華山文創園區 東3A館",
    "city": "臺北市",
    "price": "",
@@ -1090,7 +1090,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796873934_13d052e490ba509bf1d8.jpg",
    "startDate": "2026-12-25",
    "endDate": "2026-12-27",
-   "hours": "8",
+   "hours": "08:00-21:15",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -1108,7 +1108,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796615456_66aef47121183fcb08f4.jpg",
    "startDate": "2026-12-25",
    "endDate": "2026-12-27",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -1126,7 +1126,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/PhotoArk_%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
    "startDate": "2026-12-25",
    "endDate": "2027-04-06",
-   "hours": "0",
+   "hours": "10:00-20:00",
    "venue": "華山文創園區 東2C館 / 東2D館",
    "city": "臺北市",
    "price": "",
@@ -1144,7 +1144,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
    "startDate": "2026-12-25",
    "endDate": "2027-03-28",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -1162,7 +1162,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
    "startDate": "2026-12-25",
    "endDate": "2027-04-06",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "venue": "華山文創園區 東2A館 / 東2B館",
    "city": "臺北市",
    "price": "",
@@ -1181,7 +1181,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA_%E8%8F%AF%E5%B1%B1%E5%AE%98%E7%B6%B2_1920x1080.jpg",
    "startDate": "2026-12-26",
    "endDate": "2026-12-27",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "venue": "華山文創園區 中三前廣場 / 忠孝三角",
    "city": "臺北市",
    "price": "",
@@ -1190,7 +1190,7 @@
    "source": "huashan"
   }
  ],
- "cacheVersion": 3,
+ "cacheVersion": 4,
  "detailCache": {
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
    "image": "",
@@ -1200,85 +1200,85 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": "XR 沉浸玩家"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "9",
+   "hours": "19:00-22:00",
    "price": "免費入場",
    "description": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！"
   },
   "https://www.huashan1914.com/exhibition/event-李亭香": {
    "image": "https://files.huashan1914.com/S__90046467_26072515373489831.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "大稻埕百年餅店「李亭香」 7/28 正式進駐華山芳釀所 在台北大稻埕，有一陣飄散了百年的餅香，那是創立於 1895 年的「李亭香」。 當年在迪化街的李家亭仔腳下，總是傳出陣陣誘人的香氣，這份深植人心的溫暖美味，因而得名「李亭香」。 走過清代、日治到現代的百年時光，我們將古法秘方與現代美學完美交融，無論是象徵平安與福氣的…"
   },
   "https://www.huashan1914.com/exhibition/event-大春煉皂華山限定特展": {
    "image": "https://files.huashan1914.com/Dachun_1080px_1.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "1923 年，日本人井上權七與李水土及其他5人共同於大稻埕創立「台灣石鹼合資會社」。當時日本人將清潔的概念引進台灣，旗下品牌「大春石鹼」以生活必需品為主要發展方向。日本人離台之後，李水土阿公全權承接了自日本師傅習得的製皂技術，秉持「與土地共生」的理念持續經營。時至今日，大春的肥皂依然為台灣人承載著歷久不褪的時代香氣與記…"
   },
   "https://www.huashan1914.com/exhibition/波鳥": {
    "image": "https://files.huashan1914.com/bobirdpromo_工作區域 1 複本 (1) (1) (1).png",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "努力孵蛋、孕育創作。在鳥蛋跟石頭之間，永遠選擇站在鳥蛋這邊。 / 波鳥以自然生態為題，形塑肌理。將日常觀察，轉譯為面貌萬千的飾品。很珍貴，也 很靠近生活。"
   },
   "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場": {
    "image": "https://files.huashan1914.com/1920x1080_2.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "",
    "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。"
   },
   "https://www.huashan1914.com/exhibition/醲蒸餾所": {
    "image": "https://files.huashan1914.com/NONG_banner_1600x700.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "醲蒸餾所 以「FROM RICE TO GIN」為主題，從台灣米出發，延伸至山林、茶香、果實與海洋風味，呈現台灣在地原料轉化為琴酒的風景。現場可試飲多款酒款，依喜好挑選適合自己的台灣琴酒，從高山一路喝到海邊。"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00–19:00（例假日11:00-20:00",
    "price": "免費入場",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消"
   },
   "https://www.huashan1914.com/exhibition/多納藝術": {
    "image": "https://files.huashan1914.com/風景正在發生_華山_1080x800 (2).jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "",
    "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00（最後入場 18:30）",
    "price": "免費入場",
    "description": "超人氣動畫《咒術迴戰》快閃店即將於 2026 年 10 月 28 日（三），在台北松山文創園區「藝巷空間」盛大登場！本次快閃店特別以動畫三大核心篇章「懷玉・玉折」、「劇場版 0」以及「澀谷事變」為主題"
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6164": {
    "image": "",
-   "hours": "3",
+   "hours": "13:00-17:00",
    "price": "",
    "description": ""
   },
   "https://www.huashan1914.com/exhibition/MrDonothingin華山1914": {
    "image": "https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "MrDonothing in 華山 1914"
   },
   "https://www.huashan1914.com/exhibition/看不見的刻度展": {
    "image": "https://files.huashan1914.com/主視覺-1600x700px.png",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "當我們為一件工藝品、一件獨立設計服飾或一場展演駐足時，目光往往停留在它最終呈現的完美姿態。然而，那些支撐著美學誕生的無數個日夜、反覆推敲的廢棄草稿、雙手留下的繭，以及沉澱於器物中的文化底蘊，究竟該如何被標價、被看見？ 華山1914文化創意園區將於 10月30日至明年1月12日 ，結合芳釀所展售空間，推出視覺展覽——《看…"
   },
   "https://www.huashan1914.com/exhibition/雪系町期間限定快閃店": {
    "image": "https://files.huashan1914.com/圖片1.png",
-   "hours": "0",
+   "hours": "2026202710.30(五)01.04(一)11:00~19:00假日時間：11:00-20:00",
    "price": "",
    "description": "在只有春冬兩季的雪國小町 每㇐顆生甜甜圈， 都來自雪國小町的手作日常， 手工細細揉出雪般柔軟、輕盈，且富含層次的生甜甜圈。 甜香緩緩升起，是時間靜靜流動的證明， 也是它為日常注入溫柔魔法的方式。 如今，這份療癒將被延續，每顆圈圈背後有著.... ㇐句藏在心裡的話， ㇐種你想保留的小確幸， ㇐場走進故事與風格的五感之旅。…"
   },
@@ -1290,13 +1290,13 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "1",
+   "hours": "11:00-23:15",
    "price": "免費入場",
    "description": "Art Window Project―Breathing Ocean: Water, Whenua, Us"
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6182": {
    "image": "",
-   "hours": "日",
+   "hours": "平日09:00-17:00假日及寒暑假09:00-18:00",
    "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
    "description": ""
   },
@@ -1308,37 +1308,37 @@
   },
   "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店": {
    "image": "https://files.huashan1914.com/華山官網_1600x700.jpg",
-   "hours": "0",
+   "hours": "202611.09(一)12.12(六)11:00~19:0011/09(一)活動時間：15:00-19:00（最後入場 18:30）",
    "price": "免費入場",
    "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…"
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180": {
    "image": "",
-   "hours": "9",
+   "hours": "09:00-18:00",
    "price": "免費入場",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "免費",
    "description": "在科技與 AI 走入校園、學習發生在任何地方的時代，我們反覆想起的，仍是和同學在教室裡度過的時光、老師課堂上的笑話與關心、動手做出一件事的成就感⋯⋯。"
   },
   "https://www.huashan1914.com/exhibition/未來市 X MUCHAT": {
    "image": "https://files.huashan1914.com/MUCHATX未來市_形象1_1024X768.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "Be you with Muchat. MUCHAT用手作溫度，將每個獨立而美好的部分融入生活的時刻，從布料、金屬配件、圖騰形狀等，精選大膽簡約的設計元素，將經典與流行完美結合，重新定義全新風格，創作關於MUCHAT輕復古小時髦的帽款與配件，讓每個單品都有自己的聲音，我們希望超越大家對穿搭的期待，展現迷人驚艷的自我風格…"
   },
   "https://www.huashan1914.com/exhibition/未來市 X  酷比人Cubebot": {
    "image": "https://files.huashan1914.com/酷比人Ｘ未來式1024x768.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "一個方塊，可以變成多少種模樣？ 來自美國的 Cubebot 酷比人，以山毛櫸木與彈性繩巧妙結合，從立方體變身為能自由擺出各種姿勢的木製機器人。 伸展、坐下、揮揮手，每一個姿勢，都能展現不同的個性；再動動腦，挑戰將它收回方塊。 兼具木質溫度與設計巧思，酷比人既能拿在手中把玩，也能擺在書桌、床頭或層架，為日常增添一點趣味。…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": "2026 Golden Pin Design Exhibition"
   },
@@ -1356,13 +1356,13 @@
   },
   "https://www.huashan1914.com/exhibition/DOGA": {
    "image": "https://files.huashan1914.com/廣告通用1200x1200.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…"
   },
   "https://www.huashan1914.com/exhibition/2026 GAMFORCE": {
    "image": "https://files.huashan1914.com/GF2026_華山banner_1920x1080.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "免費入場",
    "description": "2026 GAMFORCE 電競嘉年華 登場!! 秉持「打造聚會 創造機會」的活動精神，以電腦為出發點創造無限可能的電競嘉年華展會！今年帶來更多AI應用挑戰、打造專屬電競房、多款遊戲體驗、攤位限定活動都在 2026 GAMFORCE。 全台最大的電腦連鎖通路──原價屋 不論是尋找最新產品還是升級電腦設備，原價屋攤位能滿…"
   },
@@ -1386,55 +1386,55 @@
   },
   "https://www.huashan1914.com/exhibition/小器生活華山店": {
    "image": "https://files.huashan1914.com/W1600xH700 .jpg",
-   "hours": "2",
+   "hours": "12:00-21:00",
    "price": "",
    "description": "「HOUSE CATS CLUB」是東京生活選物店「Orné de Feuilles」旗下品牌「Orneko」與插畫家 HONGAMA 攜手推出的企劃，以家貓們的日常生活為靈感，描繪牠們不為人知的趣味故事。 企劃以 5 隻個性鮮明的家貓為主角，透過充滿幽默感的插畫與生活情境，呈現貓咪們獨特的性格與魅力，打造一個家貓們偷…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/5347b3aa-5d53-4148-8834-0176847b6e24": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "price": "免費入場",
    "description": "用氣味說人生故事，台灣公益聯盟視障香氛職人成果展「一生香遇」12/11 開展。 氣味，是跨越視覺、直抵記憶與情感的語言。 十位學員，把各自的生命故事調成十支香水，從新生、童年、年少、壯年到暮年，串"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "2",
+   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:00～17:00",
    "price": "免費入場",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！"
   },
   "https://www.huashan1914.com/exhibition/Garmin Playground": {
    "image": "https://files.huashan1914.com/1200(W) x 800(H) _0.jpg",
-   "hours": "0",
+   "hours": "10:00-19:00",
    "price": "",
    "description": "《Garmin Playground 運動生活遊樂場》12/12–12/13 華山登場！ 立刻報名體驗，跟著 Garmin 一起 Play Harder 認真玩！ 華山中4B館 將變身期間限定 《Garmin Playground 運動生活遊樂場》 ，集結 七大免費互動體驗 × 九大跨界主題課程 ，從日常健康、城市路跑…"
   },
   "https://www.huashan1914.com/exhibition/Uber East 十週年": {
    "image": "https://files.huashan1914.com/螢幕擷取畫面 2026-12-09 104402.png",
-   "hours": "2",
+   "hours": "12:00-21:00",
    "price": "",
    "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…"
   },
   "https://www.huashan1914.com/exhibition/淡水河流域共創": {
    "image": "https://files.huashan1914.com/960x540px_華山文旅學_淡水河流域共創.jpg",
-   "hours": "4",
+   "hours": "14:00-17:00",
    "price": "免費",
    "description": "華山文旅學-淡水河流域共創"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/09244ba5-b90c-4460-8a3d-bd1ae9209123": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "4",
+   "hours": "14:00-16:00",
    "price": "",
    "description": "看電影時，你是否也曾被某個暗場畫面打動？ 一部電影最動人的細節，往往就藏在暗處。那些層次與特效，是怎麼一幕一幕做出來，又怎麼完整抵達觀眾眼前？"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642": {
    "image": "",
-   "hours": "8",
+   "hours": "08:00-18:00",
    "price": "",
    "description": ""
   },
   "https://www.huashan1914.com/exhibition/goodolddays": {
    "image": "https://files.huashan1914.com/GODS_1600x700.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。"
   },
@@ -1446,55 +1446,55 @@
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36030": {
    "image": "",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "price": "",
    "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193": {
    "image": "",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "新台幣300元",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "免費入場",
    "description": "石頭離山,沿途收藏多少風景?我們以《東東咚企》作答。東華藝創系第 14 屆畢業製作,帶著東岸淬鍊的作品,誠摯邀您走進松菸,與我們相遇。這一次,石頭崩離山體,從花蓮一路滾向臺北,將東岸故事帶往遠方。我們"
   },
   "https://www.huashan1914.com/umaytheater/performance/【華山論戲】戲夢三十年，國光正青春": {
    "image": "https://files.huashan1914.com/華山論戲講座_1200Wx800H px.jpg",
-   "hours": "1",
+   "hours": "11:00-21:00",
    "price": "",
    "description": "給下一輪京崑盛世的備忘錄 三十年，對一個劇團而言，是一段歷史的累積，也是下一個世代的起點。 傳統戲曲是高度依賴「人傳人」的藝術，因此國光的人才梯隊，不只是「發掘培育」，更是一場關於世代交替、教習傳演的長期工程。不只演員如此，前臺、編導、音樂、舞臺技術、節目製作與行銷等環節，皆需要有人接棒、有人傳承，才能讓一個劇團持續運…"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31781": {
    "image": "",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": ""
   },
   "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所": {
    "image": "https://files.huashan1914.com/館宣_1600-700_1.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "免費入場",
    "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
   },
   "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You": {
    "image": "https://files.huashan1914.com/華山廣宣_1600x700.jpg",
-   "hours": "1",
+   "hours": "11:00-18:00",
    "price": "",
    "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "免費入場",
    "description": "活動以毛寵為核心主題，匯聚國內外以毛孩為靈感的藝術家、插畫創作者與寵物生活品牌，打造一場融合藝術展覽與市集文化的複合型展會。這不只是一場市集，更是一次屬於毛孩與人共同參與的藝術生活體驗。"
   },
   "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP": {
    "image": "https://files.huashan1914.com/【P01】華山宣傳圖_官網Banner-活動內頁主圖-1600x700.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "免費入場",
    "description": "閃亮的歌聲一起演唱！「回歸線娛樂」與「優視傳播」於《真珠美人魚》POP-UP SHOP 將於2026年12月18日至2027年4月6日，在華山1914文化創意產業園區中5B鍋爐室登場，由「回歸線娛樂」與「優視傳播」共同主辦，免費入場！ 七位人魚公主的歌聲與冒險，是許多人童年共同的回憶。睽違多年，這群閃亮的公主們來到華山…"
   },
@@ -1506,7 +1506,7 @@
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574": {
    "image": "",
-   "hours": "9",
+   "hours": "09:00-17:00",
    "price": "",
    "description": ""
   },
@@ -1518,67 +1518,67 @@
   },
   "https://www.huashan1914.com/exhibition/LINE Rangers": {
    "image": "https://files.huashan1914.com/IG_01.png",
-   "hours": "0",
+   "hours": "10:00-17:00",
    "price": "",
    "description": "✨ 李多慧 12/19（六）現身華山！一起展開銀河應援任務！ 🚀 人氣啦啦隊女神李多慧即將現身華山劇場，與粉絲近距離互動！💖 《LINE Rangers 銀河特攻隊》將於 12/19（六）–12/20（日）在華山劇場舉辦「銀河特派任務－多慧應援作戰」，邀請大家一起加入銀河冒險！ 🌟 活動精彩亮點 💃 李多慧限定…"
   },
   "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶 ": {
    "image": "https://files.huashan1914.com/散步遊者_banner-1920x1080.jpg",
-   "hours": "0",
+   "hours": "00:00-18:30",
    "price": "",
    "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…"
   },
   "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展": {
    "image": "https://files.huashan1914.com/【P01】官網Banner與活動內頁主圖_1600x700.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "",
    "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…"
   },
   "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展": {
    "image": "https://files.huashan1914.com/【P01】華山宣傳圖_官網Banner-活動內頁主圖-1600x700_1.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "",
    "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…"
   },
   "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展": {
    "image": "https://files.huashan1914.com/幾米沉浸展_官網banner 與活動內頁主圖_1600 x 700.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "8",
+   "hours": "08:00-21:15",
    "price": "",
    "description": "今年聖誕節，來松菸和史努比一起打匹克球！新手可以跟著教練從發球練起，球友則能挑戰 60 秒九項球技關卡。現場還有史努比主題打卡區與聯名快閃店，邀你揪親友一起打球、拍照、逛店。"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "免費入場",
    "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產"
   },
   "https://www.huashan1914.com/exhibition/國家地理影像方舟20週年特展": {
    "image": "https://files.huashan1914.com/PhotoArk_華山_1600x700.jpg",
-   "hours": "0",
+   "hours": "10:00-20:00",
    "price": "",
    "description": "國家地理影像方舟20周年特展｜即將登台！ 如果有一天，世界上再也看不見你熟悉的動物， 我們還能為牠們留下什麼？ 20 年來，國家地理攝影師 Joel Sartore 透過鏡頭，為無數珍稀物種留下珍貴影像，記錄牠們獨一無二的生命故事。 這一次，「國家地理影像方舟20周年特展」即將首度登台！ 走進鏡頭，凝視生命。 從微小的…"
   },
   "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   },
   "https://www.huashan1914.com/exhibition/DAN DA DAN": {
    "image": "https://files.huashan1914.com/DANDADAN_1080X1080.jpg",
-   "hours": "0",
+   "hours": "10:00-18:00",
    "price": "",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
   },
   "https://www.huashan1914.com/exhibition/ 貓樂園市集": {
    "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
-   "hours": "1",
+   "hours": "11:00-19:00",
    "price": "",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
   }

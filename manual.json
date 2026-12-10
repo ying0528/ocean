@@ -162,7 +162,7 @@
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/16/35523366.png&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600",
    "startDate": "2026-11-16",
    "endDate": "2026-12-31",
-   "hours": "",
+   "hours": "11:30-18:30",
    "venue": "有點市 松菸旗艦店",
    "city": "臺北市",
    "price": "",
@@ -171,7 +171,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-42a8602bf3",
@@ -224,7 +225,7 @@
    "image": "https://jioujiou.tw/wp-content/uploads/2024/12/台北展覽.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "預售$298、展期$380",
@@ -233,7 +234,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-343104b222",
@@ -456,7 +458,7 @@
    "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/10/22220649/2026octmorefunbh3twevent42.webp",
    "startDate": "2026-10-23",
    "endDate": "2026-12-27",
-   "hours": "",
+   "hours": "2026/10/31（六）、11/01（日）11:30-13:00、13:30–15:00",
    "venue": "三創生活園區 SORA LINK 8F",
    "city": "臺北市",
    "price": "",
@@ -465,7 +467,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-edbeb0b488",
@@ -886,7 +889,7 @@
    "image": "https://news.toranoana.jp/wp-content/uploads/2026/11/58d8d372faa9dedeec265f27601844c1.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-27",
-   "hours": "",
+   "hours": "(一～五)12:00～21:00(六～日)11:00～22:00",
    "venue": "虎之穴台北店（台北市中正區開封街一段2號1F）",
    "city": "臺北市",
    "price": "",
@@ -895,7 +898,8 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-9411b95e08",
