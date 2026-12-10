@@ -869,14 +869,15 @@
    "startDate": "2026-12-11",
    "endDate": "2026-12-27",
    "hours": "",
-   "venue": "虎之穴台北店",
+   "venue": "虎之穴台北店（台北市中正區開封街一段2號1F）",
    "city": "臺北市",
    "price": "",
-   "link": "",
-   "description": "尚未找到官方或新聞來源，請確認",
+   "link": "https://news.toranoana.jp/366419",
+   "description": "來源：虎之穴官方公告。簽名會抽選：線上預約 12/4–12/12、現場 12/11–12/14。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-9411b95e08",
