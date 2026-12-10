@@ -183,8 +183,8 @@
    "venue": "",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "地點樓層待確認",
+   "link": "",
+   "description": "地點樓層待確認；尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -283,15 +283,16 @@
    "image": "",
    "startDate": "2026-12-18",
    "endDate": "2027-01-10",
-   "hours": "",
-   "venue": "台北（地點待確認）",
+   "hours": "11:00-21:00",
+   "venue": "華山1914 中2館",
    "city": "臺北市",
-   "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "price": "免費入場",
+   "link": "https://news.tvbs.com.tw/life/4054853",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-4e06d35c84",
@@ -307,8 +308,8 @@
    "venue": "華山1914",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -348,8 +349,8 @@
    "venue": "華山1914",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -592,19 +593,19 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572452.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
+   "image": "",
    "startDate": "2026-12-01",
    "endDate": "2027-01-04",
    "hours": "11:00～19:00（最後入場18:30）",
    "venue": "新光三越台北南西店三館 1F",
    "city": "臺北市",
    "price": "",
-   "link": "https://woman.udn.com/woman/story/123162/9913609",
+   "link": "https://www.marieclaire.com.tw/lifestyle/whats-hot/97511",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": true
+   "imageTried": false
   },
   {
    "id": "w-b26cf6bd03",
@@ -617,14 +618,15 @@
    "startDate": "2026-11-12",
    "endDate": "2027-01-04",
    "hours": "",
-   "venue": "新光三越 A11",
+   "venue": "新光三越 A11 1F 騎樓廣場",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://www.nownews.com/news/6891773",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-45afaa710d",
@@ -682,8 +684,8 @@
    "venue": "誠品R79 中山地下書街",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -699,14 +701,15 @@
    "startDate": "2026-12-25",
    "endDate": "2027-01-08",
    "hours": "",
-   "venue": "西門地下市",
+   "venue": "西門地下市 6號店",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-3f6443f471",
@@ -718,15 +721,16 @@
    "image": "",
    "startDate": "2026-11-05",
    "endDate": "2027-01-24",
-   "hours": "",
+   "hours": "11:00-21:30",
    "venue": "誠品R79 中山地下書街",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://www.techbang.com/posts/134586-eslite-r79-zhai-yi-fan-anime-pop-up",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-b78fa27ac3",
@@ -743,8 +747,8 @@
    "venue": "BOOKOFF 動漫店 台北西門店",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -760,14 +764,15 @@
    "startDate": "2026-12-17",
    "endDate": "2027-02-14",
    "hours": "",
-   "venue": "台北（地點待確認）",
+   "venue": "新光三越台北南西店一館 9F 活動會館",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://www.4gamers.com.tw/news/detail/83496/hololive-production-travel-diary-pop-up-and-exhibition",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-2fa0b02d44",
@@ -780,14 +785,15 @@
    "startDate": "2026-11-06",
    "endDate": "2026-12-23",
    "hours": "",
-   "venue": "三創生活園區",
+   "venue": "三創生活園區 7F（MyAnime Café）",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://www.4gamers.com.tw/news/detail/83020/myanime-cafe-keroro-theme-in-2026-november",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-5c9e5b8546",
@@ -800,14 +806,15 @@
    "startDate": "2026-11-19",
    "endDate": "2027-01-12",
    "hours": "",
-   "venue": "FANFANS CAFÉ 台北西門店",
+   "venue": "FANFANS CAFÉ 西門店（昆明街92之1號5樓）",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://supertaste.tvbs.com.tw/food/362524",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-72c4db11b7",
@@ -823,8 +830,8 @@
    "venue": "草咖啡",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -840,14 +847,15 @@
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
    "hours": "",
-   "venue": "西門地下市",
+   "venue": "西門地下市 3號廣場",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "link": "https://www.4gamers.com.tw/news/detail/83771/zenless-zone-zero-pop-up-store-in-ximen-2026",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-e715b0e7a2",
@@ -863,8 +871,8 @@
    "venue": "台北（地點待確認）",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -883,8 +891,8 @@
    "venue": "虎之穴台北店",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -903,8 +911,8 @@
    "venue": "台北地下街",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -923,8 +931,8 @@
    "venue": "KaMi cafe 台北店",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -943,8 +951,8 @@
    "venue": "animate 台北",
    "city": "臺北市",
    "price": "",
-   "link": "https://asiapopups.com/taipei/",
-   "description": "",
+   "link": "",
+   "description": "尚未找到官方或新聞來源，請確認",
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
@@ -960,15 +968,16 @@
    "image": "",
    "startDate": "2026-12-04",
    "endDate": "2026-12-13",
-   "hours": "",
-   "venue": "台北（地點待確認）",
+   "hours": "11:00-21:00",
+   "venue": "華山1914 西5-1、西5-2館",
    "city": "臺北市",
-   "price": "",
-   "link": "https://asiapopups.com/taipei/",
+   "price": "免費（需預約）",
+   "link": "https://www.marieclaire.com.tw/lifestyle/whats-hot/97459",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": false
   },
   {
    "id": "w-2db922afe5",
