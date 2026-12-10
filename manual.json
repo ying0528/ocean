@@ -1536,6 +1536,46 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-355922910e",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "16號市集「走歐！過聖誕」",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-06",
+   "endDate": "2027-01-03",
+   "hours": "每週五、六、日 13:00-20:00（12/24、12/31 加開）",
+   "price": "免費",
+   "venue": "心中山線形公園（捷運中山站至雙連站）",
+   "city": "臺北市",
+   "link": "https://www.marieclaire.com.tw/lifestyle/travel/97373",
+   "description": "歐洲聖誕主題市集：歐風美食、選物、手作飾品、香氛蠟燭、花藝。只在週五至週日開。"
+  },
+  {
+   "id": "w-181c9e888c",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "混市集 聖誕週末",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-27",
+   "hours": "每週五、六、日 16:00-22:00",
+   "price": "免費",
+   "venue": "東區頂好廣場一帶（捷運忠孝復興站）",
+   "city": "臺北市",
+   "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "description": "聖誕主題市集，只在週五至週日開。"
   }
  ]
 }
