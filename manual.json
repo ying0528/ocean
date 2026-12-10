@@ -1106,6 +1106,46 @@
    "link": "https://zeekmagazine.com/archives/269076",
    "description": "主辦：野獸國。電影 12/16 上映；憑票根滿額送海報。",
    "imageTried": true
+  },
+  {
+   "id": "w-275a853c9c",
+   "image": "",
+   "hours": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "鶴茶樓 ×《JOJO的奇妙冒險 黃金之風》聯名",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-05",
+   "endDate": "",
+   "venue": "鶴茶樓全台門市",
+   "city": "臺北市",
+   "link": "https://www.4gamers.com.tw/news/detail/83742/-jojos-bizarre-adventure-golden-wind-hechalou-tea",
+   "price": "周邊加購 NT$118–548",
+   "description": "4款雙面角色杯；周邊兩波：12/5 撲克牌188、布加拉提提袋298、保溫袋118、T恤548；12/12 喬魯諾提袋298、性感手槍購物袋498。拍聯名杯＋人形立牌發 Threads 送 A3 海報。結束日未公布（售完為止）。"
+  },
+  {
+   "id": "w-e5a6a6fe20",
+   "image": "",
+   "hours": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "CoCo都可 × 酷洛米 聖誕聯名",
+   "type": "聯名",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-03",
+   "endDate": "",
+   "venue": "CoCo都可全台門市（主題門市：南港LaLaport、西門町、捷運北車、忠孝復興、汐止遠雄等）",
+   "city": "臺北市",
+   "link": "https://travel.ettoday.net/article/3278394.htm",
+   "price": "周邊加購 NT$19 起",
+   "description": "大杯飲料換聯名紙杯（11月底起，4款）；12/3 起保溫杯499、針織袋199等4款周邊；8家主題布置門市。結束日未公布（用完為止）。"
   }
  ]
 }
