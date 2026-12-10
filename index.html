@@ -11,6 +11,7 @@
     --shadow:0 6px 18px rgba(31,50,99,.08);
   }
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   body{margin:0;background:var(--paper);color:var(--ink);
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.55}
   a{color:inherit}
@@ -262,7 +263,10 @@ async function loadAll(){
   loadedAt=new Date();
   const [a,b,c]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),loadCuration()]);
   scraped=a||{events:[]}; manual=b||{events:[]};
-  cur=Object.assign({status:{},edits:{},added:[]},c||{});
+  const base=Object.assign({status:{},edits:{},added:[]},c||{});
+  // 重新讀取時，保留這台裝置還沒存檔的修改
+  cur={status:{...base.status,...changes.status},edits:{...base.edits,...changes.edits},
+    added:[...(base.added||[]).filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
   merge();
 }
 function merge(){
@@ -283,27 +287,33 @@ function queueSave(){dirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(sav
 async function save(retry=0){
   if(saving){queueSave();return}
   saving=true;dirty=false;
+  const sent=JSON.parse(JSON.stringify(changes)); // 這次要送的修改
   try{
-    const body={message:"更新活動審核 "+new Date().toLocaleString("zh-TW"),content:b64(JSON.stringify(cur,null,1)),branch:BRANCH};
+    const latest=await loadCuration();              // 先讀 GitHub 最新版（同時更新 curSha）
+    const base=Object.assign({status:{},edits:{},added:[]},latest||cur);
+    const merged={status:{...base.status,...sent.status},edits:{...base.edits,...sent.edits},
+      added:[...(base.added||[]).filter(a=>!sent.added[a.id]),...Object.values(sent.added)]};
+    const body={message:"更新活動審核 "+new Date().toLocaleString("zh-TW"),content:b64(JSON.stringify(merged,null,1)),branch:BRANCH};
     if(curSha)body.sha=curSha;
     const r=await fetch(`${API}/contents/curation.json`,{method:"PUT",headers:hdr(),body:JSON.stringify(body)});
-    if((r.status===409||r.status===422)&&retry<2){ // 別處改過：讀最新的再合併
-      const mine=cur, latest=await loadCuration();
-      if(latest){
-        cur={status:{...latest.status,...mine.status},edits:{...latest.edits,...mine.edits},
-             added:[...(latest.added||[]).filter(a=>!(mine.added||[]).some(b=>b.id===a.id)),...(mine.added||[])]};
-      }
-      saving=false;return save(retry+1);
-    }
+    if((r.status===409||r.status===422)&&retry<3){saving=false;dirty=true;return save(retry+1)}
     if(r.status===401||r.status===403||r.status===404)throw new Error("金鑰沒有寫入權限（Contents 要設 Read and write）");
     if(!r.ok)throw new Error("儲存失敗（"+r.status+"）");
     curSha=(await r.json()).content.sha;
+    // 送出的修改已存好就從待送清單移除（送出期間又有新修改的保留）
+    for(const k of ["status","edits","added"])for(const id in sent[k])if(JSON.stringify(changes[k][id])===JSON.stringify(sent[k][id]))delete changes[k][id];
+    // 畫面改用合併後的最新版，再疊上還沒送的修改
+    cur={status:{...merged.status,...changes.status},edits:{...merged.edits,...changes.edits},
+      added:[...merged.added.filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
+    merge();render();
     toast("已儲存 ✓");
   }catch(err){toast("⚠︎ "+err.message);dirty=true}
   finally{saving=false}
 }
 window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();e.returnValue=""}});
-function setStatus(id,st){cur.status[id]=st;merge();render();queueSave()}
+// 只記錄「這台裝置改了什麼」，存檔時套在 GitHub 最新版上，不會蓋掉別台裝置的修改
+let changes={status:{},edits:{},added:{}};
+function setStatus(id,st){cur.status[id]=st;changes.status[id]=st;merge();render();queueSave()}
 
 // ---- 篩選與畫面 ----
 function inWhen(e){
@@ -485,8 +495,8 @@ $("#edSave").onclick=()=>{
     hours:$("#f_hours").value.trim(),price:$("#f_price").value.trim(),image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),description:$("#f_desc").value.trim()};
   if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
   if(!data.tags.length)data.tags=["其他"];
-  if(editingId){cur.edits[editingId]=data;cur.status[editingId]="approved"}
-  else{const id="m-"+Date.now().toString(36);cur.added=cur.added||[];cur.added.push({id,source:"手動新增",...data});cur.status[id]="approved"}
+  if(editingId){cur.edits[editingId]=data;cur.status[editingId]="approved";changes.edits[editingId]=data;changes.status[editingId]="approved"}
+  else{const id="m-"+Date.now().toString(36),obj={id,source:"手動新增",...data};cur.added=cur.added||[];cur.added.push(obj);cur.status[id]="approved";changes.added[id]=obj;changes.status[id]="approved"}
   $("#editor").close();merge();render();queueSave();
 };
 
@@ -541,7 +551,7 @@ document.body.addEventListener("click",ev=>{
   else if(act==="copy")copyText(e);
   else if(act==="bulkApprove"||act==="bulkHide"){
     const list=filtered();
-    list.forEach(x=>cur.status[x.id]=act==="bulkApprove"?"approved":"hidden");merge();render();queueSave();
+    list.forEach(x=>{const st=act==="bulkApprove"?"approved":"hidden";cur.status[x.id]=st;changes.status[x.id]=st});merge();render();queueSave();
     toast(`已${act==="bulkApprove"?"上架":"隱藏"} ${list.length} 筆`);
   }
 });
