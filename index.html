@@ -210,9 +210,10 @@ function iso(dt){return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(
 const WD="日一二三四五六";
 function md(dt,withYear){return `${withYear?dt.getFullYear()+"/":""}${dt.getMonth()+1}/${dt.getDate()}`}
 function period(e){
-  const s=d(e.startDate)||d(e.endDate),en=d(e.endDate)||s,t0=today();
+  const s=d(e.startDate)||d(e.endDate),en=endOf(e,s),t0=today();
   if(!s)return"";
   const yr=x=>x.getFullYear()!==t0.getFullYear();
+  if(!e.endDate&&e.startDate)return `${s<=t0?"即日起":md(s,yr(s))}-售完為止`;
   if(+s===+en)return `${md(s,yr(s))}（${WD[s.getDay()]}）`;
   return `${s<=t0?"即日起":md(s,yr(s))}-${md(en,yr(en))}`;
 }
@@ -285,7 +286,7 @@ function setStatus(id,st){cur.status[id]=st;merge();render();queueSave()}
 // ---- 篩選與畫面 ----
 function inWhen(e){
   const w=$("#when").value; if(!w)return true;
-  const t0=today(), s=d(e.startDate)||d(e.endDate), en=d(e.endDate)||s;
+  const t0=today(), s=d(e.startDate)||d(e.endDate), en=endOf(e,s);
   if(!s)return false;
   let from,to;
   if(w==="now"){from=to=t0}
@@ -296,7 +297,9 @@ function inWhen(e){
   return !(en<from||s>to);
 }
 function curView(){return isAdmin()?view:"approved"}
-function notEnded(e){const en=d(e.endDate)||d(e.startDate);return !en||en>=today()}
+// 沒填結束日（例如聯名「售完為止」）視為仍在進行
+function endOf(e,s){return d(e.endDate)||(e.startDate?new Date(2099,0,1):s)}
+function notEnded(e){const en=endOf(e,d(e.startDate));return !en||en>=today()}
 function filtered(){
   const q=$("#q").value.trim().toLowerCase(), city=$("#city").value, v=curView();
   return ALL.filter(e=>{
@@ -320,7 +323,7 @@ function sorted(list){
 }
 
 function card(e){
-  const t0=today(),s=d(e.startDate),en=d(e.endDate)||s;
+  const t0=today(),s=d(e.startDate),en=endOf(e,s);
   let badge="";
   if(s&&s>t0){const n=Math.round((s-t0)/864e5);badge=n<=7?`<span class="badge soon">${n===0?"今天":n+" 天後"}開始</span>`:""}
   else if(en){const n=Math.round((en-t0)/864e5);badge=n===0?`<span class="badge soon">最後一天</span>`:n<=7?`<span class="badge soon">剩 ${n} 天</span>`:""}
