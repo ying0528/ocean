@@ -570,6 +570,30 @@ def main():
         "detailCache": cache,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"完成：共 {len(uniq)} 筆 → {OUT.name}")
+    enrich_manual()
+
+
+def enrich_manual():
+    """每週搜尋找到的活動（manual.json）：沒有圖片的去活動網頁補抓。"""
+    path = ROOT / "manual.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return
+    evs = data.get("events") or []
+    todo = [e for e in evs if not e.get("image") and e.get("link", "").startswith("http")
+            and "asiapopups.com" not in e["link"] and not e.get("imageTried")]
+    if not todo:
+        return
+    print(f"每週搜尋活動補圖：{len(todo)} 筆")
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for e, d in zip(todo, ex.map(lambda x: detail(x["link"]), todo)):
+            e["imageTried"] = True
+            if d.get("image"):
+                e["image"] = d["image"]
+            if not e.get("hours") and d.get("hours"):
+                e["hours"] = d["hours"]
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

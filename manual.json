@@ -1,1 +1,1007 @@
-{"updatedAt":"","events":[]}
+{
+ "updatedAt": "2026-12-10T12:30+08:00",
+ "events": [
+  {
+   "id": "w-53b2a5e2e7",
+   "title": "《寶可夢》30週年主題快閃店（南港LaLaport）",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-25",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "南港LaLaport 1F 中央廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.4gamers.com.tw/news/detail/83452/pokemon-30-th-anniversary-pop-up-store-in-taiwan",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-6049377b01",
+   "title": "《寶可夢》30週年主題快閃店（板橋大遠百）",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "板橋大遠百 9F 威尼斯廣場",
+   "city": "新北市",
+   "price": "",
+   "link": "https://www.nownews.com/news/6894747",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-199ce77396",
+   "title": "《寶可夢》30週年主題快閃店（林口三井Outlet）",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-02",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "MITSUI OUTLET PARK 林口 I館1F 室內區六角廣場",
+   "city": "新北市",
+   "price": "",
+   "link": "https://woman.udn.com/woman/story/123162/9913609",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-85ac129350",
+   "title": "壽司郎×《進擊的巨人》聯名",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "全台壽司郎（主題店：台北民權建國店、三重Citylink店等）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315867",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-96606fc3b5",
+   "title": "《WIND BREAKER 防風少年》連載5週年 複製原畫展",
+   "type": "展覽",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-10-24",
+   "endDate": "2026-12-06",
+   "hours": "",
+   "venue": "新光三越台北南西店一館 9F 活動會館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.skm.com.tw/page/101/2026101700001",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-09c3e2e713",
+   "title": "《東京復仇者》亞洲巡迴快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-27",
+   "endDate": "2026-12-06",
+   "hours": "11:00-21:00",
+   "venue": "OU-EN 信義松菸二號店",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315692",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-de2a8fe918",
+   "title": "麵包超人元氣百倍快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "",
+   "endDate": "2026-12-09",
+   "hours": "週日至週四11:00-21:30，週五六11:00-22:00",
+   "venue": "遠東Garden City 莫內花園 7F 活動會館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://woman.udn.com/woman/story/123162/9913609",
+   "description": "開始日期未在報導中寫明",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-a0f33413b0",
+   "title": "MAINICHI HAMUCHIMA 限定快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-11-16",
+   "endDate": "2026-12-31",
+   "hours": "",
+   "venue": "有點市 松菸旗艦店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://udn.com/news/story/7270/9882347",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-42a8602bf3",
+   "title": "YOYOGI PICK 市集（PEANUTS 史努比快閃店）",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-10-15",
+   "endDate": "2027-01-17",
+   "hours": "",
+   "venue": "",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "地點樓層待確認",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-32d33b0ef3",
+   "title": "紙博 in 台北 vol.2",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-06",
+   "hours": "10:00-18:00",
+   "venue": "華山文創園區 西1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.walkerland.com.tw/subject/view/425861",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-2f3a6dbaeb",
+   "title": "2026 第九屆台北插畫藝術節「畫的不好又怎樣？」",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "預售$298、展期$380",
+   "link": "https://jioujiou.tw/taipei-exhibition/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-343104b222",
+   "title": "ufotableWEBSHOP POP-UP 展 2026",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-11",
+   "endDate": "2027-01-24",
+   "hours": "",
+   "venue": "新光三越台北信義新天地 A11",
+   "city": "臺北市",
+   "price": "商品區需預約",
+   "link": "https://sounova.com/anime/ufotable-webshop-pop-up-exhibition-2026",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-5a94caee27",
+   "title": "SEGA POP-UP SHOP",
+   "type": "快閃店",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-14",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "新光三越台北信義新天地 A11 1F",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315809",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-b7612b6501",
+   "title": "吉伊卡哇診所 POP UP STORE",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-18",
+   "endDate": "2027-01-10",
+   "hours": "",
+   "venue": "台北（地點待確認）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-4e06d35c84",
+   "title": "《真珠美人魚》POP-UP SHOP",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "hours": "",
+   "venue": "華山1914",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-43b95a59a6",
+   "title": "台北蚤之市 第三十三回",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "11:00-19:00",
+   "venue": "松山文創園區 2、3、4、5號倉庫",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.bella.tw/articles/design&gadget/61546/2026-taipei-flea-market-songshan-christmas",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-9ae96a7cd6",
+   "title": "華山愛手創聖誕市集－冬日森之集",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "華山1914",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-5085942daa",
+   "title": "《我推的孩子》POP UP STORE 台北限定快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-31",
+   "hours": "",
+   "venue": "PLATBUM 中山門市",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.nownews.com/news/6897212",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-ffa049c383",
+   "title": "《棕色塵埃2》3.5週年冬季快閃店",
+   "type": "快閃店",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-19",
+   "endDate": "2027-01-03",
+   "hours": "平日12:00-21:30、假日11:00-21:30",
+   "venue": "買動漫台北旗艦店（中正區許昌街42號4F）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.moelong.com/moelongnews/archives/70724",
+   "description": "12/19-20 預約制",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-1dd23ffa47",
+   "title": "《我們不可能成為戀人！絕對不行。》動畫快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-03",
+   "endDate": "2026-12-17",
+   "hours": "12:00-20:00",
+   "venue": "大安區忠孝東路四段181巷33號1F",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.4gamers.com.tw/news/detail/83505/watashi-ga-koibito-ni-nareru-wakenaijan-muri-muri-pop-up-store",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-04ae1d649e",
+   "title": "《超時空輝耀姬！》聯名咖啡廳",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-16",
+   "endDate": "2026-12-16",
+   "hours": "11:00-19:30",
+   "venue": "OU-EN 信義松菸店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315095",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-56bef331e4",
+   "title": "《新世界狂歡》聯名咖啡廳",
+   "type": "聯名",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-18",
+   "endDate": "2027-01-31",
+   "hours": "11:00-19:30",
+   "venue": "OU-EN 信義松菸店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://x.com/OU_EN_CAFE/status/2120056364269453599",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-450a5ee0aa",
+   "title": "《崩壞3rd》× 萌番 休伯利安啟航聯動主題餐廳",
+   "type": "聯名",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-10-23",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "三創生活園區 SORA LINK 8F",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.moelong.com/moelongnews/archives/68512",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-edbeb0b488",
+   "title": "《碧藍航線》× 福勝亭 聯名",
+   "type": "聯名",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-07",
+   "endDate": "2027-01-20",
+   "hours": "",
+   "venue": "全台福勝亭（主題門市：士林店）",
+   "city": "臺北市",
+   "price": "套餐$310起",
+   "link": "https://www.moelong.com/moelongnews/archives/70727",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-5117dcabf3",
+   "title": "《異環》× 燒肉Smile 聯名",
+   "type": "聯名",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-02",
+   "endDate": "2026-12-29",
+   "hours": "",
+   "venue": "燒肉Smile 台北內湖店（主題店）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.moelong.com/moelongnews/archives/70598",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-23fef058dd",
+   "title": "頂呱呱 ×《雞鬥士》聯名",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-20",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "全台頂呱呱",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://tw.news.yahoo.com/%E8%81%AF%E5%90%8D%E7%BE%8E%E9%A3%9F%E9%96%8B%E5%90%83-%E8%82%AF%E5%BE%B7%E5%9F%BA%E6%8E%A8%E6%BC%AB%E5%A8%81%E6%9C%AB%E6%97%A5%E5%85%A8%E9%A4%90-%E9%A0%82%E5%91%B1%E5%91%B1%E8%81%AF%E5%90%8D-%E9%9B%9E%E9%AC%A5%E5%A3%AB-%E6%AB%BB%E8%98%AD%E9%AB%98%E6%A0%A1%E7%94%B7%E5%85%AC%E9%97%9C%E9%83%A8-014456188.html",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-01087fc103",
+   "title": "卡娜赫拉的小動物《新北歡樂耶誕城》快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "hours": "11:00-22:00",
+   "venue": "新北市政府市民廣場",
+   "city": "新北市",
+   "price": "",
+   "link": "https://www.walkerland.com.tw/subject/view/425563",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-c47905cc46",
+   "title": "橡子共和國 板橋大遠百快閃店（吉卜力）",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-30",
+   "hours": "",
+   "venue": "板橋大遠百 B1 綠洲廣場",
+   "city": "新北市",
+   "price": "",
+   "link": "https://news.gamebase.com.tw/news/detail/99441981",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-c2ca3c796d",
+   "title": "noodoll cinema 薯到爆大劇院",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "新光三越台北南西店三館 1F",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://woman.udn.com/woman/story/123162/9913609",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-b26cf6bd03",
+   "title": "HOLA × 笑笑羊「早餐店！特別營業中」快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "",
+   "startDate": "2026-11-12",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "新光三越 A11",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-45afaa710d",
+   "title": "曼迪動漫狂歡祭",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-25",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "南港LaLaport 1F 中央廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://news.gamebase.com.tw/news/detail/99442045",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-f14b4502b7",
+   "title": "TOHO Special POP-UP STORE（哥吉拉、藥師少女等）",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-09-24",
+   "endDate": "2027-01-04",
+   "hours": "",
+   "venue": "南港LaLaport B1F 迷你廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.moelong.com/moelongnews/archives/67070",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-8e49cdac37",
+   "title": "劇場版《鏈鋸人 蕾潔篇》期間限定快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-10",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "誠品R79 中山地下書街",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-3f7766c525",
+   "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-25",
+   "endDate": "2027-01-08",
+   "hours": "",
+   "venue": "西門地下市",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-3f6443f471",
+   "title": "「宅一番」動漫快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-05",
+   "endDate": "2027-01-24",
+   "hours": "",
+   "venue": "誠品R79 中山地下書街",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-b78fa27ac3",
+   "title": "初音未來 POP-UP STORE",
+   "type": "快閃店",
+   "tags": [
+    "動漫",
+    "音樂"
+   ],
+   "image": "",
+   "startDate": "2026-12-05",
+   "endDate": "2027-01-10",
+   "hours": "",
+   "venue": "BOOKOFF 動漫店 台北西門店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-cb2302f0d6",
+   "title": "hololive production「Travel Diary 旅行日記展」",
+   "type": "展覽",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-17",
+   "endDate": "2027-02-14",
+   "hours": "",
+   "venue": "台北（地點待確認）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-2fa0b02d44",
+   "title": "《KERORO軍曹》主題Café",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-06",
+   "endDate": "2026-12-23",
+   "hours": "",
+   "venue": "三創生活園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-5c9e5b8546",
+   "title": "《櫻蘭高校男公關部》20週年 FANFANS CAFÉ",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-11-19",
+   "endDate": "2027-01-12",
+   "hours": "",
+   "venue": "FANFANS CAFÉ 台北西門店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-72c4db11b7",
+   "title": "《GIVEN 被贈與的未來》× iCouleur 聯名快閃店",
+   "type": "聯名",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "草咖啡",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-c6990ed761",
+   "title": "《絕區零》西門地下市快閃活動",
+   "type": "市集&活動",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "西門地下市",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-e715b0e7a2",
+   "title": "《鳴潮》「拼暖結冬願」聖誕主題快閃活動",
+   "type": "市集&活動",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-23",
+   "endDate": "2026-12-25",
+   "hours": "",
+   "venue": "台北（地點待確認）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-6e4dc54236",
+   "title": "一宮夕羽展",
+   "type": "展覽",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-27",
+   "hours": "",
+   "venue": "虎之穴台北店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-9411b95e08",
+   "title": "TAMASHII SPOT TAIPEI ACTION FIGURE COLLECTION 特展",
+   "type": "展覽",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-04",
+   "endDate": "2027-02-24",
+   "hours": "",
+   "venue": "台北地下街",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-601802a957",
+   "title": "子午計畫「沉珀」主題咖啡",
+   "type": "聯名",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-12-10",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "KaMi cafe 台北店",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-230f30e55e",
+   "title": "《薩爾達傳說》animate Fair",
+   "type": "快閃店",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2026-10-02",
+   "endDate": "2027-01-11",
+   "hours": "",
+   "venue": "animate 台北",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-cb529abb2f",
+   "title": "SKZOO EVERYWHERE ALL AROUND THE WORLD in TAIPEI 限定快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP",
+    "音樂"
+   ],
+   "image": "",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "台北（地點待確認）",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://asiapopups.com/taipei/",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-2db922afe5",
+   "title": "CWT-74 台灣同人誌販售會 台北場",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "",
+   "venue": "國立臺灣大學綜合體育館",
+   "city": "臺北市",
+   "price": "180元起",
+   "link": "https://goevent.tw/city/taipei",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-3035a34ce2",
+   "title": "2026 極光創漫祭 ACF-01",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-06",
+   "hours": "",
+   "venue": "南港展覽館二館 1F",
+   "city": "臺北市",
+   "price": "優惠單日票200元",
+   "link": "https://applealmond.com/posts/334684",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "w-0163414a83",
+   "title": "9090 × 吉伊卡哇 POP UP STORE",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-31",
+   "hours": "",
+   "venue": "南港LaLaport 6F",
+   "city": "臺北市",
+   "price": "LINE抽籤入場",
+   "link": "https://applealmond.com/posts/334925",
+   "description": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10"
+  }
+ ]
+}
