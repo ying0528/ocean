@@ -86,6 +86,8 @@
   .imgbtns .pick,.imgbtns button{font:inherit;font-size:13px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink)}
   .imgstatus{font-size:12.5px}
   .imgstatus.err{color:#c2573a}
+  .mode{font-weight:700}.mode.on{color:#2e7d4f}.mode.off{color:#c2573a;font-weight:400}
+  button.mini{font-size:12px;padding:2px 9px;border:1px solid var(--line);background:#fff}
   dialog::backdrop{background:rgba(20,30,60,.4)}
   dialog h2{margin:0 0 10px;font-size:19px}
   dialog p,dialog li{font-size:14px}
@@ -255,7 +257,9 @@ async function loadCuration(){
   }
   return await fetchJSON("curation.json");
 }
+let loadedAt=null;
 async function loadAll(){
+  loadedAt=new Date();
   const [a,b,c]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),loadCuration()]);
   scraped=a||{events:[]}; manual=b||{events:[]};
   cur=Object.assign({status:{},edits:{},added:[]},c||{});
@@ -392,7 +396,9 @@ function render(){
     : `<div class="empty">${isAdmin()&&view==="approved"&&!ALL.some(e=>e.status==="approved")?"還沒有上架的活動，到「待確認」挑選要上架的活動吧！":"沒有符合條件的活動 🔍"}</div>`;
   const up=scraped.updatedAt?new Date(scraped.updatedAt):null;
   const failed=Object.entries(scraped.sources||{}).filter(([k,v])=>typeof v==="string").map(([k])=>k);
-  $("#status").innerHTML=`<span>共 ${list.length} 筆</span>`+
+  $("#status").innerHTML=(isAdmin()?`<span class="mode on">● 管理模式</span>`:`<span class="mode off">訪客模式：只看得到已上架的活動。要審核請按右上角 ⚙︎ 輸入金鑰（每台裝置都要輸入一次）</span>`)+
+    `<span>共 ${list.length} 筆</span>`+
+    (loadedAt?`<span>資料讀取：${loadedAt.toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit"})} <button data-act="reload" class="mini">↻ 重新讀取</button></span>`:"")+
     (up?`<span>場館資料更新：${up.toLocaleString("zh-TW",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</span>`:"")+
     (isAdmin()&&failed.length?`<span class="warn">⚠︎ 這次沒抓到：${esc(failed.join("、"))}</span>`:"")+
     (isAdmin()&&view==="pending"&&list.length?`<span class="bulk"><button data-act="bulkApprove">列出的全部上架</button> <button data-act="bulkHide">列出的全部隱藏</button></span>`:"");
@@ -527,6 +533,7 @@ $("#tagRow").onclick=ev=>{const b=ev.target.closest(".chip");if(!b)return;const 
 document.body.addEventListener("click",ev=>{
   const b=ev.target.closest("[data-act]");if(!b)return;
   const id=b.dataset.id,e=ALL.find(x=>x.id===id),act=b.dataset.act;
+  if(act==="reload"){if(dirty||saving){toast("還有修改正在存檔，等一下再讀");return}refreshData(true).then(()=>toast("已讀取最新資料"));return}
   if(act==="approve")setStatus(id,"approved");
   else if(act==="hide")setStatus(id,"hidden");
   else if(act==="pending")setStatus(id,"pending");
@@ -541,6 +548,15 @@ document.body.addEventListener("click",ev=>{
 $("#list").addEventListener("click",ev=>{if(ev.target.id==="moreBtn"){shown+=PAGE;render()}});
 
 (async()=>{applyAdminUI();await loadAll();render()})();
+// 手機分頁常常一直開著：切回這個分頁、或每 3 分鐘，就重新讀一次資料（有未存檔的修改時不讀，避免蓋掉）
+async function refreshData(force){
+  if(!force&&(dirty||saving||document.hidden))return;
+  if(!force&&loadedAt&&Date.now()-loadedAt<60000)return;
+  if($("#editor").open)return;
+  await loadAll();render();
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshData()});
+setInterval(()=>refreshData(),180000);
 </script>
 </body>
 </html>
