@@ -1084,8 +1084,8 @@
   },
   {
    "id": "w-6eaba7ac86",
-   "image": "",
-   "hours": "",
+   "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523141.jpg?og=y",
+   "hours": "週日至週四｜11:00 – 21:30（最後入場時間 21:00）",
    "price": "",
    "source": "每週搜尋",
    "status": "pending",
@@ -1101,7 +1101,8 @@
    "venue": "三創生活園區 6F INCUBASE Arena",
    "city": "臺北市",
    "link": "https://news.gamebase.com.tw/news/detail/99442112",
-   "description": "主辦：野獸國、INCUBASE Arena、東映。12/1 起 Klook 預售（早鳥票、真骨彫套票）。"
+   "description": "主辦：野獸國、INCUBASE Arena、東映。12/1 起 Klook 預售（早鳥票、真骨彫套票）。",
+   "imageTried": true
   },
   {
    "id": "w-8778879d28",
@@ -1121,7 +1122,8 @@
    "venue": "臺北大巨蛋秀泰影城 2F 售票大廳",
    "city": "臺北市",
    "link": "https://zeekmagazine.com/archives/269076",
-   "description": "主辦：野獸國。電影 12/16 上映；憑票根滿額送海報。"
+   "description": "主辦：野獸國。電影 12/16 上映；憑票根滿額送海報。",
+   "imageTried": true
   }
  ]
 }

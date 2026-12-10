@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T10:46+08:00",
- "count": 73,
+ "updatedAt": "2026-12-10T14:30+08:00",
+ "count": 64,
  "sources": {
-  "華山文創園區": 34,
-  "松山文創園區": 16,
-  "南港展覽館": 2,
-  "台北世貿": 16,
-  "中正紀念堂": 9,
+  "華山文創園區": 31,
+  "松山文創園區": 18,
+  "南港展覽館": 0,
+  "台北世貿": 8,
+  "中正紀念堂": 7,
   "科教館": 4
  },
  "events": [
@@ -462,24 +462,6 @@
    "source": "songshan"
   },
   {
-   "id": "cksmh-b979ec4b4e26",
-   "title": "第十一屆全國學藝競賽孩子的藝想世界公益畫展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61186/AD/61186_0_0_777312.jpg",
-   "startDate": "2026-11-20",
-   "endDate": "2026-12-21",
-   "hours": "",
-   "venue": "中正紀念堂 三樓藝廊",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61186",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "songshan-489d32f74a80",
    "title": "THE ZODIAC｜十二生肖展",
    "type": "展覽",
@@ -496,24 +478,6 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d",
    "description": "THE ZODIAC｜十二生肖展",
    "source": "songshan"
-  },
-  {
-   "id": "cksmh-8d97d66682b0",
-   "title": "2026第11屆MAKAPAH美術獎及第17屆全國原住民族兒童繪畫創作比賽得獎作品展",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61191/AD/61191_0_0_779678.jpg",
-   "startDate": "2026-11-28",
-   "endDate": "2026-12-27",
-   "hours": "",
-   "venue": "中正紀念堂 一樓藝廊",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
-   "description": "",
-   "source": "cksmh"
   },
   {
    "id": "cksmh-f1491b602001",
@@ -552,24 +516,6 @@
    "source": "huashan"
   },
   {
-   "id": "huashan-ba29cc6ebcbe",
-   "title": "家扶基金會家庭寄養安置服務45週年特展",
-   "type": "展覽",
-   "tags": [
-    "音樂"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%AE%B6%E6%89%B6_45_%E9%80%B1%E5%B9%B4%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%99%E7%89%B9%E5%B1%95_%E6%8E%A8%E5%BB%A3%E6%96%87%E5%AE%A31920x1080.jpg",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-13",
-   "hours": "",
-   "venue": "華山文創園區 中7B館 維修工場",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.huashan1914.com/exhibition/家扶基金會家庭寄養安置服務45週年特展",
-   "description": "家扶寄養45週年特展《REST 家的休止符》 我們總以為「家」像是一首熟悉的旋律，自然地順著節拍演奏下去。直到某天，旋律在失序與變調中突然停下，有些孩子不得不暫時離開原本的家… 這些停頓讓人感到不知所措，卻忘了在樂譜上「休止符」也是樂章的一部分 休止符不是結束，而是在停頓裡，重新找回呼吸的節奏，等待下一段旋律的到來 而…",
-   "source": "huashan"
-  },
-  {
    "id": "huashan-1cbc31ad120c",
    "title": "2026 GAMFORCE 電競嘉年華",
    "type": "市集&活動",
@@ -588,24 +534,6 @@
    "source": "huashan"
   },
   {
-   "id": "tainex-161d252c553c",
-   "title": "2026台北國際建築建材暨產品展",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/05/thumbs/img_20260527_161130_f8aa4b79_thumb.jpg",
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-13",
-   "hours": "10:00-18:00（最後一日到16:00）",
-   "venue": "南港展覽館1館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.tainex.com.tw/event/678",
-   "description": "2026台北國際建築建材暨產品展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
-   "source": "tainex"
-  },
-  {
    "id": "ntsec-9479e2eba7a2",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
@@ -622,24 +550,6 @@
    "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
    "source": "ntsec"
-  },
-  {
-   "id": "twtc-fe5b3db7ef20",
-   "title": "第38屆台北國際建築建材暨產品展",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "",
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-13",
-   "hours": "10:00 ~ 18:00",
-   "venue": "南港展覽館1館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31246",
-   "description": "",
-   "source": "twtc"
   },
   {
    "id": "songshan-e16706fc6c12",
@@ -748,42 +658,6 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/Uber East 十週年",
    "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…",
-   "source": "huashan"
-  },
-  {
-   "id": "huashan-d9f87fc349c6",
-   "title": "人生一定要做的一件好事 青年公益實踐計畫 × 國際青年永續年會",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1920_1080_1.jpg",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-13",
-   "hours": "",
-   "venue": "華山文創園區 西1館 第二乾餾場",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/人生一定要做的一件好事   青年公益實踐計畫 × 國際青年永續年會",
-   "description": "【🔆人生一定要做的一件好事】 年度最具影響力的青年公益行動盛會，熱烈開放報名！ 每個人心中，都有一件想親自實踐的好事！ 今年，「青年公益實踐計畫」與「 國際青年永續年會」再度攜手，以「人生一定要做的一 件好事」為主題，邀請青年行動者與永續實踐者，分享如何將關懷化為行動，讓改變持續 發生。🫶 📢四大亮點，一起解鎖好…",
-   "source": "huashan"
-  },
-  {
-   "id": "huashan-3a96d4b7be0d",
-   "title": "方寸之間",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1080x1080_1.jpg",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-12",
-   "hours": "",
-   "venue": "華山文創園區 東3B烏梅劇院",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/umaytheater/performance/方寸之間",
-   "description": "方寸之間 Fragments of Sound 踢踏 X 電聲 X 影像——以聲響與影像勾勒生命的旅程 在聲音與靜默之間，我們聽見了什麼？ 《方寸之間》是一場結合踢踏舞、街舞身體語彙、電子聲響、影像與詩性文本的跨領域創作。 作品以「聲音的碎片」為核心，從身體的律動、聲響的生成與影像的流動出發，探索記憶、情感、生命延續與…",
    "source": "huashan"
   },
   {
@@ -986,24 +860,6 @@
    "source": "huashan"
   },
   {
-   "id": "twtc-6837231a0aef",
-   "title": "2026台北金融科技展",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "",
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-19",
-   "hours": "09:00 ~ 17:00",
-   "venue": "台北世貿一館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28255",
-   "description": "",
-   "source": "twtc"
-  },
-  {
    "id": "huashan-fc24896207b4",
    "title": "San-X Universe Happiness to You",
    "type": "展覽",
@@ -1040,6 +896,24 @@
    "source": "songshan"
   },
   {
+   "id": "huashan-280eee820f8c",
+   "title": "真珠美人魚 POP-UP SHOP",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "hours": "",
+   "venue": "華山文創園區 中5B館 鍋爐室",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
+   "description": "閃亮的歌聲一起演唱！「回歸線娛樂」與「優視傳播」於《真珠美人魚》POP-UP SHOP 將於2026年12月18日至2027年4月6日，在華山1914文化創意產業園區中5B鍋爐室登場，由「回歸線娛樂」與「優視傳播」共同主辦，免費入場！ 七位人魚公主的歌聲與冒險，是許多人童年共同的回憶。睽違多年，這群閃亮的公主們來到華山…",
+   "source": "huashan"
+  },
+  {
    "id": "cksmh-a00bede41dc7",
    "title": "金赫獎年度設計展《鼓動未來》",
    "type": "展覽",
@@ -1074,6 +948,25 @@
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574",
    "description": "",
    "source": "twtc"
+  },
+  {
+   "id": "songshan-80ae88f8ecc8",
+   "title": "EGA Experience 松菸音樂會：《樂來越愛你》與《吉卜力之夜》",
+   "type": "市集&活動",
+   "tags": [
+    "動漫",
+    "音樂"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1796872599_b3149197ec0ad2a0816e.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/4064e462-7c2d-4d5c-9762-1673752c9bda",
+   "description": "12 月 19、20 日，EGA Experience 在松山文創園區帶來兩款電影配樂主題音樂會。週六以《》重溫《樂來越愛你》的浪漫，週日則在《吉卜力之夜》中，聆聽吉卜力動畫裡令人難忘的旋律。兩天各演",
+   "source": "songshan"
   },
   {
    "id": "huashan-1115a873666f",
@@ -1170,6 +1063,24 @@
    "source": "huashan"
   },
   {
+   "id": "songshan-f7fe429ec4df",
+   "title": "SNOOPY PICKLEBALL TOUR 台北松菸站",
+   "type": "聯名",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1796873934_13d052e490ba509bf1d8.jpg",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "hours": "每日 08:00–21:15",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603",
+   "description": "今年聖誕節，來松菸和史努比一起打匹克球！新手可以跟著教練從發球練起，球友則能挑戰 60 秒九項球技關卡。現場還有史努比主題打卡區與聯名快閃店，邀你揪親友一起打球、拍照、逛店。",
+   "source": "songshan"
+  },
+  {
    "id": "songshan-3416f56b92d5",
    "title": "TPAF 台灣耳機文化節 2026 台北展",
    "type": "市集&活動",
@@ -1224,42 +1135,6 @@
    "source": "songshan"
   },
   {
-   "id": "twtc-5016f6967ae9",
-   "title": "第39屆台北國際婦幼(孕、嬰、童)用品展(冬季)、台北兒童博覽會(冬季)",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-28",
-   "hours": "10:00 ~ 18:00",
-   "venue": "台北世貿一館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28326",
-   "description": "",
-   "source": "twtc"
-  },
-  {
-   "id": "twtc-b03461de6cc5",
-   "title": "第十七屆台北國際冬季旅展、2026第二十九屆台北國際健康素食展/2026第二十九屆佛教文物、佛事用品暨雕刻藝品展",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-28",
-   "hours": "10:00 ~ 18:00",
-   "venue": "台北世貿一館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=30570",
-   "description": "",
-   "source": "twtc"
-  },
-  {
    "id": "huashan-c45ad8fbffae",
    "title": "膽大黨 Animation Works展",
    "type": "展覽",
@@ -1275,24 +1150,6 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/DAN DA DAN",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…",
-   "source": "huashan"
-  },
-  {
-   "id": "huashan-f28e6324d368",
-   "title": "小屏風兒童戲劇節",
-   "type": "市集&活動",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/(%E5%B0%8F%E6%AA%94)IG%201080x1350%20_150dpi_%201125.2026.jpg",
-   "startDate": "2026-12-26",
-   "endDate": "2026-12-26",
-   "hours": "",
-   "venue": "華山文創園區 中3館2樓拱廳",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.huashan1914.com/umaytheater/performance/ 小屏風兒童戲劇節 ",
-   "description": "今年冬天，最不能錯過的兒童戲劇派對來啦！ 12月26日請帶著您家的寶貝一起走進華山拱廳，跟著小屏風的孩子們一起看戲、玩戲、大玩想像力！ 這一天，我們不只要讓孩子看見戲劇的魅力，更要邀請每個大朋友、小朋友親自走進戲劇的世界！ 🎭 七場精彩戲劇演出 🎨 四大戲劇遊戲互動體驗 🎉 滿滿的歡笑、驚喜與感動！ 最重要的是活…",
    "source": "huashan"
   },
   {
@@ -1313,24 +1170,6 @@
    "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
    "source": "huashan"
-  },
-  {
-   "id": "tainex-a7c1e2577757",
-   "title": "2027智慧城市展暨2050淨零城市展",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/%E5%B1%95%E9%A4%A8%E7%B6%B2%E7%AB%99banner1920X1080_thumb.jpg",
-   "startDate": "2027-03-16",
-   "endDate": "2027-03-19",
-   "hours": "",
-   "venue": "南港展覽館2館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.tainex.com.tw/event/739",
-   "description": "2027智慧城市展暨2050淨零城市展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
-   "source": "tainex"
   }
  ],
  "cacheVersion": 2,
@@ -1413,23 +1252,11 @@
    "price": "",
    "description": "2026 Golden Pin Design Exhibition"
   },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61186": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "",
    "price": "免費入場",
    "description": "THE ZODIAC｜十二生肖展"
-  },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61189": {
    "image": "",
@@ -1442,18 +1269,6 @@
    "hours": "",
    "price": "",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
-  },
-  "https://www.tainex.com.tw/event/678": {
-   "image": "",
-   "hours": "10:00-18:00（最後一日到16:00）",
-   "price": "",
-   "description": "2026台北國際建築建材暨產品展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
-  },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31246": {
-   "image": "",
-   "hours": "10:00 ~ 18:00",
-   "price": "",
-   "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
@@ -1515,12 +1330,6 @@
    "price": "",
    "description": ""
   },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28255": {
-   "image": "",
-   "hours": "09:00 ~ 17:00",
-   "price": "",
-   "description": ""
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "11:00~19:00（18:40 最後入場）",
@@ -1551,24 +1360,6 @@
    "price": "",
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=28326": {
-   "image": "",
-   "hours": "10:00 ~ 18:00",
-   "price": "",
-   "description": ""
-  },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=30570": {
-   "image": "",
-   "hours": "10:00 ~ 18:00",
-   "price": "",
-   "description": ""
-  },
-  "https://www.tainex.com.tw/event/739": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": "2027智慧城市展暨2050淨零城市展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
-  },
   "https://www.huashan1914.com/exhibition/醲蒸餾所": {
    "image": "https://files.huashan1914.com/NONG_banner_1600x700.jpg",
    "hours": "",
@@ -1593,12 +1384,6 @@
    "price": "",
    "description": "一個方塊，可以變成多少種模樣？ 來自美國的 Cubebot 酷比人，以山毛櫸木與彈性繩巧妙結合，從立方體變身為能自由擺出各種姿勢的木製機器人。 伸展、坐下、揮揮手，每一個姿勢，都能展現不同的個性；再動動腦，挑戰將它收回方塊。 兼具木質溫度與設計巧思，酷比人既能拿在手中把玩，也能擺在書桌、床頭或層架，為日常增添一點趣味。…"
   },
-  "https://www.huashan1914.com/exhibition/家扶基金會家庭寄養安置服務45週年特展": {
-   "image": "https://files.huashan1914.com/家扶_45_週年寄養安置服務特展_推廣文宣1920x1080.jpg",
-   "hours": "",
-   "price": "免費入場",
-   "description": "家扶寄養45週年特展《REST 家的休止符》 我們總以為「家」像是一首熟悉的旋律，自然地順著節拍演奏下去。直到某天，旋律在失序與變調中突然停下，有些孩子不得不暫時離開原本的家… 這些停頓讓人感到不知所措，卻忘了在樂譜上「休止符」也是樂章的一部分 休止符不是結束，而是在停頓裡，重新找回呼吸的節奏，等待下一段旋律的到來 而…"
-  },
   "https://www.huashan1914.com/exhibition/2026 GAMFORCE": {
    "image": "https://files.huashan1914.com/GF2026_華山banner_1920x1080.jpg",
    "hours": "",
@@ -1616,18 +1401,6 @@
    "hours": "",
    "price": "",
    "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…"
-  },
-  "https://www.huashan1914.com/exhibition/人生一定要做的一件好事   青年公益實踐計畫 × 國際青年永續年會": {
-   "image": "https://files.huashan1914.com/1600_700.jpg",
-   "hours": "",
-   "price": "",
-   "description": "【🔆人生一定要做的一件好事】 年度最具影響力的青年公益行動盛會，熱烈開放報名！ 每個人心中，都有一件想親自實踐的好事！ 今年，「青年公益實踐計畫」與「 國際青年永續年會」再度攜手，以「人生一定要做的一 件好事」為主題，邀請青年行動者與永續實踐者，分享如何將關懷化為行動，讓改變持續 發生。🫶 📢四大亮點，一起解鎖好…"
-  },
-  "https://www.huashan1914.com/umaytheater/performance/方寸之間": {
-   "image": "https://files.huashan1914.com/1920x1080_4.jpg",
-   "hours": "",
-   "price": "",
-   "description": "方寸之間 Fragments of Sound 踢踏 X 電聲 X 影像——以聲響與影像勾勒生命的旅程 在聲音與靜默之間，我們聽見了什麼？ 《方寸之間》是一場結合踢踏舞、街舞身體語彙、電子聲響、影像與詩性文本的跨領域創作。 作品以「聲音的碎片」為核心，從身體的律動、聲響的生成與影像的流動出發，探索記憶、情感、生命延續與…"
   },
   "https://www.huashan1914.com/exhibition/淡水河流域共創": {
    "image": "https://files.huashan1914.com/960x540px_華山文旅學_淡水河流域共創.jpg",
@@ -1761,17 +1534,29 @@
    "price": "",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
   },
-  "https://www.huashan1914.com/umaytheater/performance/ 小屏風兒童戲劇節 ": {
-   "image": "https://files.huashan1914.com/(小檔)1920x1080 _150dpi_1125.2026.jpg",
-   "hours": "",
-   "price": "免費入場",
-   "description": "今年冬天，最不能錯過的兒童戲劇派對來啦！ 12月26日請帶著您家的寶貝一起走進華山拱廳，跟著小屏風的孩子們一起看戲、玩戲、大玩想像力！ 這一天，我們不只要讓孩子看見戲劇的魅力，更要邀請每個大朋友、小朋友親自走進戲劇的世界！ 🎭 七場精彩戲劇演出 🎨 四大戲劇遊戲互動體驗 🎉 滿滿的歡笑、驚喜與感動！ 最重要的是活…"
-  },
   "https://www.huashan1914.com/exhibition/ 貓樂園市集": {
    "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
    "hours": "",
    "price": "",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
+  },
+  "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP": {
+   "image": "https://files.huashan1914.com/【P01】華山宣傳圖_官網Banner-活動內頁主圖-1600x700.jpg",
+   "hours": "",
+   "price": "免費入場",
+   "description": "閃亮的歌聲一起演唱！「回歸線娛樂」與「優視傳播」於《真珠美人魚》POP-UP SHOP 將於2026年12月18日至2027年4月6日，在華山1914文化創意產業園區中5B鍋爐室登場，由「回歸線娛樂」與「優視傳播」共同主辦，免費入場！ 七位人魚公主的歌聲與冒險，是許多人童年共同的回憶。睽違多年，這群閃亮的公主們來到華山…"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/4064e462-7c2d-4d5c-9762-1673752c9bda": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "",
+   "price": "",
+   "description": "12 月 19、20 日，EGA Experience 在松山文創園區帶來兩款電影配樂主題音樂會。週六以《》重溫《樂來越愛你》的浪漫，週日則在《吉卜力之夜》中，聆聽吉卜力動畫裡令人難忘的旋律。兩天各演"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "每日 08:00–21:15",
+   "price": "",
+   "description": "今年聖誕節，來松菸和史努比一起打匹克球！新手可以跟著教練從發球練起，球友則能挑戰 60 秒九項球技關卡。現場還有史努比主題打卡區與聯名快閃店，邀你揪親友一起打球、拍照、逛店。"
   }
  }
 }
