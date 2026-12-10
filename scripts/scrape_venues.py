@@ -26,7 +26,7 @@ TODAY = datetime.now(TW).date()
 HORIZON = TODAY + timedelta(days=150)
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "scraped.json"
-CACHE_VERSION = 2  # 改了內頁解析規則就 +1，讓快取重抓
+CACHE_VERSION = 3  # 改了內頁解析規則就 +1，讓快取重抓
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -491,6 +491,61 @@ SOURCES = [
 
 
 # ---------------- 內頁補資料（圖片、介紹、營業時間、票價） ----------------
+# ---- 營業時間 ----
+# 各站寫法差很多：華山「活動時間：(日期換行) 11:00 ~ 9:00」（9:00 指晚上）、
+# 松菸「展演時段 Time｜每日 18:00-22:00」、新聞稿「營業時間：11:00–21:00（最後入場20:30）」、「11:00 AM -7:00 PM」
+HOUR_LABEL = re.compile(r"營業時間|開放時間|活動時間|展覽時間|展出時間|參觀時間|展演時段|營業時段|入場時間|時段|時間|Time|每日|每天|週一至週日")
+_T = r"(\d{1,2})\s*[:：]\s*(\d{2})\s*(AM|PM|am|pm|上午|下午)?"
+HOUR_RANGE = re.compile(_T + r"\s*[-–—~～至到]\s*" + r"(AM|PM|am|pm|上午|下午)?\s*" + _T)
+HOUR_SKIP = re.compile(r"戶外空間|室內空間|園區資訊|辦公|服務中心|客服")
+
+
+def _h24(h, ap):
+    h = int(h)
+    if ap and ap.lower() in ("pm", "下午") and h < 12:
+        h += 12
+    if ap and ap.lower() in ("am", "上午") and h == 12:
+        h = 0
+    return h
+
+
+def find_hours(text):
+    """在標籤後 90 字內找第一個「時:分-時:分」，統一成 24 小時制。"""
+    text = re.sub(r"\s+", " ", text or "")
+    for m in HOUR_LABEL.finditer(text):
+        win = text[m.end(): m.end() + 90]
+        r = HOUR_RANGE.search(win)
+        if not r:
+            continue
+        if HOUR_SKIP.search(text[max(0, m.start() - 12): m.end() + r.start()]):
+            continue
+        h1, m1, ap1, ap2a, h2, m2, ap2 = r.groups()
+        h1, h2 = _h24(h1, ap1), _h24(h2, ap2 or ap2a)
+        if not (ap2 or ap2a) and h2 <= h1 and h2 < 12:
+            h2 += 12  # 「11:00 ~ 9:00」→ 21:00
+        if not (0 <= h1 <= 24 and 0 <= h2 <= 24 and h2 > h1):
+            continue
+        out = f"{h1:02d}:{m1}-{h2:02d}:{m2}"
+        nxt = HOUR_RANGE.search(win, r.end())
+        if nxt and nxt.start() - r.end() < 15:  # 平日／假日不同時間：保留原文
+            out = re.sub(r"\s+", "", win[:nxt.end()]).strip("：:｜|，,")
+            r = nxt
+        last = re.search(r"最後入場(?:時間)?\s*[:：]?\s*(\d{1,2}\s*[:：]\s*\d{2})", text[m.end() + r.end(): m.end() + r.end() + 40])
+        if last:
+            out += f"（最後入場 {last[1].replace('：', ':').replace(' ', '')}）"
+        return out
+    # 中文寫法：「每日上午10時至晚間8時」
+    m = re.search(r"(?:每日|每天|營業時間|開放時間|活動時間)[^。]{0,8}?(上午|早上)?(\d{1,2})時(\d{1,2}分)?\s*(?:至|到|-|～|~)\s*(晚間|晚上|下午)?(\d{1,2})時(\d{1,2}分)?", text)
+    if m:
+        h1, h2 = int(m[2]), int(m[5])
+        if (m[4] or h2 < h1) and h2 < 12:
+            h2 += 12
+        if h2 > h1:
+            mm = lambda x: (x or "0分")[:-1].zfill(2)
+            return f"{h1:02d}:{mm(m[3])}-{h2:02d}:{mm(m[6])}"
+    return ""
+
+
 def meta(sp, *names):
     for n in names:
         m = sp.find("meta", attrs={"property": n}) or sp.find("meta", attrs={"name": n})
@@ -508,7 +563,7 @@ def detail(link):
     if img and ("socialshare" in img or "logo" in img.lower()):
         img = ""
     body = txt(sp.find("main") or sp.body)
-    hours = re.search(r"(?:營業|開放|展覽|活動|參觀|展出)時間\s*[:：｜|]?\s*([^。；\n]{0,14}?\d{1,2}\s*[:：]\s*\d{2}\s*[-–~～至]\s*\d{1,2}\s*[:：]\s*\d{2}(?:\s*[（(][^）)]{0,20}[）)])?)", body)
+    hours = find_hours(body)
     price = re.search(r"(?:票價|門票|售價|入場費|費用)\s*[:：｜|]?\s*([^。；\n]{0,24}?(?:免費|NT\$?\s*\d[\d,]*|\$\s*\d[\d,]*|\d[\d,]*\s*元)(?:\s*起)?)", body)
     desc = meta(sp, "og:description", "description")
     return {
@@ -600,15 +655,16 @@ def enrich_manual():
     except Exception:  # noqa: BLE001
         return
     evs = data.get("events") or []
-    todo = [e for e in evs if not e.get("image") and e.get("link", "").startswith("http")
-            and "asiapopups.com" not in e["link"] and not e.get("imageTried")]
+    todo = [e for e in evs if e.get("link", "").startswith("http") and "asiapopups.com" not in e["link"]
+            and ((not e.get("image") and not e.get("imageTried")) or (not e.get("hours") and not e.get("hoursTried")))]
     if not todo:
         return
-    print(f"每週搜尋活動補圖：{len(todo)} 筆")
+    print(f"每週搜尋活動補圖／補營業時間：{len(todo)} 筆")
     with ThreadPoolExecutor(max_workers=8) as ex:
         for e, d in zip(todo, ex.map(lambda x: detail(x["link"]), todo)):
             e["imageTried"] = True
-            if d.get("image"):
+            e["hoursTried"] = True
+            if not e.get("image") and d.get("image"):
                 e["image"] = d["image"]
             if not e.get("hours") and d.get("hours"):
                 e["hours"] = d["hours"]
