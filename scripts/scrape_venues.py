@@ -26,7 +26,7 @@ TODAY = datetime.now(TW).date()
 HORIZON = TODAY + timedelta(days=150)
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "scraped.json"
-CACHE_VERSION = 3  # 改了內頁解析規則就 +1，讓快取重抓
+CACHE_VERSION = 4  # 改了內頁解析規則就 +1，讓快取重抓
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -568,7 +568,7 @@ def detail(link):
     desc = meta(sp, "og:description", "description")
     return {
         "image": urllib.parse.urljoin(link, img) if img else "",
-        "hours": hours[1].strip() if hours else "",
+        "hours": hours,
         "price": price[1].strip(" ：:|｜") if price else ("免費入場" if re.search(r"免費(參觀|入場)", body) else ""),
         "description": re.sub(r"\s+", " ", desc)[:200],
     }
