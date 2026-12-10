@@ -26,7 +26,7 @@ TODAY = datetime.now(TW).date()
 HORIZON = TODAY + timedelta(days=150)
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "scraped.json"
-CACHE_VERSION = 4  # 改了內頁解析規則就 +1，讓快取重抓
+CACHE_VERSION = 5  # 改了內頁解析規則就 +1，讓快取重抓
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -525,10 +525,22 @@ def find_hours(text):
             h2 += 12  # 「11:00 ~ 9:00」→ 21:00
         if not (0 <= h1 <= 24 and 0 <= h2 <= 24 and h2 > h1):
             continue
+        if h1 < 6:
+            continue  # 「00:00」多半是日期時間戳，不是營業時間
         out = f"{h1:02d}:{m1}-{h2:02d}:{m2}"
+        pre = re.search(r"(平日|週[一二三四五六日](?:至|~|～|-)週[一二三四五六日]|週[一二三四五六日]|例假日|假日)\s*$", win[:r.start()])
+        if pre:
+            out = pre[1] + " " + out
         nxt = HOUR_RANGE.search(win, r.end())
-        if nxt and nxt.start() - r.end() < 15:  # 平日／假日不同時間：保留原文
-            out = re.sub(r"\s+", "", win[:nxt.end()]).strip("：:｜|，,")
+        if nxt and nxt.start() - r.end() < 15:  # 平日／假日不同時間
+            g = nxt.groups()
+            a, b = _h24(g[0], g[2]), _h24(g[4], g[6] or g[3])
+            if not (g[6] or g[3]) and b <= a and b < 12:
+                b += 12
+            mid = re.sub(r"[（(][^）)]*[）)]", "", win[r.end():nxt.start()])
+            lab = "".join(re.findall(r"[\u4e00-\u9fff]", mid)).replace("時間", "")[-6:]
+            if b > a >= 6 and re.search(r"假|週|平日|星期", lab):
+                out += f"（{lab} {a:02d}:{g[1]}-{b:02d}:{g[5]}）"
             r = nxt
         last = re.search(r"最後入場(?:時間)?\s*[:：]?\s*(\d{1,2}\s*[:：]\s*\d{2})", text[m.end() + r.end(): m.end() + r.end() + 40])
         if last:
