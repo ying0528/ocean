@@ -657,6 +657,28 @@ def main():
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"完成：共 {len(uniq)} 筆 → {OUT.name}")
     enrich_manual()
+    fill_fallback_hours()
+
+
+# 商場快閃常寫「營業時間以百貨公告為準」→ 用商場營業時間（來源：官方／新聞，2026/12 查）
+MALL_HOURS = [
+    (r"LaLaport", "依商場營業時間：週日至週四 11:00-21:30，週五、六 11:00-22:00"),
+    (r"林口.*(三井|OUTLET|Outlet)|三井.*林口", "依商場營業時間：週一至週四 11:00-21:30，週五 11:00-22:00，週六日 10:30-22:00"),
+    (r"板橋大遠百|Mega ?City", "依百貨營業時間：11:00-22:00"),
+    (r"新光三越|南西|信義新天地|A11|A8|A9|A4", "依百貨營業時間：週日至週四 11:00-21:30，週五、六及例假日前一天 11:00-22:00"),
+    (r"R79|中山地下書街", "依誠品R79營業時間：11:00-21:30"),
+    (r"BOOKOFF", "依BOOKOFF營業時間：10:00-22:00"),
+    (r"TAMASHII SPOT|台北地下街\s*66", "12:00-20:15"),
+]
+
+
+def fallback_hours(e):
+    if e.get("type") == "聯名":
+        return "依各門市營業時間"
+    for pat, h in MALL_HOURS:
+        if re.search(pat, (e.get("venue") or "") + " " + (e.get("title") or ""), re.I):
+            return h
+    return ""
 
 
 def enrich_manual():
@@ -681,6 +703,24 @@ def enrich_manual():
             if not e.get("hours") and d.get("hours"):
                 e["hours"] = d["hours"]
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def fill_fallback_hours():
+    path = ROOT / "manual.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return
+    n = 0
+    for e in data.get("events") or []:
+        if not e.get("hours"):
+            h = fallback_hours(e)
+            if h:
+                e["hours"] = h
+                n += 1
+    if n:
+        print(f"用商場／門市營業時間補上：{n} 筆")
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
