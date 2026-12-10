@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:57+08:00",
+ "updatedAt": "2026-12-10T17:01+08:00",
  "count": 65,
  "sources": {
   "華山文創園區": 31,
@@ -534,24 +534,6 @@
    "source": "huashan"
   },
   {
-   "id": "tainex-b71fc0b45e81",
-   "title": "2026 臺灣服務業國際博覽會",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.tainex.com.tw/assets/img/legacy/event-default-1.jpg",
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-13",
-   "hours": "",
-   "venue": "南港展覽館1館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.tainex.com.tw/event/743",
-   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
-   "source": "tainex"
-  },
-  {
    "id": "ntsec-9479e2eba7a2",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
@@ -767,6 +749,24 @@
    "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197",
    "description": "",
    "source": "cksmh"
+  },
+  {
+   "id": "tainex-722ac61964b7",
+   "title": "2026 臺灣服務業國際博覽會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/123_thumb.jpg",
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-20",
+   "hours": "",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/743",
+   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
   },
   {
    "id": "twtc-7e73bd9f4718",
