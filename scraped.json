@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:56+08:00",
+ "updatedAt": "2026-12-10T15:57+08:00",
  "count": 65,
  "sources": {
   "華山文創園區": 31,
@@ -38,7 +38,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1795423946_cf728f8784a14346e9a7.jpg",
    "startDate": "2026-01-29",
    "endDate": "2027-06-30",
-   "hours": "10:00-18:00",
+   "hours": "週一至週日 10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "",
@@ -165,7 +165,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1792051033_b243cb6763e3dabae692.jpg",
    "startDate": "2026-10-17",
    "endDate": "2027-03-26",
-   "hours": "10:00–19:00（例假日11:00-20:00",
+   "hours": "10:00-19:00（例假日 11:00-20:00）",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -273,7 +273,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%9C%96%E7%89%871.png",
    "startDate": "2026-10-30",
    "endDate": "2027-01-04",
-   "hours": "2026202710.30(五)01.04(一)11:00~19:00假日時間：11:00-20:00",
+   "hours": "11:00-19:00（假日 11:00-20:00）",
    "venue": "華山文創園區 小確幸前廣場",
    "city": "臺北市",
    "price": "",
@@ -327,7 +327,7 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6182_2.jpg",
    "startDate": "2026-11-07",
    "endDate": "2027-11-14",
-   "hours": "平日09:00-17:00假日及寒暑假09:00-18:00",
+   "hours": "平日 09:00-17:00（假日及寒暑假 09:00-18:00）",
    "venue": "國立臺灣科學教育館",
    "city": "臺北市",
    "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
@@ -363,7 +363,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
    "startDate": "2026-11-09",
    "endDate": "2026-12-12",
-   "hours": "202611.09(一)12.12(六)11:00~19:0011/09(一)活動時間：15:00-19:00（最後入場 18:30）",
+   "hours": "11:00-19:00（最後入場 18:30）",
    "venue": "華山文創園區 中5B館 鍋爐室",
    "city": "臺北市",
    "price": "免費入場",
@@ -399,7 +399,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1793241312_a0d2b8265d67fcf24db5.jpg",
    "startDate": "2026-11-10",
    "endDate": "2027-02-14",
-   "hours": "10:00-18:00",
+   "hours": "週二至週日 10:00-18:00",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費",
@@ -634,7 +634,7 @@
    "image": "https://www.songshanculturalpark.org/gallery/1796110868_e836e03de8378846180e.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-14",
-   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:00～17:00",
+   "hours": "11:00-19:30",
    "venue": "松山文創園區",
    "city": "臺北市",
    "price": "免費入場",
@@ -1015,7 +1015,7 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85_banner-1920x1080.jpg",
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
-   "hours": "00:00-18:30",
+   "hours": "12:00-18:30",
    "venue": "華山文創園區 中三前廣場 / 忠孝三角",
    "city": "臺北市",
    "price": "",
@@ -1190,7 +1190,7 @@
    "source": "huashan"
   }
  ],
- "cacheVersion": 4,
+ "cacheVersion": 5,
  "detailCache": {
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
    "image": "",
@@ -1200,7 +1200,7 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00-18:00",
+   "hours": "週一至週日 10:00-18:00",
    "price": "",
    "description": "XR 沉浸玩家"
   },
@@ -1242,7 +1242,7 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00–19:00（例假日11:00-20:00",
+   "hours": "10:00-19:00（例假日 11:00-20:00）",
    "price": "免費入場",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消"
   },
@@ -1278,7 +1278,7 @@
   },
   "https://www.huashan1914.com/exhibition/雪系町期間限定快閃店": {
    "image": "https://files.huashan1914.com/圖片1.png",
-   "hours": "2026202710.30(五)01.04(一)11:00~19:00假日時間：11:00-20:00",
+   "hours": "11:00-19:00（假日 11:00-20:00）",
    "price": "",
    "description": "在只有春冬兩季的雪國小町 每㇐顆生甜甜圈， 都來自雪國小町的手作日常， 手工細細揉出雪般柔軟、輕盈，且富含層次的生甜甜圈。 甜香緩緩升起，是時間靜靜流動的證明， 也是它為日常注入溫柔魔法的方式。 如今，這份療癒將被延續，每顆圈圈背後有著.... ㇐句藏在心裡的話， ㇐種你想保留的小確幸， ㇐場走進故事與風格的五感之旅。…"
   },
@@ -1296,7 +1296,7 @@
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6182": {
    "image": "",
-   "hours": "平日09:00-17:00假日及寒暑假09:00-18:00",
+   "hours": "平日 09:00-17:00（假日及寒暑假 09:00-18:00）",
    "price": "均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費",
    "description": ""
   },
@@ -1308,7 +1308,7 @@
   },
   "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店": {
    "image": "https://files.huashan1914.com/華山官網_1600x700.jpg",
-   "hours": "202611.09(一)12.12(六)11:00~19:0011/09(一)活動時間：15:00-19:00（最後入場 18:30）",
+   "hours": "11:00-19:00（最後入場 18:30）",
    "price": "免費入場",
    "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…"
   },
@@ -1320,7 +1320,7 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00-18:00",
+   "hours": "週二至週日 10:00-18:00",
    "price": "免費",
    "description": "在科技與 AI 走入校園、學習發生在任何地方的時代，我們反覆想起的，仍是和同學在教室裡度過的時光、老師課堂上的笑話與關心、動手做出一件事的成就感⋯⋯。"
   },
@@ -1398,7 +1398,7 @@
   },
   "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "12/11（五）～12/13（日）11:00～19:30、12/14（一）11:00～17:00",
+   "hours": "11:00-19:30",
    "price": "免費入場",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！"
   },
@@ -1524,7 +1524,7 @@
   },
   "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶 ": {
    "image": "https://files.huashan1914.com/散步遊者_banner-1920x1080.jpg",
-   "hours": "00:00-18:30",
+   "hours": "12:00-18:30",
    "price": "",
    "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…"
   },
