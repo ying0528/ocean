@@ -103,6 +103,7 @@
     <div class="sub">動漫｜熱門IP｜藝文｜音樂｜遊戲 — 展覽・快閃店・市集&活動・聯名</div>
   </div>
   <div class="actions">
+    <button id="planBtn" hidden onclick="location.href='plan.html'">📅 週末行程</button>
     <button id="addBtn" hidden>＋ 新增活動</button>
     <button class="primary" id="refreshBtn" hidden>⟳ 刷新場館資料</button>
     <button id="settingsBtn" title="管理設定">⚙︎</button>
@@ -445,7 +446,7 @@ async function refresh(){
 }
 
 // ---- 事件 ----
-function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#refreshBtn").hidden=!a}
+function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#planBtn").hidden=!a;$("#refreshBtn").hidden=!a}
 $("#refreshBtn").onclick=refresh;
 $("#addBtn").onclick=()=>openEditor(null);
 $("#settingsBtn").onclick=()=>{$("#tokenInput").value=token()||"";$("#settings").showModal()};
