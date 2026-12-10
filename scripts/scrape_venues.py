@@ -681,6 +681,11 @@ def fallback_hours(e):
     return ""
 
 
+# 整理文／列表頁：封面不是單一活動的圖，不抓
+ROUNDUP_RE = re.compile(r"jstmarket\.tw/news/monthly|taipei-craft-markets|goevent\.tw/city|doujin\.com\.tw/events|artists\.tw/gigs|"
+                        r"wekengo\.tw|/new-year-eve|/guide/events/|懶人包|monthly-markets|/posts/335194")
+
+
 def enrich_manual():
     """每週搜尋找到的活動（manual.json）：沒有圖片的去活動網頁補抓。"""
     path = ROOT / "manual.json"
@@ -690,6 +695,7 @@ def enrich_manual():
         return
     evs = data.get("events") or []
     todo = [e for e in evs if e.get("link", "").startswith("http") and "asiapopups.com" not in e["link"]
+            and not ROUNDUP_RE.search(e["link"])
             and ((not e.get("image") and not e.get("imageTried")) or (not e.get("hours") and not e.get("hoursTried")))]
     if not todo:
         return

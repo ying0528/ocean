@@ -338,10 +338,11 @@
    "city": "臺北市",
    "price": "",
    "link": "https://tw.trip.com/guide/events/%E8%81%96%E8%AA%95%E7%AF%80.html",
-   "description": "",
+   "description": "連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-5085942daa",
@@ -993,17 +994,15 @@
    "image": "",
    "startDate": "2026-12-12",
    "endDate": "2026-12-13",
-   "hours": "",
+   "hours": "10:30-16:30（16:10 停止入場）",
    "venue": "國立臺灣大學綜合體育館",
    "city": "臺北市",
    "price": "180元起",
-   "link": "https://goevent.tw/city/taipei",
+   "link": "https://anihk.com/events/cwt-74",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10",
-   "imageTried": true,
-   "hoursTried": true
+   "foundAt": "2026-12-10"
   },
   {
    "id": "w-3035a34ce2",
@@ -1213,7 +1212,7 @@
    "price": "免費",
    "venue": "大安森林公園",
    "city": "臺北市",
-   "link": "https://www.gliserland.com/12-12%E3%80%8112-13-%E5%8F%B0%E5%8C%97%E9%80%B1%E6%9C%AB%E6%B4%BB%E5%8B%95%E6%8E%A8%E8%96%A6%EF%BD%9C2026%E5%BE%B7%E5%9C%8B%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86%E3%80%81%E5%A3%AB%E6%9E%97%E5%AE%98/",
+   "link": "https://supertaste.tvbs.com.tw/hot/362792",
    "description": ""
   },
   {
@@ -1273,7 +1272,7 @@
    "price": "免費",
    "venue": "圓山花博公園 長廊廣場",
    "city": "臺北市",
-   "link": "https://applealmond.com/posts/335194",
+   "link": "https://taiwan.ahk.de/tw/event-2026/2026-german-christmas-market-new-taipei-taipei-taoyuan",
    "description": ""
   },
   {
@@ -1290,10 +1289,10 @@
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
    "hours": "11:00-22:30",
-   "price": "",
+   "price": "白天展覽免費；百貨打烊後的夜間聲浴需購票",
    "venue": "NOKE 忠泰樂生活 3F Uncanny",
    "city": "臺北市",
-   "link": "https://www.artists.tw/gigs/city/taipei/",
+   "link": "https://www.bella.tw/articles/movies&culture/61220/deca-joins-spaced-noke-taipei-2026",
    "description": "夜間聲浴場次需購票。"
   },
   {
@@ -1313,7 +1312,7 @@
    "price": "免費（依現場人流管制）",
    "venue": "新北市市民廣場（板橋）",
    "city": "新北市",
-   "link": "https://applealmond.com/posts/335194",
+   "link": "https://www.marieclaire.com.tw/entertainment/music/97295",
    "description": "壓軸：盧廣仲、玖壹壹。"
   },
   {
@@ -1331,10 +1330,11 @@
    "city": "臺北市",
    "price": "",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
-   "description": "",
+   "description": "連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-e2d7a2849d",
@@ -1351,10 +1351,11 @@
    "city": "臺北市",
    "price": "",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
-   "description": "",
+   "description": "連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-c113c9cfef",
@@ -1371,10 +1372,11 @@
    "city": "臺北市",
    "price": "",
    "link": "https://gds.apothecary1969.com/web/activity/activity.jsp",
-   "description": "送禮與心意主題策展市集",
+   "description": "送禮與心意主題策展市集 連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-316aef61c3",
@@ -1410,7 +1412,7 @@
    "venue": "圓山花博公園 入口廣場",
    "city": "臺北市",
    "price": "",
-   "link": "https://jstmarket.tw/news/monthly-markets-202612",
+   "link": "https://www.twmarket.tw/2026-12-1912-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E5%9C%93%E5%B1%B1%E8%8A%B1%E5%8D%9A%E5%85%A5%E5%8F%A3%E5%BB%A3%E5%A0%B4-%E5%8F%B0%E5%8C%97%E9%A2%A8%E6%83%85%E8%81%96%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF/",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
@@ -1431,10 +1433,11 @@
    "city": "臺北市",
    "price": "",
    "link": "https://jstmarket.tw/news/monthly-markets-202612",
-   "description": "",
+   "description": "連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-f69aa61b90",
@@ -1466,11 +1469,11 @@
    "image": "",
    "startDate": "2026-12-24",
    "endDate": "2026-12-27",
-   "hours": "",
-   "venue": "台北車站 大廳",
+   "hours": "10:00-21:00",
+   "venue": "臺北車站 一樓多功能展演區",
    "city": "臺北市",
    "price": "免費",
-   "link": "https://jstmarket.tw/news/monthly-markets-202612",
+   "link": "https://www.marieclaire.com.tw/lifestyle/travel/97200",
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
@@ -1506,11 +1509,11 @@
    "image": "",
    "startDate": "2026-12-31",
    "endDate": "2026-12-31",
-   "hours": "16:00-21:15（煙火 20:27）",
-   "venue": "淡水金色水岸廣場",
+   "hours": "17:00 起活動（煙火 20:27）",
+   "venue": "淡水、八里兩岸（淡水金色水岸廣場）",
    "city": "新北市",
    "price": "免費",
-   "link": "https://life.tw/new-year-eve",
+   "link": "https://supertaste.tvbs.com.tw/travel/362735",
    "description": "市集、舞台：江美琪、范逸臣等",
    "source": "每週搜尋",
    "status": "pending",
@@ -1532,10 +1535,11 @@
    "city": "臺北市",
    "price": "NT$250",
    "link": "https://www.doujin.com.tw/events",
-   "description": "主辦：黑面龍動漫潮流工作室",
+   "description": "主辦：黑面龍動漫潮流工作室 連結是整理文，圖片請手動上傳。",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-355922910e",
@@ -1575,7 +1579,8 @@
    "venue": "東區頂好廣場一帶（捷運忠孝復興站）",
    "city": "臺北市",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
-   "description": "聖誕主題市集，只在週五至週日開。"
+   "description": "聖誕主題市集，只在週五至週日開。 連結是整理文，圖片請手動上傳。",
+   "imageTried": true
   }
  ]
 }
