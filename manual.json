@@ -280,7 +280,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a206f4-8694-722d-b027-7a24daa01ebc.jpg?t=16x9&c=0,0,1200,675&w=1200&h=675",
    "startDate": "2026-12-18",
    "endDate": "2027-01-10",
    "hours": "11:00-21:00",
@@ -292,7 +292,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-4e06d35c84",
@@ -593,7 +593,7 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B162542D637C1796613442.jpeg",
    "startDate": "2026-12-01",
    "endDate": "2027-01-04",
    "hours": "11:00～19:00（最後入場18:30）",
@@ -605,7 +605,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-b26cf6bd03",
@@ -614,7 +614,7 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/11/1794473061858-cee27db9219a46dfb5b6f9627d377aae-1200x900.webp?unShow=false",
    "startDate": "2026-11-12",
    "endDate": "2027-01-04",
    "hours": "",
@@ -626,7 +626,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-45afaa710d",
@@ -697,7 +697,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
    "startDate": "2026-12-25",
    "endDate": "2027-01-08",
    "hours": "",
@@ -709,7 +709,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-3f6443f471",
@@ -718,7 +718,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://cdn2.techbang.com/system/excerpt_images/134586/original/82ebee1639b77391f3bf2c46b5a26b7d.jpg?1793687324",
    "startDate": "2026-11-05",
    "endDate": "2027-01-24",
    "hours": "11:00-21:30",
@@ -730,7 +730,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-b78fa27ac3",
@@ -760,7 +760,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://img.4gamers.com.tw/news-image/05009618-55e2-4727-ad80-1a17b9260a2f.jpg",
    "startDate": "2026-12-17",
    "endDate": "2027-02-14",
    "hours": "",
@@ -772,7 +772,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-2fa0b02d44",
@@ -781,7 +781,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://img.4gamers.com.tw/news-image/db7889f9-9e6b-4dfd-a22a-cf1df31ba8dd.jpg",
    "startDate": "2026-11-06",
    "endDate": "2026-12-23",
    "hours": "",
@@ -793,7 +793,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-5c9e5b8546",
@@ -802,10 +802,10 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1f32ab2ae70a5a3e232f96249fb4b.jpg",
    "startDate": "2026-11-19",
    "endDate": "2027-01-12",
-   "hours": "",
+   "hours": "週一–週日 11:00 – 20:30",
    "venue": "FANFANS CAFÉ 西門店（昆明街92之1號5樓）",
    "city": "臺北市",
    "price": "",
@@ -814,7 +814,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-72c4db11b7",
@@ -843,7 +843,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://img.4gamers.com.tw/news-image/81953054-c422-48e0-99da-598f64409374.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
    "hours": "",
@@ -855,7 +855,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-e715b0e7a2",
@@ -965,7 +965,7 @@
     "熱門IP",
     "音樂"
    ],
-   "image": "",
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B11539ACDB971796297626.jpeg",
    "startDate": "2026-12-04",
    "endDate": "2026-12-13",
    "hours": "11:00-21:00",
@@ -977,7 +977,7 @@
    "source": "每週搜尋",
    "status": "pending",
    "foundAt": "2026-12-10",
-   "imageTried": false
+   "imageTried": true
   },
   {
    "id": "w-2db922afe5",
