@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:43+08:00",
+ "updatedAt": "2026-12-10T10:33+08:00",
  "count": 73,
  "sources": {
   "華山文創園區": 34,
@@ -570,24 +570,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-a581d51d0ce2",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-09",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-1cbc31ad120c",
    "title": "2026 GAMFORCE 電競嘉年華",
    "type": "市集&活動",
@@ -622,6 +604,24 @@
    "link": "https://www.tainex.com.tw/event/678",
    "description": "2026台北國際建築建材暨產品展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
+  },
+  {
+   "id": "ntsec-9479e2eba7a2",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-10",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "twtc-fe5b3db7ef20",

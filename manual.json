@@ -8,7 +8,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://img.4gamers.com.tw/news-image/bbc298fc-980b-4512-9bdf-9a45bb7d078c.jpg",
    "startDate": "2026-11-25",
    "endDate": "2026-12-13",
    "hours": "",
@@ -19,7 +19,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-6049377b01",
@@ -28,7 +29,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/11/1795409310653-a361f1ee99ef4e63be599874175185f2-1080x918.webp?unShow=false",
    "startDate": "2026-12-01",
    "endDate": "2027-01-04",
    "hours": "",
@@ -39,7 +40,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-199ce77396",
@@ -48,10 +50,10 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572452.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
    "startDate": "2026-12-02",
    "endDate": "2026-12-27",
-   "hours": "",
+   "hours": "11:00～19:00（最後入場18:30）",
    "venue": "MITSUI OUTLET PARK 林口 I館1F 室內區六角廣場",
    "city": "新北市",
    "price": "",
@@ -59,7 +61,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-85ac129350",
@@ -68,7 +71,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/43/d2f26b32e43d638f987386b72f21auf5.JPG",
    "startDate": "2026-12-01",
    "endDate": "2027-01-03",
    "hours": "",
@@ -79,7 +82,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-96606fc3b5",
@@ -99,7 +103,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-09c3e2e713",
@@ -108,7 +113,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/01/07e604989079b70a54b4c97283219f95.JPG",
    "startDate": "2026-11-27",
    "endDate": "2026-12-06",
    "hours": "11:00-21:00",
@@ -119,7 +124,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-de2a8fe918",
@@ -128,7 +134,7 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572452.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
    "startDate": "",
    "endDate": "2026-12-09",
    "hours": "週日至週四11:00-21:30，週五六11:00-22:00",
@@ -139,7 +145,8 @@
    "description": "開始日期未在報導中寫明",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-a0f33413b0",
@@ -148,7 +155,7 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/16/35523366.png&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600",
    "startDate": "2026-11-16",
    "endDate": "2026-12-31",
    "hours": "",
@@ -159,7 +166,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-42a8602bf3",
@@ -188,7 +196,7 @@
    "tags": [
     "藝文"
    ],
-   "image": "",
+   "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1796369412806-728b540e3b2b4ac2a674e0b1038e90af-850x446.webp",
    "startDate": "2026-12-05",
    "endDate": "2026-12-06",
    "hours": "10:00-18:00",
@@ -199,7 +207,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-2f3a6dbaeb",
@@ -208,7 +217,7 @@
    "tags": [
     "藝文"
    ],
-   "image": "",
+   "image": "https://jioujiou.tw/wp-content/uploads/2024/12/台北展覽.jpg",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
    "hours": "",
@@ -219,7 +228,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-343104b222",
@@ -228,7 +238,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://cdn.sounova.com/upload/rOi-NPN-kayv4BiXwDiGF.webp",
    "startDate": "2026-12-11",
    "endDate": "2027-01-24",
    "hours": "",
@@ -239,7 +249,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-5a94caee27",
@@ -248,7 +259,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/98/77f84464cb8b55da9fb5eaa3d421afa5.WEBP",
    "startDate": "2026-12-14",
    "endDate": "2027-01-04",
    "hours": "",
@@ -259,7 +270,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-b7612b6501",
@@ -319,7 +331,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-9ae96a7cd6",
@@ -348,10 +361,10 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796107527264-fb0387476513455ab23cce00334b4972-826x578.webp?unShow=false",
    "startDate": "2026-12-04",
    "endDate": "2026-12-31",
-   "hours": "",
+   "hours": "11:00–22:00",
    "venue": "PLATBUM 中山門市",
    "city": "臺北市",
    "price": "",
@@ -359,7 +372,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-ffa049c383",
@@ -368,7 +382,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/11/23205314/2026decmyacgBrownDust23point5myacgprologue01.jpg",
    "startDate": "2026-12-19",
    "endDate": "2027-01-03",
    "hours": "平日12:00-21:30、假日11:00-21:30",
@@ -379,7 +393,8 @@
    "description": "12/19-20 預約制",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-1dd23ffa47",
@@ -388,7 +403,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://img.4gamers.com.tw/news-image/62058196-e516-4d91-8212-b17d0ef7c739.jpg",
    "startDate": "2026-12-03",
    "endDate": "2026-12-17",
    "hours": "12:00-20:00",
@@ -399,7 +414,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-04ae1d649e",
@@ -408,7 +424,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/78/c6ae11ca77dc1fdecb08cef663214ry5.JPG",
    "startDate": "2026-11-16",
    "endDate": "2026-12-16",
    "hours": "11:00-19:30",
@@ -419,7 +435,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-56bef331e4",
@@ -428,7 +445,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://pbs.twimg.com/media/HWvvXxVbsAAY8RE?format=webp&name=large",
    "startDate": "2026-12-18",
    "endDate": "2027-01-31",
    "hours": "11:00-19:30",
@@ -439,7 +456,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-450a5ee0aa",
@@ -448,7 +466,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/10/22220649/2026octmorefunbh3twevent42.webp",
    "startDate": "2026-10-23",
    "endDate": "2026-12-27",
    "hours": "",
@@ -459,7 +477,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-edbeb0b488",
@@ -468,7 +487,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/11/07211617/2026decazurlaneTWtonkatsuevent11.webp",
    "startDate": "2026-12-07",
    "endDate": "2027-01-20",
    "hours": "",
@@ -479,7 +498,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-5117dcabf3",
@@ -488,7 +508,7 @@
    "tags": [
     "遊戲"
    ],
-   "image": "",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/11/19170602/2026nteyakinikusmileprologue01.jpg",
    "startDate": "2026-12-02",
    "endDate": "2026-12-29",
    "hours": "",
@@ -499,7 +519,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-23fef058dd",
@@ -508,7 +529,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://s.yimg.com/lo/mysterio/api/a5b369a88013aac94349b8019571c78ecbac34dd063ef0dd2797d36498573469/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fctwant_styletc_883%2F63604db5652c3579703dbde068b96259.jpg_up.jpg",
    "startDate": "2026-11-20",
    "endDate": "2026-12-27",
    "hours": "",
@@ -519,7 +540,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-01087fc103",
@@ -528,7 +550,7 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1793849151407-f77a269af48b45d196945b453358338f-850x450.webp",
    "startDate": "2026-11-13",
    "endDate": "2026-12-27",
    "hours": "11:00-22:00",
@@ -539,7 +561,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-c47905cc46",
@@ -548,7 +571,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://image.gamebase.com.tw/gb_img/0/004/521/4521820.jpg?og=y",
    "startDate": "2026-12-01",
    "endDate": "2026-12-30",
    "hours": "",
@@ -559,7 +582,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-c2ca3c796d",
@@ -568,10 +592,10 @@
    "tags": [
     "熱門IP"
    ],
-   "image": "",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572452.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
    "startDate": "2026-12-01",
    "endDate": "2027-01-04",
-   "hours": "",
+   "hours": "11:00～19:00（最後入場18:30）",
    "venue": "新光三越台北南西店三館 1F",
    "city": "臺北市",
    "price": "",
@@ -579,7 +603,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-b26cf6bd03",
@@ -608,7 +633,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://image.gamebase.com.tw/gb_img/1/004/522/4522501.jpg?og=y",
    "startDate": "2026-11-25",
    "endDate": "2026-12-13",
    "hours": "",
@@ -619,7 +644,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-f14b4502b7",
@@ -628,7 +654,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/09/23191434/2026septohospecialpopstoreprologue01-1200x629.jpg",
    "startDate": "2026-09-24",
    "endDate": "2027-01-04",
    "hours": "",
@@ -639,7 +665,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-8e49cdac37",
@@ -961,7 +988,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-3035a34ce2",
@@ -970,10 +998,10 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://applealmond.com/wp-content/uploads/2026/12/1796275917-ab2e78a61d2bdabd674815e7207e5df0.jpg",
    "startDate": "2026-12-05",
    "endDate": "2026-12-06",
-   "hours": "",
+   "hours": "11:00～19:00",
    "venue": "南港展覽館二館 1F",
    "city": "臺北市",
    "price": "優惠單日票200元",
@@ -981,7 +1009,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   },
   {
    "id": "w-0163414a83",
@@ -990,7 +1019,7 @@
    "tags": [
     "動漫"
    ],
-   "image": "",
+   "image": "https://applealmond.com/wp-content/uploads/2026/12/1796691170-fb5cbe08ed70376275292869a2963d89.jpg",
    "startDate": "2027-01-22",
    "endDate": "2027-01-31",
    "hours": "",
@@ -1001,7 +1030,8 @@
    "description": "",
    "source": "每週搜尋",
    "status": "pending",
-   "foundAt": "2026-12-10"
+   "foundAt": "2026-12-10",
+   "imageTried": true
   }
  ]
 }
