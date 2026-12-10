@@ -1175,6 +1175,126 @@
    "description": "大杯飲料換聯名紙杯（11月底起，4款）；12/3 起保溫杯499、針織袋199等4款周邊；8家主題布置門市。結束日未公布（用完為止）。",
    "imageTried": true,
    "hoursTried": true
+  },
+  {
+   "id": "w-637fd0132f",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "2026 條通祭「條音派對」",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "14:00-22:00",
+   "price": "NT$2,000 起（實名制購票）",
+   "venue": "林森公園（台北市中山區）",
+   "city": "臺北市",
+   "link": "https://yololab.net/archives/tiaotong-festival-2026-taipei-linsen-park-lineup-tickets",
+   "description": "盧廣仲、Yuragi、Hello Nico、溫蒂漫步、陳珊妮、ALI、拍謝少年、Suspended 4th 等；持票者當日 14:00–21:00 實名報到。"
+  },
+  {
+   "id": "w-b6541d0d13",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "臺北國際耶誕文化嘉年華",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "11:00-19:00",
+   "price": "免費",
+   "venue": "大安森林公園",
+   "city": "臺北市",
+   "link": "https://www.gliserland.com/12-12%E3%80%8112-13-%E5%8F%B0%E5%8C%97%E9%80%B1%E6%9C%AB%E6%B4%BB%E5%8B%95%E6%8E%A8%E8%96%A6%EF%BD%9C2026%E5%BE%B7%E5%9C%8B%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86%E3%80%81%E5%A3%AB%E6%9E%97%E5%AE%98/",
+   "description": ""
+  },
+  {
+   "id": "w-c83145cf91",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "大巨蛋拾光祭 音樂市集（一起上東區音樂市集×ELLE Weekend）",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "12/11 16:00-20:00；12/12-12/13 11:00-20:00",
+   "price": "免費",
+   "venue": "臺北大巨蛋園區 松菸大道",
+   "city": "臺北市",
+   "link": "https://www.walkerland.com.tw/subject/view/425801",
+   "description": "12/12 上山、DJ Ryan、甜約翰；12/13 康士坦的變化球、DJ Jolin。12/12 K-pop 主題日。"
+  },
+  {
+   "id": "w-a29b6006a1",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "2026 打開台北 OPEN HOUSE TAIPEI",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "hours": "00:00-23:59（各場域開放時間不同）",
+   "price": "免費（部分場域需預約）",
+   "venue": "大台北 61 處特色空間",
+   "city": "臺北市",
+   "link": "https://www.marieclaire.com.tw/lifestyle/art/97541",
+   "description": "主題「跨越之間」；近 40 處免預約自由參觀。"
+  },
+  {
+   "id": "w-55bc776640",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "2026 台北德國聖誕市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "12/11-12/12 11:00-21:00；12/13 11:00-20:00",
+   "price": "免費",
+   "venue": "圓山花博公園 長廊廣場",
+   "city": "臺北市",
+   "link": "https://applealmond.com/posts/335194",
+   "description": ""
+  },
+  {
+   "id": "w-eaa5ec310e",
+   "image": "",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-10",
+   "title": "deca joins [SPACED] 聲浴展",
+   "type": "展覽",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "11:00-22:30",
+   "price": "",
+   "venue": "NOKE 忠泰樂生活 3F Uncanny",
+   "city": "臺北市",
+   "link": "https://www.artists.tw/gigs/city/taipei/",
+   "description": "夜間聲浴場次需購票。"
   }
  ]
 }
