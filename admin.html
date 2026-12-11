@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>海風月刊｜管理登入</title>
+<style>
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f3ef;color:#2b2b33;
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6;padding:20px}
+  .box{background:#fff;max-width:380px;width:100%;border-radius:16px;padding:28px 24px;box-shadow:0 6px 18px rgba(31,50,99,.08)}
+  h1{margin:0 0 4px;font-size:22px;color:#1f3263;letter-spacing:.06em}
+  p{margin:0 0 18px;color:#7b7b86;font-size:14px}
+  input{width:100%;font-size:16px;padding:11px 12px;border:1.5px solid #e4e2dc;border-radius:10px;margin-bottom:12px}
+  button{width:100%;font-size:16px;padding:11px;border-radius:10px;border:0;background:#1f3263;color:#fff;cursor:pointer}
+  button:disabled{opacity:.5}
+  .link{background:none;color:#1f3263;font-size:13.5px;padding:6px;margin-top:8px;text-decoration:underline}
+  .msg{min-height:1.4em;font-size:14px;color:#b23b3b;margin-top:10px}
+  .msg.ok{color:#2f8f6b}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>海風月刊・管理</h1>
+  <p id="sub">輸入管理密碼登入。這台裝置會記住登入狀態，下次不用再輸入。</p>
+
+  <form id="pwForm">
+    <input type="password" id="pw" placeholder="管理密碼" autocomplete="current-password" required>
+    <button id="go">登入</button>
+  </form>
+
+  <form id="tkForm" hidden>
+    <input type="password" id="tk" placeholder="github_pat_…" autocomplete="off" required>
+    <button>用金鑰登入</button>
+  </form>
+
+  <button type="button" class="link" id="swap">改用 GitHub 金鑰登入</button>
+  <div class="msg" id="msg"></div>
+</div>
+
+<script>
+const OWNER="ying0528", REPO="ocean", BRANCH="main";
+const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
+const $=s=>document.querySelector(s);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
+const msg=(t,ok)=>{$("#msg").textContent=t;$("#msg").className="msg"+(ok?" ok":"")};
+const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+
+async function tokenWorks(t){
+  try{const r=await fetch(API,{headers:{Authorization:`Bearer ${t}`,Accept:"application/vnd.github+json"}});
+      if(!r.ok)return false; const j=await r.json(); return !!(j.permissions&&j.permissions.push);}
+  catch(e){return null} // 網路問題：不判定
+}
+function goAdmin(){location.replace("./?admin")}
+
+async function decrypt(pw,k){
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+  const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b64d(k.salt),iterations:k.iter,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:b64d(k.iv)},key,b64d(k.data));
+  return new TextDecoder().decode(pt);
+}
+
+// 已經登入過就直接進去
+(async()=>{const t=store.get("gh_token"); if(t){msg("確認登入狀態…",1); const ok=await tokenWorks(t); if(ok!==false)return goAdmin(); store.set("gh_token",null); msg("之前的登入已失效，請重新登入。");}})();
+
+$("#pwForm").onsubmit=async ev=>{
+  ev.preventDefault(); $("#go").disabled=true; msg("登入中…",1);
+  try{
+    const r=await fetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/admin-key.json?t=${Date.now()}`);
+    if(!r.ok){msg("還沒設定管理密碼。請先用「GitHub 金鑰」登入，再到 ⚙︎ 設定密碼。");return}
+    let t; try{t=await decrypt($("#pw").value,await r.json())}catch(e){msg("密碼不對，再試一次。");return}
+    const ok=await tokenWorks(t);
+    if(ok===false){msg("密碼正確，但存著的 GitHub 金鑰已過期或被撤銷。請用新金鑰登入，再到 ⚙︎ 重新設定密碼。");return}
+    store.set("gh_token",t); goAdmin();
+  }finally{$("#go").disabled=false}
+};
+$("#tkForm").onsubmit=async ev=>{
+  ev.preventDefault(); const t=$("#tk").value.trim(); msg("確認金鑰…",1);
+  const ok=await tokenWorks(t);
+  if(ok===false){msg("這個金鑰沒有 ocean 的寫入權限，或已過期。");return}
+  store.set("gh_token",t); goAdmin();
+};
+$("#swap").onclick=()=>{const k=$("#tkForm").hidden;$("#tkForm").hidden=!k;$("#pwForm").hidden=k;
+  $("#swap").textContent=k?"改用密碼登入":"改用 GitHub 金鑰登入";
+  $("#sub").textContent=k?"第一次使用或金鑰換新時用這個。登入後可到 ⚙︎ 設定管理密碼。":"輸入管理密碼登入。這台裝置會記住登入狀態，下次不用再輸入。";msg("")};
+</script>
+</body>
+</html>

@@ -252,7 +252,7 @@ function renderPages(){
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
   const blocking=plan.stops.length<2||plan.stops.some(s=>!s.events.length)||noImg.length>0;
   $("#saveBtn").disabled=blocking||!token(); $("#copyBtn").disabled=blocking;
-  $("#saveHint").textContent=!token()?"儲存需要管理金鑰（在活動雷達按 ⚙︎ 設定）":"";
+  $("#saveHint").textContent=!token()?"儲存需要先登入管理模式（管理網址 admin.html）":"";
 }
 
 function renderAll(){renderPlaces();renderStops();renderPages()}

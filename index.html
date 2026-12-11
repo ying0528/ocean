@@ -117,7 +117,7 @@
     <button id="planBtn" hidden onclick="location.href='plan.html'">📅 週末行程</button>
     <button id="addBtn" hidden>＋ 新增活動</button>
     <button class="primary" id="refreshBtn" hidden>⟳ 刷新場館資料</button>
-    <button id="settingsBtn" title="管理設定">⚙︎</button>
+    <button id="settingsBtn" title="管理設定" hidden>⚙︎</button>
   </div>
 </div></header>
 
@@ -161,18 +161,17 @@
 
 <dialog id="settings">
   <h2>⚙︎ 管理設定</h2>
-  <p>貼上 GitHub 金鑰後，就能在網站上<b>審核活動（上架／隱藏）、編輯、新增活動</b>，以及<b>按刷新立刻更新</b>。金鑰只存在這台裝置的瀏覽器裡。</p>
-  <ol>
-    <li>打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 新增金鑰頁面</a></li>
-    <li>Repository access 選 <b>Only select repositories → ocean</b></li>
-    <li>Permissions 中把 <b>Contents</b> 和 <b>Actions</b> 都設為 <b>Read and write</b></li>
-    <li>按 Generate token，複製後貼在下面</li>
-  </ol>
-  <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off" style="width:100%">
+  <h3 style="margin:6px 0 4px;font-size:16px">管理密碼</h3>
+  <p style="margin:0 0 10px">設好之後，任何裝置打開 <b>管理網址</b>，輸入密碼就能登入，不用再貼金鑰：<br>
+    <a href="admin.html" id="adminUrl">admin.html</a></p>
+  <p style="margin:0 0 10px;font-size:13px;color:var(--muted)">金鑰會在這台裝置上用密碼加密後才存到網站，沒有密碼的人解不開。請用<b>至少 10 個字、別人猜不到</b>的密碼，也不要跟其他網站共用。</p>
+  <input type="password" id="pw1" placeholder="新密碼（至少 10 個字）" autocomplete="new-password" style="width:100%;margin-bottom:8px">
+  <input type="password" id="pw2" placeholder="再輸入一次" autocomplete="new-password" style="width:100%">
+  <div id="pwMsg" style="min-height:1.4em;font-size:13.5px;margin-top:6px"></div>
   <div class="dlg-actions">
-    <button id="clearToken">登出（清除金鑰）</button>
-    <button id="closeSettings">取消</button>
-    <button class="primary" id="saveToken">儲存</button>
+    <button id="clearToken">登出這台裝置</button>
+    <button id="closeSettings">關閉</button>
+    <button class="primary" id="savePw">設定密碼</button>
   </div>
 </dialog>
 
@@ -406,7 +405,7 @@ function render(){
     : `<div class="empty">${isAdmin()&&view==="approved"&&!ALL.some(e=>e.status==="approved")?"還沒有上架的活動，到「待確認」挑選要上架的活動吧！":"沒有符合條件的活動 🔍"}</div>`;
   const up=scraped.updatedAt?new Date(scraped.updatedAt):null;
   const failed=Object.entries(scraped.sources||{}).filter(([k,v])=>typeof v==="string").map(([k])=>k);
-  $("#status").innerHTML=(isAdmin()?`<span class="mode on">● 管理模式</span>`:`<span class="mode off">訪客模式：只看得到已上架的活動。要審核請按右上角 ⚙︎ 輸入金鑰（每台裝置都要輸入一次）</span>`)+
+  $("#status").innerHTML=(isAdmin()?`<span class="mode on">● 管理模式</span>`:``)+
     `<span>共 ${list.length} 筆</span>`+
     (loadedAt?`<span>資料讀取：${loadedAt.toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit"})} <button data-act="reload" class="mini">↻ 重新讀取</button></span>`:"")+
     (up?`<span>場館資料更新：${up.toLocaleString("zh-TW",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}</span>`:"")+
@@ -529,13 +528,38 @@ async function refresh(){
 }
 
 // ---- 事件 ----
-function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#planBtn").hidden=!a;$("#refreshBtn").hidden=!a}
+function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#planBtn").hidden=!a;$("#refreshBtn").hidden=!a;$("#settingsBtn").hidden=!a}
+// 從管理網址進來但沒登入 → 去登入頁
+if(/[?&]admin\b/.test(location.search)&&!isAdmin())location.replace("admin.html");
 $("#refreshBtn").onclick=refresh;
 $("#addBtn").onclick=()=>openEditor(null);
-$("#settingsBtn").onclick=()=>{$("#tokenInput").value=token()||"";$("#settings").showModal()};
+$("#settingsBtn").onclick=()=>{$("#pw1").value=$("#pw2").value="";$("#pwMsg").textContent="";$("#settings").showModal()};
 $("#closeSettings").onclick=()=>$("#settings").close();
-$("#saveToken").onclick=async()=>{store.set("gh_token",$("#tokenInput").value.trim()||null);$("#settings").close();applyAdminUI();await loadAll();render();if(isAdmin())toast("已進入管理模式")};
-$("#clearToken").onclick=async()=>{store.set("gh_token",null);$("#tokenInput").value="";$("#settings").close();view="approved";applyAdminUI();await loadAll();render()};
+$("#clearToken").onclick=()=>{store.set("gh_token",null);$("#settings").close();location.replace("./")};
+const b64u=u=>btoa(String.fromCharCode(...new Uint8Array(u)));
+async function encryptToken(pw,t){
+  const salt=crypto.getRandomValues(new Uint8Array(16)), iv=crypto.getRandomValues(new Uint8Array(12)), iter=600000;
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+  const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:iter,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["encrypt"]);
+  const ct=await crypto.subtle.encrypt({name:"AES-GCM",iv},key,new TextEncoder().encode(t));
+  return {v:1,alg:"PBKDF2-SHA256/AES-GCM",iter,salt:b64u(salt),iv:b64u(iv),data:b64u(ct)};
+}
+$("#savePw").onclick=async()=>{
+  const m=(t,ok)=>{$("#pwMsg").textContent=t;$("#pwMsg").style.color=ok?"#2f8f6b":"#b23b3b"};
+  const a=$("#pw1").value,b=$("#pw2").value;
+  if(a.length<10)return m("密碼至少要 10 個字");
+  if(a!==b)return m("兩次輸入的密碼不一樣");
+  $("#savePw").disabled=true;m("加密並儲存中…",1);
+  try{
+    const H={"Authorization":`Bearer ${token()}`,"Accept":"application/vnd.github+json"};
+    const blob=JSON.stringify(await encryptToken(a,token()),null,1);
+    let sha; const g=await fetch(`${API}/contents/admin-key.json?ref=${BRANCH}`,{headers:H}); if(g.ok)sha=(await g.json()).sha;
+    const r=await fetch(`${API}/contents/admin-key.json`,{method:"PUT",headers:H,body:JSON.stringify({message:"更新管理密碼",branch:BRANCH,content:btoa(unescape(encodeURIComponent(blob))),...(sha?{sha}:{})})});
+    if(!r.ok)throw new Error(r.status);
+    $("#pw1").value=$("#pw2").value="";m("✓ 密碼設好了！之後用管理網址 admin.html 輸入密碼就能登入（約 5 分鐘後生效）",1);
+  }catch(e){m("儲存失敗（"+e.message+"），請再試一次")}
+  finally{$("#savePw").disabled=false}
+};
 ["#q","#city","#when","#sort"].forEach(s=>$(s).addEventListener("input",()=>{shown=PAGE;render()}));
 $("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;type=b.dataset.t;document.querySelectorAll("#types button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
 $("#views").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;view=b.dataset.v;document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
