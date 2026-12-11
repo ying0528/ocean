@@ -125,7 +125,8 @@
   "w-c83145cf91": "approved",
   "w-eaa5ec310e": "hidden",
   "w-637fd0132f": "approved",
-  "w-ba08cc8a9e": "approved"
+  "w-ba08cc8a9e": "approved",
+  "w-f69aa61b90": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -176,6 +177,22 @@
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1600x700.jpg",
    "link": "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
    "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。"
+  },
+  "w-f69aa61b90": {
+   "title": "斜槓職人市集：聖誕童話·冬日好時光",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-20",
+   "venue": "美麗華 1F 海景大道",
+   "hours": "13:00-20:00（僅 12/12-13、12/19-20）",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxiljnpfwqqa.jpg",
+   "link": "https://www.twmarket.tw/2026-12-1212-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E7%BE%8E%E9%BA%97%E8%8F%AF-%E6%96%9C%E6%A7%93%E8%81%B7%E4%BA%BA%E5%B8%82%E9%9B%86%EF%BC%9A%E8%81%96%E8%AA%95%E7%AB%A5%E8%A9%B1%C2%B7%E5%86%AC%E6%97%A5/",
+   "description": "只有兩個週末開"
   }
  },
  "added": []
