@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>海風月刊｜雙北展覽・快閃・活動</title>
+<title>海風月刊｜展覽 • 快閃 • 活動 • 市集</title>
 <style>
   :root{
     --navy:#1f3263; --navy-soft:#e8ecf6; --paper:#f4f3ef; --card:#fff; --ink:#2b2b33; --muted:#7b7b86; --line:#e4e2dc;
@@ -17,7 +17,7 @@
   a{color:inherit}
   header{background:var(--navy);color:#fff}
   .hwrap{max-width:1200px;margin:0 auto;padding:22px 20px 18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-  h1{margin:0;font-size:clamp(22px,3.6vw,30px);letter-spacing:.06em}
+  h1{margin:0;font-size:clamp(16px,4.3vw,30px);letter-spacing:.04em;white-space:nowrap}
   .sub{opacity:.8;font-size:13px;margin-top:2px;letter-spacing:.05em}
   .actions{display:flex;gap:8px;flex-wrap:wrap}
   button,.btn{font:inherit;border:0;border-radius:999px;padding:8px 15px;cursor:pointer;background:#fff;color:var(--ink);display:inline-flex;gap:6px;align-items:center;text-decoration:none;white-space:nowrap}
@@ -110,7 +110,7 @@
 <body>
 <header><div class="hwrap">
   <div>
-    <h1>海風月刊・雙北活動雷達</h1>
+    <h1>海風月刊｜展覽 • 快閃 • 活動 • 市集</h1>
     <div class="sub">動漫｜熱門IP｜藝文｜音樂｜遊戲 — 展覽・快閃店・市集&活動・聯名</div>
   </div>
   <div class="actions">
@@ -218,7 +218,7 @@ const $=s=>document.querySelector(s);
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
 
 let scraped={events:[]}, manual={events:[]}, cur={status:{},edits:{},added:[]}, curSha=null;
-let ALL=[], view="approved", type="", tags=new Set(), shown=PAGE;
+let ALL=[], view="approved", types=new Set(), tags=new Set(), shown=PAGE;
 const token=()=>store.get("gh_token");
 const ADMIN_URL=/[?&]admin\b/.test(location.search);
 const isAdmin=()=>ADMIN_URL&&!!token();
@@ -336,7 +336,7 @@ function filtered(){
   const q=$("#q").value.trim().toLowerCase(), city=$("#city").value, v=curView();
   return ALL.filter(e=>{
     if(e.status!==v||!notEnded(e))return false;
-    if(type&&e.type!==type)return false;
+    if(types.size&&!types.has(e.type))return false;
     if(city&&e.city&&e.city!==city)return false;
     if(tags.size&&!e.tags.some(t=>tags.has(t)))return false;
     if(!inWhen(e))return false;
@@ -391,7 +391,7 @@ function card(e){
 
 function buildTagRow(){
   const counts={};
-  ALL.filter(e=>e.status===curView()&&notEnded(e)&&(!type||e.type===type)).forEach(e=>e.tags.forEach(t=>counts[t]=(counts[t]||0)+1));
+  ALL.filter(e=>e.status===curView()&&notEnded(e)&&(!types.size||types.has(e.type))).forEach(e=>e.tags.forEach(t=>counts[t]=(counts[t]||0)+1));
   $("#tagRow").innerHTML=`<label>細類</label>`+TAGS.map(t=>`<button class="chip ${tags.has(t)?"on":""}" data-tag="${t}">${t} <small>${counts[t]||0}</small></button>`).join("");
 }
 function render(){
@@ -562,7 +562,10 @@ $("#savePw").onclick=async()=>{
   finally{$("#savePw").disabled=false}
 };
 ["#q","#city","#when","#sort"].forEach(s=>$(s).addEventListener("input",()=>{shown=PAGE;render()}));
-$("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;type=b.dataset.t;document.querySelectorAll("#types button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
+$("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;const t=b.dataset.t;
+  if(!t)types.clear();else types.has(t)?types.delete(t):types.add(t);
+  if(types.size===TYPES.length)types.clear();
+  document.querySelectorAll("#types button").forEach(x=>x.classList.toggle("on",x.dataset.t?types.has(x.dataset.t):!types.size));shown=PAGE;render()};
 $("#views").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;view=b.dataset.v;document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
 $("#tagRow").onclick=ev=>{const b=ev.target.closest(".chip");if(!b)return;const t=b.dataset.tag;tags.has(t)?tags.delete(t):tags.add(t);shown=PAGE;render()};
 document.body.addEventListener("click",ev=>{
