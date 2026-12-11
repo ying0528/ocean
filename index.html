@@ -220,7 +220,8 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 let scraped={events:[]}, manual={events:[]}, cur={status:{},edits:{},added:[]}, curSha=null;
 let ALL=[], view="approved", type="", tags=new Set(), shown=PAGE;
 const token=()=>store.get("gh_token");
-const isAdmin=()=>!!token();
+const ADMIN_URL=/[?&]admin\b/.test(location.search);
+const isAdmin=()=>ADMIN_URL&&!!token();
 
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:""}
@@ -530,7 +531,7 @@ async function refresh(){
 // ---- 事件 ----
 function applyAdminUI(){const a=isAdmin();$("#views").hidden=!a;$("#addBtn").hidden=!a;$("#planBtn").hidden=!a;$("#refreshBtn").hidden=!a;$("#settingsBtn").hidden=!a}
 // 從管理網址進來但沒登入 → 去登入頁
-if(/[?&]admin\b/.test(location.search)&&!isAdmin())location.replace("admin.html");
+if(ADMIN_URL&&!token())location.replace("admin.html");
 $("#refreshBtn").onclick=refresh;
 $("#addBtn").onclick=()=>openEditor(null);
 $("#settingsBtn").onclick=()=>{$("#pw1").value=$("#pw2").value="";$("#pwMsg").textContent="";$("#settings").showModal()};
