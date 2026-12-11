@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-10T17:58+08:00",
- "count": 65,
+ "updatedAt": "2026-12-11T19:11+08:00",
+ "count": 67,
  "sources": {
   "華山文創園區": 31,
-  "松山文創園區": 18,
+  "松山文創園區": 20,
   "南港展覽館": 1,
   "台北世貿": 8,
   "中正紀念堂": 7,
@@ -534,24 +534,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-9479e2eba7a2",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-10",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "songshan-e16706fc6c12",
    "title": "2026 台灣角川偶像盛典感謝祭",
    "type": "市集&活動",
@@ -571,6 +553,24 @@
    "source": "songshan"
   },
   {
+   "id": "songshan-123b5bc2c78c",
+   "title": "2026 第九屆 台北插畫藝術節：「畫的不好又怎樣？」",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1796953742_76cb49b75be7a30a3a90.jpg",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "hours": "14:00-19:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b",
+   "description": "第九屆台北插畫藝術節以「畫的不好又怎樣？」為題，集結國內外插畫創作者，透過原創插畫、藝術出版、創意商品及現場互動，展現多元的圖像語言與創作能量。今年由 Troublelook 擔任主視覺藝術家，邀請大",
+   "source": "songshan"
+  },
+  {
    "id": "huashan-3746fbc134dc",
    "title": "HOUSE CATS CLUB in Taiwan",
    "type": "展覽",
@@ -587,6 +587,24 @@
    "link": "https://www.huashan1914.com/exhibition/小器生活華山店",
    "description": "「HOUSE CATS CLUB」是東京生活選物店「Orné de Feuilles」旗下品牌「Orneko」與插畫家 HONGAMA 攜手推出的企劃，以家貓們的日常生活為靈感，描繪牠們不為人知的趣味故事。 企劃以 5 隻個性鮮明的家貓為主角，透過充滿幽默感的插畫與生活情境，呈現貓咪們獨特的性格與魅力，打造一個家貓們偷…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-b2fe7e6468ee",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-11",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "songshan-f16a8f03281a",
@@ -1188,6 +1206,24 @@
    "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
    "source": "huashan"
+  },
+  {
+   "id": "songshan-276eefc51446",
+   "title": "《進擊的巨人 The Final Season》快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1796980412_4f4694a903eacb48051b.jpg",
+   "startDate": "2026-12-30",
+   "endDate": "2027-03-01",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+   "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，",
+   "source": "songshan"
   }
  ],
  "cacheVersion": 5,
@@ -1581,6 +1617,18 @@
    "hours": "11:00-19:00",
    "price": "",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "14:00-19:00",
+   "price": "",
+   "description": "第九屆台北插畫藝術節以「畫的不好又怎樣？」為題，集結國內外插畫創作者，透過原創插畫、藝術出版、創意商品及現場互動，展現多元的圖像語言與創作能量。今年由 Troublelook 擔任主視覺藝術家，邀請大"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "price": "免費入場",
+   "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，"
   }
  }
 }
