@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-11T19:11+08:00",
- "count": 67,
+ "updatedAt": "2026-12-12T19:32+08:00",
+ "count": 69,
  "sources": {
-  "華山文創園區": 31,
+  "華山文創園區": 33,
   "松山文創園區": 20,
   "南港展覽館": 1,
   "台北世貿": 8,
@@ -589,24 +589,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-b2fe7e6468ee",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-11",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "songshan-f16a8f03281a",
    "title": "一生香遇・一場氣味相投的邂逅",
    "type": "展覽",
@@ -677,6 +659,24 @@
    "link": "https://www.huashan1914.com/exhibition/Uber East 十週年",
    "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-da5bcc2975ef",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-12",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-917e4f39738b",
@@ -860,6 +860,24 @@
    "source": "huashan"
   },
   {
+   "id": "huashan-91f488daad11",
+   "title": "三麗鷗閨蜜好時光快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
+   "startDate": "2026-12-17",
+   "endDate": "2027-03-01",
+   "hours": "11:00-20:00",
+   "venue": "華山文創園區 西4館 包裝工場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+   "description": "全台三麗鷗粉絲看過來！席捲全台的粉紅復古旋風即將迎來最盛大的壓軸場——「三麗鷗甜心復古快閃店 (Sanrio Sweetheart Retro Pop-up Store)」最終站將於 2026 年 12 月 17 日（四）14:00 至 2027 年 3 月 1 日（一）20:00 盛大進駐台北華山 1914 文化創意…",
+   "source": "huashan"
+  },
+  {
    "id": "twtc-e1fa076a7b93",
    "title": "台灣美容美髮美材化妝品國際專業展",
    "type": "市集&活動",
@@ -911,6 +929,24 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
    "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-eb26ed297f34",
+   "title": "「Chiikawa Clinic」華山快閃店",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2027-01-10",
+   "hours": "11:00-21:00",
+   "venue": "華山文創園區 中2館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
+   "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…",
    "source": "huashan"
   },
   {
@@ -1629,6 +1665,18 @@
    "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
    "price": "免費入場",
    "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，"
+  },
+  "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店": {
+   "image": "https://files.huashan1914.com/主視覺2-01.jpg",
+   "hours": "11:00-20:00",
+   "price": "",
+   "description": "全台三麗鷗粉絲看過來！席捲全台的粉紅復古旋風即將迎來最盛大的壓軸場——「三麗鷗甜心復古快閃店 (Sanrio Sweetheart Retro Pop-up Store)」最終站將於 2026 年 12 月 17 日（四）14:00 至 2027 年 3 月 1 日（一）20:00 盛大進駐台北華山 1914 文化創意…"
+  },
+  "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店": {
+   "image": "https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+   "hours": "11:00-21:00",
+   "price": "",
+   "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…"
   }
  }
 }
