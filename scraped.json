@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-12T19:32+08:00",
- "count": 69,
+ "updatedAt": "2026-12-13T17:18+08:00",
+ "count": 66,
  "sources": {
-  "華山文創園區": 33,
-  "松山文創園區": 20,
+  "華山文創園區": 31,
+  "松山文創園區": 19,
   "南港展覽館": 1,
   "台北世貿": 8,
   "中正紀念堂": 7,
@@ -354,24 +354,6 @@
    "source": "ntsec"
   },
   {
-   "id": "huashan-8b6ba469c8bd",
-   "title": "Hello Kitty台灣感性 快閃店",
-   "type": "快閃店",
-   "tags": [
-    "熱門IP"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1_1920x1080.jpg",
-   "startDate": "2026-11-09",
-   "endDate": "2026-12-12",
-   "hours": "11:00-19:00（最後入場 18:30）",
-   "venue": "華山文創園區 中5B館 鍋爐室",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店",
-   "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…",
-   "source": "huashan"
-  },
-  {
    "id": "cksmh-4c2b9b886464",
    "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
    "type": "展覽",
@@ -661,60 +643,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-da5bcc2975ef",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-12",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
-   "id": "huashan-917e4f39738b",
-   "title": "華山文旅學《淡水河流域共創》",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/960x540px_%E8%8F%AF%E5%B1%B1%E6%96%87%E6%97%85%E5%AD%B8_%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5.jpg",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-12",
-   "hours": "14:00-17:00",
-   "venue": "華山文創園區 中3館 2樓拱廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://www.huashan1914.com/exhibition/淡水河流域共創",
-   "description": "華山文旅學-淡水河流域共創",
-   "source": "huashan"
-  },
-  {
-   "id": "songshan-21fa2d1bf08d",
-   "title": "那些電影後製的細功夫－幕後職人如何將暗場的每一層細節完整交付 看電影時，你是否也曾被某個暗場畫面打動？ 一部電影最動人的",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-12",
-   "hours": "14:00-16:00",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/09244ba5-b90c-4460-8a3d-bd1ae9209123",
-   "description": "看電影時，你是否也曾被某個暗場畫面打動？ 一部電影最動人的細節，往往就藏在暗處。那些層次與特效，是怎麼一幕一幕做出來，又怎麼完整抵達觀眾眼前？",
-   "source": "songshan"
-  },
-  {
    "id": "twtc-81c4ff75702a",
    "title": "2026練健康LKK4功能性錦標賽活動",
    "type": "市集&活動",
@@ -731,6 +659,24 @@
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642",
    "description": "",
    "source": "twtc"
+  },
+  {
+   "id": "ntsec-49726ab8d29a",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-13",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-e1d3325d1b5a",
@@ -1378,12 +1324,6 @@
    "price": "入場免費",
    "description": ""
   },
-  "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店": {
-   "image": "https://files.huashan1914.com/華山官網_1600x700.jpg",
-   "hours": "11:00-19:00（最後入場 18:30）",
-   "price": "免費入場",
-   "description": "Hello Kitty 台灣感性快閃店 和 Hello Kitty 一起，發現台灣日常的可愛！ Hello Kitty《台灣感性》快閃店登場！以熟悉的台灣街景與生活記憶為靈感，將充滿復古韻味的日常風景融入 Hello Kitty 的可愛世界，打造一系列充滿台灣感性的限定場景。 現場除了主題攝影作品與特色場景展示，更推出…"
-  },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180": {
    "image": "",
    "hours": "09:00-18:00",
@@ -1485,18 +1425,6 @@
    "hours": "12:00-21:00",
    "price": "",
    "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…"
-  },
-  "https://www.huashan1914.com/exhibition/淡水河流域共創": {
-   "image": "https://files.huashan1914.com/960x540px_華山文旅學_淡水河流域共創.jpg",
-   "hours": "14:00-17:00",
-   "price": "免費",
-   "description": "華山文旅學-淡水河流域共創"
-  },
-  "https://www.songshanculturalpark.org/exhibition/activity/09244ba5-b90c-4460-8a3d-bd1ae9209123": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "14:00-16:00",
-   "price": "",
-   "description": "看電影時，你是否也曾被某個暗場畫面打動？ 一部電影最動人的細節，往往就藏在暗處。那些層次與特效，是怎麼一幕一幕做出來，又怎麼完整抵達觀眾眼前？"
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642": {
    "image": "",
