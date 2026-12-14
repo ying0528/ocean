@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-13T17:18+08:00",
- "count": 66,
+ "updatedAt": "2026-12-14T17:43+08:00",
+ "count": 62,
  "sources": {
-  "華山文創園區": 31,
-  "松山文創園區": 19,
+  "華山文創園區": 29,
+  "松山文創園區": 18,
   "南港展覽館": 1,
-  "台北世貿": 8,
+  "台北世貿": 6,
   "中正紀念堂": 7,
   "科教館": 4
  },
@@ -138,24 +138,6 @@
    "source": "huashan"
   },
   {
-   "id": "huashan-7f0fe3ef5279",
-   "title": "醲蒸餾所",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/NONG_1920x1080.jpg",
-   "startDate": "2026-10-14",
-   "endDate": "2026-12-13",
-   "hours": "11:00-21:00",
-   "venue": "華山文創園區 中4E館 配電室",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/醲蒸餾所",
-   "description": "醲蒸餾所 以「FROM RICE TO GIN」為主題，從台灣米出發，延伸至山林、茶香、果實與海洋風味，呈現台灣在地原料轉化為琴酒的風景。現場可試飲多款酒款，依喜好挑選適合自己的台灣琴酒，從高山一路喝到海邊。",
-   "source": "huashan"
-  },
-  {
    "id": "songshan-66a60ccdd3d2",
    "title": "High Street Italia Taipei 巧有義思",
    "type": "展覽",
@@ -190,24 +172,6 @@
    "link": "https://www.huashan1914.com/exhibition/多納藝術",
    "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…",
    "source": "huashan"
-  },
-  {
-   "id": "songshan-91816da783be",
-   "title": "咒術迴戰 快閃店",
-   "type": "快閃店",
-   "tags": [
-    "動漫"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1793865781_41f63d214ee9a7f31619.jpg",
-   "startDate": "2026-10-28",
-   "endDate": "2026-12-13",
-   "hours": "11:00-19:00（最後入場 18:30）",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2",
-   "description": "超人氣動畫《咒術迴戰》快閃店即將於 2026 年 10 月 28 日（三），在台北松山文創園區「藝巷空間」盛大登場！本次快閃店特別以動畫三大核心篇章「懷玉・玉折」、「劇場版 0」以及「澀谷事變」為主題",
-   "source": "songshan"
   },
   {
    "id": "ntsec-1a80fc8ff1bf",
@@ -462,24 +426,6 @@
    "source": "songshan"
   },
   {
-   "id": "cksmh-f1491b602001",
-   "title": "神馳──臺灣女書法家學會第五屆國際書藝交流展",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61189/AD/61189_0_0_849738.jpg",
-   "startDate": "2026-11-28",
-   "endDate": "2026-12-13",
-   "hours": "",
-   "venue": "中正紀念堂 2、3展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61189",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "huashan-25710c7c2603",
    "title": "DOGA",
    "type": "快閃店",
@@ -495,24 +441,6 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/DOGA",
    "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…",
-   "source": "huashan"
-  },
-  {
-   "id": "huashan-1cbc31ad120c",
-   "title": "2026 GAMFORCE 電競嘉年華",
-   "type": "市集&活動",
-   "tags": [
-    "遊戲"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GF2026_%E8%8F%AF%E5%B1%B1banner_1920x1080.jpg",
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-13",
-   "hours": "10:00-18:00",
-   "venue": "華山文創園區 東2A館 / 東2B館 / 東2C館 / 東2D館",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.huashan1914.com/exhibition/2026 GAMFORCE",
-   "description": "2026 GAMFORCE 電競嘉年華 登場!! 秉持「打造聚會 創造機會」的活動精神，以電腦為出發點創造無限可能的電競嘉年華展會！今年帶來更多AI應用挑戰、打造專屬電競房、多款遊戲體驗、攤位限定活動都在 2026 GAMFORCE。 全台最大的電腦連鎖通路──原價屋 不論是尋找最新產品還是升級電腦設備，原價屋攤位能滿…",
    "source": "huashan"
   },
   {
@@ -532,24 +460,6 @@
    "price": "",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa",
    "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！",
-   "source": "songshan"
-  },
-  {
-   "id": "songshan-123b5bc2c78c",
-   "title": "2026 第九屆 台北插畫藝術節：「畫的不好又怎樣？」",
-   "type": "市集&活動",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1796953742_76cb49b75be7a30a3a90.jpg",
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-13",
-   "hours": "14:00-19:00",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b",
-   "description": "第九屆台北插畫藝術節以「畫的不好又怎樣？」為題，集結國內外插畫創作者，透過原創插畫、藝術出版、創意商品及現場互動，展現多元的圖像語言與創作能量。今年由 Troublelook 擔任主視覺藝術家，邀請大",
    "source": "songshan"
   },
   {
@@ -607,68 +517,14 @@
    "source": "songshan"
   },
   {
-   "id": "huashan-d4583c37e4d9",
-   "title": "Garmin Playground 運動生活遊樂場",
-   "type": "快閃店",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1920(W)%20x%201080(H)_0_1.jpg",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-13",
-   "hours": "10:00-19:00",
-   "venue": "華山文創園區 中4B館 米酒作業場",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/Garmin Playground",
-   "description": "《Garmin Playground 運動生活遊樂場》12/12–12/13 華山登場！ 立刻報名體驗，跟著 Garmin 一起 Play Harder 認真玩！ 華山中4B館 將變身期間限定 《Garmin Playground 運動生活遊樂場》 ，集結 七大免費互動體驗 × 九大跨界主題課程 ，從日常健康、城市路跑…",
-   "source": "huashan"
-  },
-  {
-   "id": "huashan-8f7602a777f1",
-   "title": "Uber East 十週年",
-   "type": "市集&活動",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-12-09%20104347.png",
-   "startDate": "2026-12-12",
-   "endDate": "2026-12-13",
-   "hours": "12:00-21:00",
-   "venue": "華山文創園區 金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/Uber East 十週年",
-   "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…",
-   "source": "huashan"
-  },
-  {
-   "id": "twtc-81c4ff75702a",
-   "title": "2026練健康LKK4功能性錦標賽活動",
-   "type": "市集&活動",
-   "tags": [
-    "其他"
-   ],
-   "image": "",
-   "startDate": "2026-12-13",
-   "endDate": "2026-12-13",
-   "hours": "08:00-18:00",
-   "venue": "台北世貿一館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642",
-   "description": "",
-   "source": "twtc"
-  },
-  {
-   "id": "ntsec-49726ab8d29a",
+   "id": "ntsec-6d35b4df5076",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-13",
+   "startDate": "2026-12-14",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -860,6 +716,25 @@
    "source": "huashan"
   },
   {
+   "id": "songshan-af3fbc9f9c81",
+   "title": "(NI)CHE 7th Tour「THREE-FOLD CORD 三股繩」Exhibition 台灣",
+   "type": "展覽",
+   "tags": [
+    "音樂",
+    "藝文"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1797234644_b8bec37732ec7d38fd9e.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-20",
+   "hours": "11:00-21:30",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85",
+   "description": "集結 50 個國內外設計師品牌、選品與文化創意單位，首次邀請 JIAN YE、ALIVEFORM、CARNET-ARCHIVE 三位海外設計師親臨現場，帶來全球獨家限量單品、AW26 全系列展售與 S",
+   "source": "songshan"
+  },
+  {
    "id": "huashan-fc24896207b4",
    "title": "San-X Universe Happiness to You",
    "type": "展覽",
@@ -893,6 +768,24 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
    "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-c692d07cb91e",
+   "title": "史努比的英倫漫時光快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%A1%8C%E9%8A%B7-%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA-1125%E6%9B%B4%E6%96%B0_1920x1080.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "hours": "10:30-19:00",
+   "venue": "華山文創園區 中4A館 紅酒作業場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店",
+   "description": "史努比今年冬天換上滿滿英倫風情！ 《史努比的英倫漫時光》期間限定快閃店將於 2026年12月18日至2027年4月6日，在華山1914文化創意產業園區（中4A館1F）盛大開幕。 本次快閃店集結3座超過2公尺高的巨型充氣偶與濃濃英式風情主題打卡牆，邀請粉絲一同走進倫敦街頭，享受悠閒浪漫的英倫漫時光。 必拍亮點：超過2米的…",
    "source": "huashan"
   },
   {
@@ -1043,6 +936,24 @@
    "source": "huashan"
   },
   {
+   "id": "cksmh-7a0f9be406f3",
+   "title": "洄瀾情深 蔡美慧畫藝暨陶瓷展",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61194/AD/61194_0_0_293791.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "中正紀念堂 4展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194",
+   "description": "",
+   "source": "cksmh"
+  },
+  {
    "id": "huashan-dd0edd7b71bb",
    "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
    "type": "展覽",
@@ -1078,6 +989,24 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-14b0146be787",
+   "title": "尋找梵谷：SVR實境探索之旅 Finding Vincent SVR",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/FV_1920_1080.jpg",
+   "startDate": "2026-12-24",
+   "endDate": "2027-04-06",
+   "hours": "10:00-18:00",
+   "venue": "華山文創園區 西5-1館 壓縮兼包裝工場 / 西5-2館 壓縮兼包裝工場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR",
+   "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…",
    "source": "huashan"
   },
   {
@@ -1252,12 +1181,6 @@
    "price": "",
    "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。"
   },
-  "https://www.huashan1914.com/exhibition/醲蒸餾所": {
-   "image": "https://files.huashan1914.com/NONG_banner_1600x700.jpg",
-   "hours": "11:00-21:00",
-   "price": "",
-   "description": "醲蒸餾所 以「FROM RICE TO GIN」為主題，從台灣米出發，延伸至山林、茶香、果實與海洋風味，呈現台灣在地原料轉化為琴酒的風景。現場可試飲多款酒款，依喜好挑選適合自己的台灣琴酒，從高山一路喝到海邊。"
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "10:00-19:00（例假日 11:00-20:00）",
@@ -1269,12 +1192,6 @@
    "hours": "11:00-19:00",
    "price": "",
    "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…"
-  },
-  "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "11:00-19:00（最後入場 18:30）",
-   "price": "免費入場",
-   "description": "超人氣動畫《咒術迴戰》快閃店即將於 2026 年 10 月 28 日（三），在台北松山文創園區「藝巷空間」盛大登場！本次快閃店特別以動畫三大核心篇章「懷玉・玉折」、「劇場版 0」以及「澀谷事變」為主題"
   },
   "https://www.ntsec.gov.tw/article/detail.aspx?a=6164": {
    "image": "",
@@ -1360,23 +1277,11 @@
    "price": "免費入場",
    "description": "THE ZODIAC｜十二生肖展"
   },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61189": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://www.huashan1914.com/exhibition/DOGA": {
    "image": "https://files.huashan1914.com/廣告通用1200x1200.jpg",
    "hours": "11:00-21:00",
    "price": "",
    "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…"
-  },
-  "https://www.huashan1914.com/exhibition/2026 GAMFORCE": {
-   "image": "https://files.huashan1914.com/GF2026_華山banner_1920x1080.jpg",
-   "hours": "10:00-18:00",
-   "price": "免費入場",
-   "description": "2026 GAMFORCE 電競嘉年華 登場!! 秉持「打造聚會 創造機會」的活動精神，以電腦為出發點創造無限可能的電競嘉年華展會！今年帶來更多AI應用挑戰、打造專屬電競房、多款遊戲體驗、攤位限定活動都在 2026 GAMFORCE。 全台最大的電腦連鎖通路──原價屋 不論是尋找最新產品還是升級電腦設備，原價屋攤位能滿…"
   },
   "https://www.tainex.com.tw/event/743": {
    "image": "",
@@ -1413,24 +1318,6 @@
    "hours": "11:00-19:30",
    "price": "免費入場",
    "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！"
-  },
-  "https://www.huashan1914.com/exhibition/Garmin Playground": {
-   "image": "https://files.huashan1914.com/1200(W) x 800(H) _0.jpg",
-   "hours": "10:00-19:00",
-   "price": "",
-   "description": "《Garmin Playground 運動生活遊樂場》12/12–12/13 華山登場！ 立刻報名體驗，跟著 Garmin 一起 Play Harder 認真玩！ 華山中4B館 將變身期間限定 《Garmin Playground 運動生活遊樂場》 ，集結 七大免費互動體驗 × 九大跨界主題課程 ，從日常健康、城市路跑…"
-  },
-  "https://www.huashan1914.com/exhibition/Uber East 十週年": {
-   "image": "https://files.huashan1914.com/螢幕擷取畫面 2026-12-09 104402.png",
-   "hours": "12:00-21:00",
-   "price": "",
-   "description": "Uber Eats 登台十週年，一年一度最強美食派對登場！ 深耕台灣十年，Uber Eats 集結全台超強美食、熱門品牌與超豪華表演卡司 打造如同平台服務般：吃喝玩樂一站滿足的十週年城市派對！ 本週末的華山文創園區大草原，即將化身『全台最熱鬧美食派對城』 人氣美食、精彩演出，到好玩又好拿優惠的互動挑戰 邀請全台貪『十』…"
-  },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31642": {
-   "image": "",
-   "hours": "08:00-18:00",
-   "price": "",
-   "description": ""
   },
   "https://www.huashan1914.com/exhibition/goodolddays": {
    "image": "https://files.huashan1914.com/GODS_1600x700.jpg",
@@ -1582,12 +1469,6 @@
    "price": "",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
   },
-  "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "14:00-19:00",
-   "price": "",
-   "description": "第九屆台北插畫藝術節以「畫的不好又怎樣？」為題，集結國內外插畫創作者，透過原創插畫、藝術出版、創意商品及現場互動，展現多元的圖像語言與創作能量。今年由 Troublelook 擔任主視覺藝術家，邀請大"
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
@@ -1605,6 +1486,30 @@
    "hours": "11:00-21:00",
    "price": "",
    "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "11:00-21:30",
+   "price": "免費入場",
+   "description": "集結 50 個國內外設計師品牌、選品與文化創意單位，首次邀請 JIAN YE、ALIVEFORM、CARNET-ARCHIVE 三位海外設計師親臨現場，帶來全球獨家限量單品、AW26 全系列展售與 S"
+  },
+  "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店": {
+   "image": "https://files.huashan1914.com/行銷-活動主視覺-1125更新_1920x1080.jpg",
+   "hours": "10:30-19:00",
+   "price": "",
+   "description": "史努比今年冬天換上滿滿英倫風情！ 《史努比的英倫漫時光》期間限定快閃店將於 2026年12月18日至2027年4月6日，在華山1914文化創意產業園區（中4A館1F）盛大開幕。 本次快閃店集結3座超過2公尺高的巨型充氣偶與濃濃英式風情主題打卡牆，邀請粉絲一同走進倫敦街頭，享受悠閒浪漫的英倫漫時光。 必拍亮點：超過2米的…"
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR": {
+   "image": "https://files.huashan1914.com/FV_1920_1080.jpg",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…"
   }
  }
 }
