@@ -58,7 +58,7 @@
   "huashan-1115a873666f": "pending",
   "songshan-80ae88f8ecc8": "hidden",
   "w-ffa049c383": "pending",
-  "huashan-eeac731033f7": "pending",
+  "huashan-eeac731033f7": "approved",
   "huashan-dd0edd7b71bb": "pending",
   "w-9ae96a7cd6": "pending",
   "songshan-f7fe429ec4df": "pending",
@@ -260,6 +260,23 @@
    "link": "https://manyougravity.com/events/ufotable-webshop-popup-2026",
    "ig": "https://www.instagram.com/p/DgZLaw6y63N/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": "商售區 LINE 預約\n展覽區憑「展覽入場特典票卡」入場（商售區單筆消費每滿 NT$500 贈 1 張，單筆最多 2 張）"
+  },
+  "huashan-eeac731033f7": {
+   "title": "死亡筆記本【正義的對決】沉浸體驗展",
+   "type": "展覽",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2027-04-06",
+   "venue": "華山文創園區 西1館 第二乾餾場",
+   "hours": "11:00-19:00",
+   "price": "付費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
+   "link": "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展",
+   "ig": "https://www.instagram.com/p/DfZiTy6vuvT/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…"
   }
  },
  "added": []
