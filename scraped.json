@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-15T16:39+08:00",
- "count": 60,
+ "updatedAt": "2026-12-15T23:46+08:00",
+ "count": 61,
  "sources": {
-  "華山文創園區": 29,
+  "華山文創園區": 30,
   "松山文創園區": 16,
   "南港展覽館": 1,
   "台北世貿": 6,
@@ -548,7 +548,7 @@
    "city": "臺北市",
    "price": "",
    "link": "https://www.tainex.com.tw/event/743",
-   "description": "",
+   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
   },
   {
@@ -1082,6 +1082,24 @@
    "source": "huashan"
   },
   {
+   "id": "huashan-db2d3b960e08",
+   "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E6%88%90%E7%BE%A4__%E7%A4%BE%E7%BE%A4%E9%80%9A%E7%94%A8%E7%B4%A0%E6%9D%90A_1200X1200.jpg",
+   "startDate": "2026-12-30",
+   "endDate": "2027-02-21",
+   "hours": "11:00-19:00",
+   "venue": "華山文創園區 西7-2館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
+   "description": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World しあわせが集まる 幸福不一定是什麼了不起的大事，也可能是一個微笑、一份陪伴，或是許多平凡小事的集合。 迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi），以充滿童趣的線條與招牌微笑小人物，帶領觀…",
+   "source": "huashan"
+  },
+  {
    "id": "songshan-276eefc51446",
    "title": "《進擊的巨人 The Final Season》快閃店",
    "type": "快閃店",
@@ -1246,7 +1264,12 @@
    "price": "",
    "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…"
   },
-  "https://www.tainex.com.tw/event/743": {},
+  "https://www.tainex.com.tw/event/743": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
   "https://oddradio.fonticket.com/search?openExternalBrowser=1": {
    "image": "https://cdn.fontrip.com/fonticket/photo/178606410223395510_630x210.png",
    "hours": "",
@@ -1456,6 +1479,12 @@
    "hours": "10:00-18:00",
    "price": "",
    "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…"
+  },
+  "https://www.huashan1914.com/exhibition/多納-《好事成群》": {
+   "image": "https://files.huashan1914.com/好事成群__華山官網活動_1920x1080.jpg",
+   "hours": "11:00-19:00",
+   "price": "",
+   "description": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World しあわせが集まる 幸福不一定是什麼了不起的大事，也可能是一個微笑、一份陪伴，或是許多平凡小事的集合。 迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi），以充滿童趣的線條與招牌微笑小人物，帶領觀…"
   }
  }
 }
