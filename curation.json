@@ -29,7 +29,7 @@
   "twtc-b03461de6cc5": "hidden",
   "huashan-3a96d4b7be0d": "hidden",
   "huashan-e1d3325d1b5a": "pending",
-  "huashan-4f39c1a20454": "pending",
+  "huashan-4f39c1a20454": "approved",
   "w-04ae1d649e": "pending",
   "huashan-b6f982a85144": "hidden",
   "w-1dd23ffa47": "approved",
@@ -170,16 +170,16 @@
    "type": "快閃店",
    "city": "臺北市",
    "tags": [
-    "熱門IP",
-    "藝文"
+    "熱門IP"
    ],
    "startDate": "2026-10-09",
    "endDate": "2026-12-20",
-   "venue": "華山文創園區 東3A館 / 藝術西街",
+   "venue": "華山文創園區 玻璃屋",
    "hours": "11:00-19:00",
-   "price": "",
+   "price": "免費",
    "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/1600x700.jpg",
    "link": "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
+   "ig": "",
    "description": "幾米25週年活動於華山登場！幾米快閃店10/9至12/20於藝術西街玻璃屋展開，集結超過300種商品與繪本；《與幾米頭碰頭》全境式沉浸互動展12/24至2027/2/14於華山東3A登場。"
   },
   "w-f69aa61b90": {
