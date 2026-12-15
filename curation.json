@@ -43,7 +43,7 @@
   "w-5117dcabf3": "pending",
   "w-c47905cc46": "approved",
   "w-a0f33413b0": "approved",
-  "w-5085942daa": "pending",
+  "w-5085942daa": "approved",
   "w-85ac129350": "pending",
   "w-601802a957": "hidden",
   "w-e9bf89344a": "pending",
@@ -432,6 +432,23 @@
    "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1793849151407-f77a269af48b45d196945b453358338f-850x450.webp",
    "link": "https://www.facebook.com/share/p/1LEQaFrpwY/",
    "ig": "",
+   "description": ""
+  },
+  "w-5085942daa": {
+   "title": "《我推的孩子》POP UP STORE 台北限定快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-31",
+   "venue": "PLATBUM 中山門市",
+   "hours": "11:00-22:00",
+   "price": "免費",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796107527264-fb0387476513455ab23cce00334b4972-826x578.webp?unShow=false",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DgNBZ5bh4OX/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": ""
   }
  },
