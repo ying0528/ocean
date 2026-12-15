@@ -54,7 +54,7 @@
   "w-f14b4502b7": "pending",
   "w-b26cf6bd03": "pending",
   "huashan-fc24896207b4": "approved",
-  "huashan-280eee820f8c": "pending",
+  "huashan-280eee820f8c": "approved",
   "huashan-1115a873666f": "pending",
   "songshan-80ae88f8ecc8": "hidden",
   "w-ffa049c383": "pending",
@@ -797,6 +797,25 @@
    "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
    "ig": "",
    "description": "全台三麗鷗粉絲看過來！席捲全台的粉紅復古旋風即將迎來最盛大的壓軸場——「三麗鷗甜心復古快閃店 (Sanrio Sweetheart Retro Pop-up Store)」最終站將於 2026 年 12 月 17 日（四）14:00 至 2027 年 3 月 1 日（一）20:00 盛大進駐台北華山 1914 文化創意…"
+  },
+  "huashan-280eee820f8c": {
+   "title": "真珠美人魚 POP-UP SHOP",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "venue": "華山文創園區 中5B館 鍋爐室",
+   "hours": "11:00-19:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
+   "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
+   "ig": "https://www.instagram.com/p/Df1X2yrPb-n/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "閃亮的歌聲一起演唱！「回歸線娛樂」與「優視傳播」於《真珠美人魚》POP-UP SHOP 將於2026年12月18日至2027年4月6日，在華山1914文化創意產業園區中5B鍋爐室登場，由「回歸線娛樂」與「優視傳播」共同主辦，免費入場！ 七位人魚公主的歌聲與冒險，是許多人童年共同的回憶。睽違多年，這群閃亮的公主們來到華山…",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
