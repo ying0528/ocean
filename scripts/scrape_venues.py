@@ -664,7 +664,7 @@ def main():
 def _load_venue_hours():
     try:
         d = json.loads((ROOT / "venue_hours.json").read_text(encoding="utf-8"))
-        return [(v["match"], v["hours"]) for v in d.get("venues", [])]
+        return [(v["match"], v.get("display") or v["hours"]) for v in d.get("venues", [])]
     except Exception:  # noqa: BLE001
         return []
 

@@ -167,12 +167,16 @@ function normPrice(p,type){p=(p||"").trim();
   return "";}
 // IG 連結：沒填 ig 但官方連結本身是 IG 的，就當 IG
 function splitLinks(x){if(!x.ig&&/instagram\.com/i.test(x.link||"")){x.ig=x.link;x.link=""}return x}
-// 場館營業時間表（venue_hours.json）：地點符合就用場館時間；聯名、keep 名單、妳手動改過的除外
-let VENUES={venues:[],keep:[]};
-function venueHours(x,edited){
-  if(x.type==="聯名"||edited)return;
-  if((VENUES.keep||[]).some(k=>(x.title||"").includes(k)))return;
-  for(const r of VENUES.venues||[]){try{if(new RegExp(r.match,"i").test(x.venue||"")){x.hours=r.hours;return}}catch(e){}}
+// 場館營業時間表（venue_hours.json）：活動自己有公告時間就用活動的；沒寫（或只是照抄場館時間）才用場館的
+let VENUES={venues:[]};
+const hDigits=h=>(h||"").replace(/[^0-9]/g,"");
+function venueHours(x){
+  if(x.type==="聯名")return;
+  for(const r of VENUES.venues||[]){let re;try{re=new RegExp(r.match,"i")}catch(e){continue}
+    if(!re.test(x.venue||""))continue;
+    const h=(x.hours||"").trim();
+    if(!h||/^依.{0,8}營業時間/.test(h)||hDigits(h)===hDigits(r.hours))x.hours=r.display||r.hours;
+    return}
 }
 async function load(){
   const [a,b,c,vh]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),fetchJSON("curation.json"),fetchJSON("venue_hours.json")]);
@@ -180,7 +184,7 @@ async function load(){
   const cur=Object.assign({status:{},edits:{},added:[]},c||{});
   const map=new Map();
   for(const e of [...((a||{}).events||[]),...((b||{}).events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
-  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x,!!(cur.edits[e.id]||{}).hours&&(cur.edits[e.id].hours!==e.hours));x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
+  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
     .filter(e=>e.status==="approved"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));
 }
 

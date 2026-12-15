@@ -283,12 +283,16 @@ function normPrice(p,type){p=(p||"").trim();
   return "";}
 // IG 連結：沒填 ig 但官方連結本身是 IG 的，就當 IG
 function splitLinks(x){if(!x.ig&&/instagram\.com/i.test(x.link||"")){x.ig=x.link;x.link=""}return x}
-// 場館營業時間表（venue_hours.json）：地點符合就用場館時間；聯名、keep 名單、妳手動改過的除外
-let VENUES={venues:[],keep:[]};
-function venueHours(x,edited){
-  if(x.type==="聯名"||edited)return;
-  if((VENUES.keep||[]).some(k=>(x.title||"").includes(k)))return;
-  for(const r of VENUES.venues||[]){try{if(new RegExp(r.match,"i").test(x.venue||"")){x.hours=r.hours;return}}catch(e){}}
+// 場館營業時間表（venue_hours.json）：活動自己有公告時間就用活動的；沒寫（或只是照抄場館時間）才用場館的
+let VENUES={venues:[]};
+const hDigits=h=>(h||"").replace(/[^0-9]/g,"");
+function venueHours(x){
+  if(x.type==="聯名")return;
+  for(const r of VENUES.venues||[]){let re;try{re=new RegExp(r.match,"i")}catch(e){continue}
+    if(!re.test(x.venue||""))continue;
+    const h=(x.hours||"").trim();
+    if(!h||/^依.{0,8}營業時間/.test(h)||hDigits(h)===hDigits(r.hours))x.hours=r.display||r.hours;
+    return}
 }
 function merge(){
   const map=new Map();
@@ -298,7 +302,7 @@ function merge(){
     x.status=cur.status[e.id]||e.status||"pending";
     if(!Array.isArray(x.tags)||!x.tags.length)x.tags=["其他"];
     if(!TYPES.includes(x.type))x.type="展覽";
-    x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x,!!(cur.edits[e.id]||{}).hours&&(cur.edits[e.id].hours!==e.hours));
+    x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x);
     return x;
   }).filter(e=>!e.city||e.city==="臺北市"||e.city==="新北市");
 }
