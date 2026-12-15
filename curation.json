@@ -136,7 +136,8 @@
   "huashan-c692d07cb91e": "approved",
   "huashan-91f488daad11": "approved",
   "songshan-276eefc51446": "approved",
-  "w-ade2753c82": "approved"
+  "w-ade2753c82": "approved",
+  "m-mxoi07qz": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -934,6 +935,27 @@
    "link": "",
    "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": ""
+  },
+  {
+   "id": "m-mxoi07qz",
+   "source": "手動新增",
+   "title": "《死亡筆記本》快閃活動",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-17",
+   "endDate": "2027-01-24",
+   "venue": "西門地下市 第三廣場",
+   "hours": "11:00 – 21:00 (12/17 13:00入場)",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxohz6ft5vqd.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DgwPtNaBeve/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==",
+   "description": "※12/17（四） 上午為媒體時段，當日 13:00 後開放入場",
+   "frozen": true,
+   "manual": true
   }
  ]
 }
