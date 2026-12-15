@@ -63,7 +63,7 @@
   "w-9ae96a7cd6": "pending",
   "songshan-f7fe429ec4df": "pending",
   "w-e715b0e7a2": "approved",
-  "songshan-ba29b228113e": "pending",
+  "songshan-ba29b228113e": "approved",
   "huashan-c45ad8fbffae": "pending",
   "huashan-2fd56909ea8d": "hidden",
   "huashan-25710c7c2603": "hidden",
@@ -347,6 +347,23 @@
    "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
    "ig": "",
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…"
+  },
+  "songshan-ba29b228113e": {
+   "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+   "type": "展覽",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-25",
+   "endDate": "2027-03-28",
+   "venue": "松山文創園區 多功能展演廳",
+   "hours": "10:00-18:00",
+   "price": "付費",
+   "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+   "ig": "",
+   "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   }
  },
  "added": []
