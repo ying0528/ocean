@@ -64,7 +64,7 @@
   "songshan-f7fe429ec4df": "pending",
   "w-e715b0e7a2": "approved",
   "songshan-ba29b228113e": "approved",
-  "huashan-c45ad8fbffae": "pending",
+  "huashan-c45ad8fbffae": "approved",
   "huashan-2fd56909ea8d": "hidden",
   "huashan-25710c7c2603": "hidden",
   "cksmh-4c2b9b886464": "approved",
@@ -382,6 +382,23 @@
    "link": "https://www.facebook.com/superhero.taiwan",
    "ig": "",
    "description": ""
+  },
+  "huashan-c45ad8fbffae": {
+   "title": "膽大黨 Animation Works展",
+   "type": "展覽",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-25",
+   "endDate": "2027-04-06",
+   "venue": "華山文創園區 東2A館 / 東2B館",
+   "hours": "10:00-18:00",
+   "price": "付費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
+   "link": "https://uevent.udnfunlife.com/dandadan_taipei",
+   "ig": "https://www.instagram.com/p/Deq4-e_AQlM/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
   }
  },
  "added": []
