@@ -111,7 +111,7 @@
   "w-275a853c9c": "pending",
   "ntsec-9479e2eba7a2": "approved",
   "w-edbeb0b488": "pending",
-  "w-3f6443f471": "pending",
+  "w-3f6443f471": "approved",
   "w-9411b95e08": "hidden",
   "songshan-66a60ccdd3d2": "hidden",
   "w-450a5ee0aa": "hidden",
@@ -853,6 +853,25 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
    "ig": "https://www.instagram.com/visiontoys.in/?tapeID=ss01H2uIb-",
    "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，",
+   "frozen": true,
+   "manual": true
+  },
+  "w-3f6443f471": {
+   "title": "「宅一番」動漫快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-11-05",
+   "endDate": "2027-01-24",
+   "venue": "誠品R79 中山地下書街",
+   "hours": "11:00-21:30",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh4awvtznq.jpg",
+   "link": "https://www.techbang.com/posts/134586-eslite-r79-zhai-yi-fan-anime-pop-up",
+   "ig": "",
+   "description": "",
    "frozen": true,
    "manual": true
   }
