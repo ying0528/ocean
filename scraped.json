@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-14T17:43+08:00",
- "count": 62,
+ "updatedAt": "2026-12-15T16:12+08:00",
+ "count": 60,
  "sources": {
   "華山文創園區": 29,
-  "松山文創園區": 18,
+  "松山文創園區": 16,
   "南港展覽館": 1,
   "台北世貿": 6,
   "中正紀念堂": 7,
@@ -444,25 +444,6 @@
    "source": "huashan"
   },
   {
-   "id": "songshan-e16706fc6c12",
-   "title": "2026 台灣角川偶像盛典感謝祭",
-   "type": "市集&活動",
-   "tags": [
-    "動漫",
-    "音樂"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1795399243_26514fd074a18bdb4b4e.jpg",
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-14",
-   "hours": "",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa",
-   "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！",
-   "source": "songshan"
-  },
-  {
    "id": "huashan-3746fbc134dc",
    "title": "HOUSE CATS CLUB in Taiwan",
    "type": "展覽",
@@ -499,32 +480,14 @@
    "source": "songshan"
   },
   {
-   "id": "songshan-aa81fcb973c7",
-   "title": "知翎文化/平心出版 2026 冬日藏書祭",
-   "type": "市集&活動",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1796110868_e836e03de8378846180e.jpg",
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-14",
-   "hours": "11:00-19:30",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556",
-   "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！",
-   "source": "songshan"
-  },
-  {
-   "id": "ntsec-6d35b4df5076",
+   "id": "ntsec-65e3c0bd3bd7",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-14",
+   "startDate": "2026-12-15",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -1295,12 +1258,6 @@
    "price": "",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
   },
-  "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "",
-   "price": "",
-   "description": "人氣偶像華麗降臨！感謝讀者一路以來的支持，台灣角川舉辦年終回饋活動。會場首發限定贈品、話題新刊&全新動漫周邊，還有加碼抽獎及互動拍照牆。一起參與最熱鬧的偶像盛典！"
-  },
   "https://www.huashan1914.com/exhibition/小器生活華山店": {
    "image": "https://files.huashan1914.com/W1600xH700 .jpg",
    "hours": "12:00-21:00",
@@ -1312,12 +1269,6 @@
    "hours": "09:00-17:00",
    "price": "免費入場",
    "description": "用氣味說人生故事，台灣公益聯盟視障香氛職人成果展「一生香遇」12/11 開展。 氣味，是跨越視覺、直抵記憶與情感的語言。 十位學員，把各自的生命故事調成十支香水，從新生、童年、年少、壯年到暮年，串"
-  },
-  "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "11:00-19:30",
-   "price": "免費入場",
-   "description": "【知翎文化/平心出版 2026 冬日藏書祭】展會限定優惠登場！ 現場祭出多項超值折扣，無論是想趁機入手心儀已久的特裝版、補齊最新出版書籍，還是收藏喜愛作品的精美周邊，歡迎把握這次難得的年度盛宴！"
   },
   "https://www.huashan1914.com/exhibition/goodolddays": {
    "image": "https://files.huashan1914.com/GODS_1600x700.jpg",
