@@ -81,7 +81,7 @@
   "huashan-7f0fe3ef5279": "hidden",
   "ntsec-1a80fc8ff1bf": "hidden",
   "huashan-081e2a477d08": "hidden",
-  "w-0163414a83": "pending",
+  "w-0163414a83": "approved",
   "songshan-3416f56b92d5": "hidden",
   "huashan-55c9076f072d": "hidden",
   "w-6eaba7ac86": "approved",
@@ -814,6 +814,25 @@
    "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
    "ig": "https://www.instagram.com/p/Df1X2yrPb-n/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": "閃亮的歌聲一起演唱！「回歸線娛樂」與「優視傳播」於《真珠美人魚》POP-UP SHOP 將於2026年12月18日至2027年4月6日，在華山1914文化創意產業園區中5B鍋爐室登場，由「回歸線娛樂」與「優視傳播」共同主辦，免費入場！ 七位人魚公主的歌聲與冒險，是許多人童年共同的回憶。睽違多年，這群閃亮的公主們來到華山…",
+   "frozen": true,
+   "manual": true
+  },
+  "w-0163414a83": {
+   "title": "9090 × 吉伊卡哇 POP UP STORE",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-31",
+   "venue": "南港LaLaport 6F",
+   "hours": "依百貨營業時間",
+   "price": "預約制",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh0h0hn35f.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/Dgpf8XJkVeF/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "",
    "frozen": true,
    "manual": true
   }
