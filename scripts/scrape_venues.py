@@ -619,6 +619,22 @@ def norm_title(t):
     return re.sub(r"[\s《》「」【】()（）!！:：\-–|｜,，.。'\"]", "", t).lower()
 
 
+def carry_approved(events):
+    """已上架、還沒結束的活動，這次沒抓到（場館網站暫時掛掉或撤下）也保留，不會從網站消失。"""
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8")).get("events", [])
+        status = (json.loads((ROOT / "curation.json").read_text(encoding="utf-8")).get("status") or {})
+    except Exception:  # noqa: BLE001
+        return
+    today = datetime.now(TW).date().isoformat()
+    ids = {e["id"] for e in events}
+    kept = [e for e in old if e.get("id") not in ids and status.get(e.get("id")) == "approved"
+            and (not e.get("endDate") or e["endDate"] >= today)]
+    events.extend(kept)
+    if kept:
+        print(f"保留已上架但這次沒抓到的活動：{len(kept)} 筆")
+
+
 def main():
     events, report = [], {}
     for name, fn in SOURCES:
@@ -645,6 +661,7 @@ def main():
         seen.add(k)
         uniq.append(e)
     uniq.sort(key=lambda e: (e["startDate"] or "9999", e["title"]))
+    carry_approved(uniq)
     cache = enrich(uniq)
 
     OUT.write_text(json.dumps({
