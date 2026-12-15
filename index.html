@@ -397,7 +397,6 @@ function card(e){
         ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官網 ↗</a>`:""}
         ${ig?`<a class="ig" href="${esc(ig)}" target="_blank" rel="noopener" aria-label="Instagram"><img src="ig.png" alt="">IG</a>`:""}
         ${e.venue?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.venue)}" target="_blank" rel="noopener">地圖</a>`:""}
-        <button data-act="copy" data-id="${id}">複製文案</button>
       </div>
       ${admin}
     </div></article>`;
@@ -428,16 +427,6 @@ function render(){
     (isAdmin()&&view==="pending"&&list.length?`<span class="bulk"><button data-act="bulkApprove">列出的全部上架</button> <button data-act="bulkHide">列出的全部隱藏</button></span>`:"");
 }
 
-// ---- 複製文案（海風月刊卡片格式） ----
-function copyText(e){
-  const sub=e.tags.filter(t=>t!=="其他").join("｜");
-  const lines=[`${e.type==="快閃店"?"快閃":e.type}${sub?"｜"+sub:""}`,e.title,""];
-  if(e.price)lines.push(`活動票價｜${e.price}`);
-  if(e.venue)lines.push(`活動地點｜${e.venue}`);
-  lines.push(`活動期間｜${period(e)}`);
-  if(e.hours)lines.push(`營業時間｜${e.hours}`);
-  navigator.clipboard.writeText(lines.join("\n")).then(()=>toast("已複製文案"),()=>toast("無法複製"));
-}
 
 // ---- 編輯 / 新增 ----
 let editingId=null;
@@ -590,7 +579,6 @@ document.body.addEventListener("click",ev=>{
   else if(act==="hide")setStatus(id,"hidden");
   else if(act==="pending")setStatus(id,"pending");
   else if(act==="edit")openEditor(e);
-  else if(act==="copy")copyText(e);
   else if(act==="bulkApprove"||act==="bulkHide"){
     const list=filtered();
     list.forEach(x=>{const st=act==="bulkApprove"?"approved":"hidden";cur.status[x.id]=st;changes.status[x.id]=st});merge();render();queueSave();
