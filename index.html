@@ -186,7 +186,7 @@
     <label>結束日期<input type="date" id="f_end"></label>
     <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
     <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
-    <label>活動票價<input id="f_price" placeholder="免費入場／NT$390起"></label>
+    <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option></select></label>
     <div class="full imgbox">圖片
       <div class="imgdrop" id="imgDrop" contenteditable="true" spellcheck="false" aria-label="貼上圖片"><img id="imgPrev" alt="" hidden><span id="imgHint" contenteditable="false">複製圖片後，點這裡按「貼上」（電腦按 Ctrl+V／⌘V）</span></div>
       <div class="imgbtns">
@@ -197,7 +197,8 @@
       <input id="f_image" placeholder="或貼上圖片網址 https://…">
       <div id="imgStatus" class="imgstatus"></div>
     </div>
-    <label class="full">官方連結（官網／IG／FB）<input id="f_link" placeholder="https://…"></label>
+    <label class="full">官網連結<input id="f_link" placeholder="https://…（官網、售票頁、FB 都可以）"></label>
+    <label class="full">IG 連結（可空白）<input id="f_ig" placeholder="https://www.instagram.com/p/…"></label>
     <label class="full">備註／介紹<textarea id="f_desc" rows="2"></textarea></label>
   </div>
   <div class="dlg-actions">
@@ -269,6 +270,15 @@ async function loadAll(){
     added:[...(base.added||[]).filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
   merge();
 }
+// 票價只分「免費／付費」：舊資料的文字自動換算；快閃店沒寫就當免費入場
+function normPrice(p,type){p=(p||"").trim();
+  if(p==="免費"||p==="付費")return p;
+  if(!p)return type==="快閃店"?"免費":"";
+  if(/^免費|(入場|展覽)免費|周邊|加購|商品區|抽籤/.test(p))return "免費";
+  if(/\d|票|元|\$/.test(p))return "付費";
+  return "";}
+// IG 連結：沒填 ig 但官方連結本身是 IG 的，就當 IG
+function splitLinks(x){if(!x.ig&&/instagram\.com/i.test(x.link||"")){x.ig=x.link;x.link=""}return x}
 function merge(){
   const map=new Map();
   for(const e of [...(scraped.events||[]),...(manual.events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
@@ -277,6 +287,7 @@ function merge(){
     x.status=cur.status[e.id]||e.status||"pending";
     if(!Array.isArray(x.tags)||!x.tags.length)x.tags=["其他"];
     if(!TYPES.includes(x.type))x.type="展覽";
+    x.price=normPrice(x.price,x.type);splitLinks(x);
     return x;
   }).filter(e=>!e.city||e.city==="臺北市"||e.city==="新北市");
 }
@@ -359,7 +370,7 @@ function card(e){
   let badge="";
   if(s&&s>t0){const n=Math.round((s-t0)/864e5);badge=n<=7?`<span class="badge soon">${n===0?"今天":n+" 天後"}開始</span>`:""}
   else if(en){const n=Math.round((en-t0)/864e5);badge=n===0?`<span class="badge soon">最後一天</span>`:n<=7?`<span class="badge soon">剩 ${n} 天</span>`:""}
-  const img=safeUrl(e.image),link=safeUrl(e.link);
+  const img=safeUrl(e.image),link=safeUrl(e.link),ig=safeUrl(e.ig);
   const sub=e.tags.filter(t=>t!=="其他").join("｜");
   const id=esc(e.id);
   const admin=isAdmin()?`<div class="admin">
@@ -381,7 +392,8 @@ function card(e){
       </div>
       ${e.description?`<div class="desc">${esc(e.description)}</div>`:""}
       <div class="foot">
-        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官方資訊 ↗</a>`:""}
+        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官網 ↗</a>`:""}
+        ${ig?`<a href="${esc(ig)}" target="_blank" rel="noopener">IG ↗</a>`:""}
         ${e.venue?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.venue)}" target="_blank" rel="noopener">地圖</a>`:""}
         <button data-act="copy" data-id="${id}">複製文案</button>
       </div>
@@ -434,7 +446,7 @@ function openEditor(e){
   const v=(k,def="")=>e?(e[k]||def):def;
   $("#f_title").value=v("title");$("#f_type").value=v("type","快閃店");$("#f_city").value=v("city","臺北市");
   $("#f_start").value=v("startDate");$("#f_end").value=v("endDate");$("#f_venue").value=v("venue");
-  $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_desc").value=v("description");
+  $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_ig").value=v("ig");$("#f_desc").value=v("description");
   showPrev(safeUrl(v("image")));imgMsg("");
   $("#editor").showModal();
 }
@@ -492,7 +504,7 @@ $("#edSave").onclick=()=>{
   const data={title:$("#f_title").value.trim(),type:$("#f_type").value,city:$("#f_city").value,
     tags:[...document.querySelectorAll("#f_tags input:checked")].map(i=>i.value),
     startDate:$("#f_start").value,endDate:$("#f_end").value||$("#f_start").value,venue:$("#f_venue").value.trim(),
-    hours:$("#f_hours").value.trim(),price:$("#f_price").value.trim(),image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),description:$("#f_desc").value.trim()};
+    hours:$("#f_hours").value.trim(),price:$("#f_price").value,image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),ig:$("#f_ig").value.trim(),description:$("#f_desc").value.trim()};
   if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
   if(!data.tags.length)data.tags=["其他"];
   if(editingId){cur.edits[editingId]=data;cur.status[editingId]="approved";changes.edits[editingId]=data;changes.status[editingId]="approved"}

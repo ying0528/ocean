@@ -157,12 +157,21 @@ async function fetchJSON(f){
   for(const u of [RAW(f), f+"?t="+Date.now()]){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
   return null;
 }
+// 票價只分「免費／付費」：舊資料的文字自動換算；快閃店沒寫就當免費入場
+function normPrice(p,type){p=(p||"").trim();
+  if(p==="免費"||p==="付費")return p;
+  if(!p)return type==="快閃店"?"免費":"";
+  if(/^免費|(入場|展覽)免費|周邊|加購|商品區|抽籤/.test(p))return "免費";
+  if(/\d|票|元|\$/.test(p))return "付費";
+  return "";}
+// IG 連結：沒填 ig 但官方連結本身是 IG 的，就當 IG
+function splitLinks(x){if(!x.ig&&/instagram\.com/i.test(x.link||"")){x.ig=x.link;x.link=""}return x}
 async function load(){
   const [a,b,c]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),fetchJSON("curation.json")]);
   const cur=Object.assign({status:{},edits:{},added:[]},c||{});
   const map=new Map();
   for(const e of [...((a||{}).events||[]),...((b||{}).events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
-  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
+  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
     .filter(e=>e.status==="approved"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));
 }
 
@@ -227,7 +236,7 @@ function buildPlan(){
   stops.forEach((s,i)=>{
     const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)&&s.picked.has(e.id))
       .map(e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e),
-        hours:e.hours||"",price:e.price||"",venue:e.venue||"",image:e.image||"",link:e.link||""}));
+        hours:e.hours||"",price:e.price||"",venue:e.venue||"",image:e.image||"",link:e.link||"",ig:e.ig||""}));
     plan.stops.push({no:i+1,place:s.place,label:s.label,time:s.time||"",events:evs});
     const sizes=split(evs.length);let k=0;
     sizes.forEach((n,j)=>{plan.pages.push({type:"stop",stop:i+1,part:j+1,of:sizes.length,eventIds:evs.slice(k,k+n).map(e=>e.id)});k+=n});
