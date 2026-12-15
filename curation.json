@@ -37,7 +37,7 @@
   "huashan-10033f973c79": "hidden",
   "w-199ce77396": "hidden",
   "w-23fef058dd": "pending",
-  "w-01087fc103": "pending",
+  "w-01087fc103": "approved",
   "w-8e49cdac37": "approved",
   "w-72c4db11b7": "pending",
   "w-5117dcabf3": "pending",
@@ -415,6 +415,23 @@
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoevawkycof.jpg",
    "link": "",
    "ig": "https://www.instagram.com/p/Df06jqNgQfq/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": ""
+  },
+  "w-01087fc103": {
+   "title": "卡娜赫拉的小動物《新北歡樂耶誕城》快閃店",
+   "type": "快閃店",
+   "city": "新北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "venue": "新北市政府市民廣場",
+   "hours": "11:00-22:00",
+   "price": "免費",
+   "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1793849151407-f77a269af48b45d196945b453358338f-850x450.webp",
+   "link": "https://www.facebook.com/share/p/1LEQaFrpwY/",
+   "ig": "",
    "description": ""
   }
  },
