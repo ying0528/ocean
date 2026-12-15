@@ -117,7 +117,7 @@
   "w-450a5ee0aa": "hidden",
   "songshan-10401a8e0a1b": "hidden",
   "w-6049377b01": "pending",
-  "w-c2ca3c796d": "pending",
+  "w-c2ca3c796d": "approved",
   "w-230f30e55e": "hidden",
   "huashan-2975981948c7": "hidden",
   "w-5c9e5b8546": "pending",
@@ -759,6 +759,25 @@
    "link": "https://gnn.gamer.com.tw/detail.php?sn=315809",
    "ig": "",
    "description": ""
+  },
+  "w-c2ca3c796d": {
+   "title": "noodoll cinema 薯到爆大劇院",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-04",
+   "venue": "新光三越台北南西店三館 1F",
+   "hours": "11:00～19:00（最後入場18:30）",
+   "price": "免費",
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B162542D637C1796613442.jpeg",
+   "link": "https://www.skm.com.tw/skmmedia/lifestyleandfood/living/noodollpop-up",
+   "ig": "https://www.instagram.com/reel/DgZt2XTzHiD/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
