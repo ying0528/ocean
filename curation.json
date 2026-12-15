@@ -134,7 +134,8 @@
   "m-mxof9zn3": "approved",
   "huashan-eb26ed297f34": "approved",
   "huashan-c692d07cb91e": "approved",
-  "huashan-91f488daad11": "approved"
+  "huashan-91f488daad11": "approved",
+  "songshan-276eefc51446": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -833,6 +834,25 @@
    "link": "",
    "ig": "https://www.instagram.com/p/Dgpf8XJkVeF/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": "",
+   "frozen": true,
+   "manual": true
+  },
+  "songshan-276eefc51446": {
+   "title": "《進擊的巨人 The Final Season》快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-30",
+   "endDate": "2027-03-01",
+   "venue": "松山文創園區",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "price": "免費",
+   "image": "https://www.songshanculturalpark.org/gallery/1796980412_4f4694a903eacb48051b.jpg",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+   "ig": "https://www.instagram.com/visiontoys.in/?tapeID=ss01H2uIb-",
+   "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，",
    "frozen": true,
    "manual": true
   }
