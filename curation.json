@@ -116,7 +116,7 @@
   "songshan-66a60ccdd3d2": "hidden",
   "w-450a5ee0aa": "hidden",
   "songshan-10401a8e0a1b": "hidden",
-  "w-6049377b01": "pending",
+  "w-6049377b01": "approved",
   "w-c2ca3c796d": "approved",
   "w-230f30e55e": "hidden",
   "huashan-2975981948c7": "hidden",
@@ -871,6 +871,25 @@
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh4awvtznq.jpg",
    "link": "https://www.techbang.com/posts/134586-eslite-r79-zhai-yi-fan-anime-pop-up",
    "ig": "",
+   "description": "",
+   "frozen": true,
+   "manual": true
+  },
+  "w-6049377b01": {
+   "title": "《寶可夢》30週年主題快閃店（板橋大遠百）",
+   "type": "快閃店",
+   "city": "新北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-04",
+   "venue": "板橋大遠百 9F 威尼斯廣場",
+   "hours": "11:00-22:00",
+   "price": "免費",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/11/1795409310653-a361f1ee99ef4e63be599874175185f2-1080x918.webp?unShow=false",
+   "link": "https://tw.portal-pokemon.com/30th/",
+   "ig": "https://www.instagram.com/p/DgEeMWaBGfA/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==",
    "description": "",
    "frozen": true,
    "manual": true
