@@ -407,7 +407,7 @@ function card(e){
       </div>
       ${e.description?`<div class="desc">${esc(e.description)}</div>`:""}
       <div class="foot">
-        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官網 ↗</a>`:""}
+        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">活動連結 ↗</a>`:""}
         ${ig?`<a class="ig" href="${esc(ig)}" target="_blank" rel="noopener" aria-label="Instagram"><img src="ig.png" alt="">IG</a>`:""}
         ${e.venue?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.venue)}" target="_blank" rel="noopener">地圖</a>`:""}
       </div>
