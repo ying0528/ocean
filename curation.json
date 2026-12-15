@@ -133,7 +133,8 @@
   "huashan-14b0146be787": "hidden",
   "m-mxof9zn3": "approved",
   "huashan-eb26ed297f34": "approved",
-  "huashan-c692d07cb91e": "approved"
+  "huashan-c692d07cb91e": "approved",
+  "huashan-91f488daad11": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -778,6 +779,24 @@
    "description": "",
    "frozen": true,
    "manual": true
+  },
+  "huashan-91f488daad11": {
+   "frozen": true,
+   "title": "三麗鷗閨蜜好時光快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-17",
+   "endDate": "2027-03-01",
+   "venue": "華山文創園區 西4館 包裝工場",
+   "hours": "11:00-20:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
+   "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+   "ig": "",
+   "description": "全台三麗鷗粉絲看過來！席捲全台的粉紅復古旋風即將迎來最盛大的壓軸場——「三麗鷗甜心復古快閃店 (Sanrio Sweetheart Retro Pop-up Store)」最終站將於 2026 年 12 月 17 日（四）14:00 至 2027 年 3 月 1 日（一）20:00 盛大進駐台北華山 1914 文化創意…"
   }
  },
  "added": [
