@@ -130,7 +130,8 @@
   "ntsec-6d35b4df5076": "approved",
   "songshan-af3fbc9f9c81": "hidden",
   "cksmh-7a0f9be406f3": "hidden",
-  "huashan-14b0146be787": "hidden"
+  "huashan-14b0146be787": "hidden",
+  "m-mxof9zn3": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -452,5 +453,25 @@
    "description": ""
   }
  },
- "added": []
+ "added": [
+  {
+   "id": "m-mxof9zn3",
+   "source": "手動新增",
+   "title": "路遙圓創 期間限定快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-16",
+   "endDate": "2027-01-14",
+   "venue": "南港 LaLaport 1F中央廣場",
+   "hours": "11:00-21:30",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxof9n86msws.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": ""
+  }
+ ]
 }
