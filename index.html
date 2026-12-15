@@ -297,12 +297,14 @@ function venueHours(x){
 function merge(){
   const map=new Map();
   for(const e of [...(scraped.events||[]),...(manual.events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
+  // 已上架的快照：來源不見了也照樣顯示
+  for(const [id,ed] of Object.entries(cur.edits||{})) if(ed&&ed.frozen&&cur.status[id]==="approved"&&!map.has(id)) map.set(id,{id});
   ALL=[...map.values()].map(e=>{
     const x={...e,...(cur.edits[e.id]||{})};
     x.status=cur.status[e.id]||e.status||"pending";
     if(!Array.isArray(x.tags)||!x.tags.length)x.tags=["其他"];
     if(!TYPES.includes(x.type))x.type="展覽";
-    x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x);
+    x.price=normPrice(x.price,x.type);splitLinks(x);if(!(x.status==="approved"&&(cur.edits[e.id]||{}).frozen))venueHours(x);
     return x;
   }).filter(e=>!e.city||e.city==="臺北市"||e.city==="新北市");
 }
@@ -317,7 +319,8 @@ async function save(retry=0){
   try{
     const latest=await loadCuration();              // 先讀 GitHub 最新版（同時更新 curSha）
     const base=Object.assign({status:{},edits:{},added:[]},latest||cur);
-    const merged={status:{...base.status,...sent.status},edits:{...base.edits,...sent.edits},
+    const edits={...base.edits,...sent.edits};Object.keys(edits).forEach(k=>{if(edits[k]===null)delete edits[k]});
+    const merged={status:{...base.status,...sent.status},edits,
       added:[...(base.added||[]).filter(a=>!sent.added[a.id]),...Object.values(sent.added)]};
     const body={message:"更新活動審核 "+new Date().toLocaleString("zh-TW"),content:b64(JSON.stringify(merged,null,1)),branch:BRANCH};
     if(curSha)body.sha=curSha;
@@ -339,7 +342,16 @@ async function save(retry=0){
 window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();e.returnValue=""}});
 // 只記錄「這台裝置改了什麼」，存檔時套在 GitHub 最新版上，不會蓋掉別台裝置的修改
 let changes={status:{},edits:{},added:{}};
-function setStatus(id,st){cur.status[id]=st;changes.status[id]=st;merge();render();queueSave()}
+// 上架時把當下顯示的內容存成快照（frozen），之後刷新場館、改規則都不會再動到已上架的活動
+const SNAP=["title","type","city","tags","startDate","endDate","venue","hours","price","image","link","ig","description"];
+function freeze(id){const e=ALL.find(x=>x.id===id);if(!e)return;
+  const ed=cur.edits[id]||{};if(ed.frozen)return;
+  const snap={frozen:true};SNAP.forEach(k=>snap[k]=Array.isArray(e[k])?[...e[k]]:(e[k]??""));if(ed.manual)snap.manual=true;
+  cur.edits[id]=snap;changes.edits[id]=snap}
+// 取消上架：拿掉自動快照（妳手動編輯過的內容保留），讓它回到跟著場館更新
+function unfreeze(id){const ed=cur.edits[id];if(ed&&ed.frozen&&!ed.manual){delete cur.edits[id];changes.edits[id]=null}}
+function setStatusOnly(id,st){if(st==="approved")freeze(id);else unfreeze(id);cur.status[id]=st;changes.status[id]=st}
+function setStatus(id,st){setStatusOnly(id,st);merge();render();queueSave()}
 
 // ---- 篩選與畫面 ----
 function inWhen(e){
@@ -511,6 +523,7 @@ $("#edSave").onclick=()=>{
     hours:$("#f_hours").value.trim(),price:$("#f_price").value,image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),ig:$("#f_ig").value.trim(),description:$("#f_desc").value.trim()};
   if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
   if(!data.tags.length)data.tags=["其他"];
+  data.frozen=true;data.manual=true;
   if(editingId){cur.edits[editingId]=data;cur.status[editingId]="approved";changes.edits[editingId]=data;changes.status[editingId]="approved"}
   else{const id="m-"+Date.now().toString(36),obj={id,source:"手動新增",...data};cur.added=cur.added||[];cur.added.push(obj);cur.status[id]="approved";changes.added[id]=obj;changes.status[id]="approved"}
   $("#editor").close();merge();render();queueSave();
@@ -594,7 +607,7 @@ document.body.addEventListener("click",ev=>{
   else if(act==="edit")openEditor(e);
   else if(act==="bulkApprove"||act==="bulkHide"){
     const list=filtered();
-    list.forEach(x=>{const st=act==="bulkApprove"?"approved":"hidden";cur.status[x.id]=st;changes.status[x.id]=st});merge();render();queueSave();
+    list.forEach(x=>setStatusOnly(x.id,act==="bulkApprove"?"approved":"hidden"));merge();render();queueSave();
     toast(`已${act==="bulkApprove"?"上架":"隱藏"} ${list.length} 筆`);
   }
 });

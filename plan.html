@@ -184,7 +184,9 @@ async function load(){
   const cur=Object.assign({status:{},edits:{},added:[]},c||{});
   const map=new Map();
   for(const e of [...((a||{}).events||[]),...((b||{}).events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
-  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
+  // 已上架的快照：來源不見了也照樣顯示
+  for(const [id,ed] of Object.entries(cur.edits||{})) if(ed&&ed.frozen&&cur.status[id]==="approved"&&!map.has(id)) map.set(id,{id});
+  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);if(!(cur.status[e.id]==="approved"&&(cur.edits[e.id]||{}).frozen))venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
     .filter(e=>e.status==="approved"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));
 }
 

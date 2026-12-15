@@ -594,7 +594,13 @@ def enrich(events):
             cache = old.get("detailCache") or {}
     except Exception:  # noqa: BLE001
         pass
-    todo = [e for e in events if e["link"].startswith("http") and e["link"] not in cache]
+    try:
+        status = json.loads((ROOT / "curation.json").read_text(encoding="utf-8")).get("status") or {}
+    except Exception:  # noqa: BLE001
+        status = {}
+    # 待確認的活動每次都重抓內頁，場館有更新就跟著更新；已上架／已隱藏的用快取
+    todo = [e for e in events if e["link"].startswith("http")
+            and (e["link"] not in cache or status.get(e["id"], "pending") == "pending")]
     print(f"補抓內頁：{len(todo)} 筆（其餘用快取）")
     with ThreadPoolExecutor(max_workers=8) as ex:
         for e, d in zip(todo, ex.map(lambda x: detail(x["link"]), todo)):

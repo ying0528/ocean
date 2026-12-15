@@ -137,6 +137,7 @@
  },
  "edits": {
   "w-43b95a59a6": {
+   "frozen": true,
    "title": "台北蚤之市 第三十三回",
    "type": "市集&活動",
    "city": "臺北市",
@@ -147,9 +148,10 @@
    "endDate": "2026-12-13",
    "venue": "松山文創園區 2、3、4、5號倉庫",
    "hours": "11:00-19:00",
-   "price": "免費入場",
+   "price": "免費",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxh8l2d79k5b.jpg",
    "link": "https://www.bella.tw/articles/design&gadget/61546/2026-taipei-flea-market-songshan-christmas",
+   "ig": "",
    "description": ""
   },
   "twtc-e1ca111e2b39": {
@@ -169,6 +171,7 @@
    "description": ""
   },
   "huashan-4f39c1a20454": {
+   "frozen": true,
    "title": "幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
    "type": "快閃店",
    "city": "臺北市",
@@ -202,6 +205,7 @@
    "description": "只有兩個週末開"
   },
   "w-45afaa710d": {
+   "frozen": true,
    "title": "曼迪動漫狂歡祭",
    "type": "快閃店",
    "city": "臺北市",
@@ -211,10 +215,11 @@
    "startDate": "2026-11-25",
    "endDate": "2026-12-13",
    "venue": "南港LaLaport 1F 中央廣場",
-   "hours": "依商場營業時間：週日至週四 11:00-21:30，週五、六 11:00-22:00",
-   "price": "",
+   "hours": "依百貨營業時間",
+   "price": "免費",
    "image": "https://image.gamebase.com.tw/gb_img/1/004/522/4522501.jpg?og=y",
    "link": "https://news.gamebase.com.tw/news/detail/99442045",
+   "ig": "",
    "description": ""
   },
   "ntsec-6d35b4df5076": {
@@ -234,6 +239,7 @@
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
   },
   "huashan-9e463e0ddd5f": {
+   "frozen": true,
    "title": "Mr.Donothing in 華山 1914",
    "type": "快閃店",
    "city": "臺北市",
@@ -251,6 +257,7 @@
    "description": "MrDonothing in 華山 1914"
   },
   "w-343104b222": {
+   "frozen": true,
    "title": "ufotableWEBSHOP POP-UP 展 2026",
    "type": "展覽",
    "city": "臺北市",
@@ -260,7 +267,7 @@
    "startDate": "2026-12-11",
    "endDate": "2027-01-24",
    "venue": "新光三越台北信義新天地 A11",
-   "hours": "依百貨營業時間：週日至週四 11:00-21:30，週五、六 11:00-22:00",
+   "hours": "依百貨營業時間",
    "price": "預約制",
    "image": "https://cdn.sounova.com/upload/rOi-NPN-kayv4BiXwDiGF.webp",
    "link": "https://manyougravity.com/events/ufotable-webshop-popup-2026",
@@ -268,6 +275,7 @@
    "description": "商售區 LINE 預約\n展覽區憑「展覽入場特典票卡」入場（商售區單筆消費每滿 NT$500 贈 1 張，單筆最多 2 張）"
   },
   "huashan-eeac731033f7": {
+   "frozen": true,
    "title": "死亡筆記本【正義的對決】沉浸體驗展",
    "type": "展覽",
    "city": "臺北市",
@@ -285,6 +293,7 @@
    "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…"
   },
   "huashan-dd0edd7b71bb": {
+   "frozen": true,
    "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
    "type": "展覽",
    "city": "臺北市",
@@ -302,6 +311,7 @@
    "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…"
   },
   "huashan-fc24896207b4": {
+   "frozen": true,
    "title": "San-X Universe Happiness to You",
    "type": "快閃店",
    "city": "臺北市",
@@ -319,6 +329,7 @@
    "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
   },
   "cksmh-4c2b9b886464": {
+   "frozen": true,
    "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
    "type": "展覽",
    "city": "臺北市",
@@ -336,6 +347,7 @@
    "description": "空間如何承載更多生活的想像，就需要揮別「只是睡覺的地方」這個過去式，走進真實的生活情境，思考管理與使用的實際需求。\n\n從家裡帶來的那一大卡行李箱，能不能收進床下嗎？球鞋、布鞋、拖鞋，應該放在衣櫃下方嗎？增加床頭插座、閱讀燈和床罩掛勾，能不能兼顧室友之間不同的生活節奏與隱私？總是晾不乾的衣服，有沒有其他方法？公共廚房和共餐區位置與空間真的足夠嗎？\n\n這些看似細小的問題，沒有一套放諸各校皆準的答案。不同的學生、校園、基地與管理條件，會長出不同的生活方式，也需要不同的空間回應。於是，宿舍的改變不只是把舊空間翻新，而是在一次次設計、使用與協調之間，重新找到適合自己的住法。"
   },
   "huashan-74302300da1a": {
+   "frozen": true,
    "title": "《與幾米頭碰頭》全境式沉浸互動展",
    "type": "展覽",
    "city": "臺北市",
@@ -353,6 +365,7 @@
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…"
   },
   "songshan-ba29b228113e": {
+   "frozen": true,
    "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
    "type": "展覽",
    "city": "臺北市",
@@ -370,6 +383,7 @@
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   },
   "w-6eaba7ac86": {
+   "frozen": true,
    "title": "假面騎士空我 25 週年紀念：超 Kuuga 展",
    "type": "展覽",
    "city": "臺北市",
@@ -387,6 +401,7 @@
    "description": ""
   },
   "huashan-c45ad8fbffae": {
+   "frozen": true,
    "title": "膽大黨 Animation Works展",
    "type": "展覽",
    "city": "臺北市",
@@ -404,6 +419,7 @@
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
   },
   "w-c47905cc46": {
+   "frozen": true,
    "title": "橡子共和國 板橋大遠百快閃店",
    "type": "快閃店",
    "city": "新北市",
@@ -421,6 +437,7 @@
    "description": ""
   },
   "w-01087fc103": {
+   "frozen": true,
    "title": "卡娜赫拉的小動物《新北歡樂耶誕城》快閃店",
    "type": "快閃店",
    "city": "新北市",
@@ -438,6 +455,7 @@
    "description": ""
   },
   "w-5085942daa": {
+   "frozen": true,
    "title": "《我推的孩子》POP UP STORE 台北限定快閃店",
    "type": "快閃店",
    "city": "臺北市",
@@ -455,6 +473,7 @@
    "description": ""
   },
   "w-e9bf89344a": {
+   "frozen": true,
    "title": "JOGUMAN 快閃店",
    "type": "快閃店",
    "city": "臺北市",
@@ -472,6 +491,7 @@
    "description": ""
   },
   "w-fc09089361": {
+   "frozen": true,
    "title": "《甄嬛傳》快閃店：熹妃回宮",
    "type": "快閃店",
    "city": "臺北市",
@@ -481,7 +501,7 @@
    "startDate": "2026-12-15",
    "endDate": "2027-01-10",
    "venue": "新光三越 A8 館 3 樓",
-   "hours": "依照百貨營業時間",
+   "hours": "依百貨營業時間",
    "price": "免費",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxofhpk688ym.jpg",
    "link": "",
@@ -489,6 +509,7 @@
    "description": ""
   },
   "huashan-74fc4baa336f": {
+   "frozen": true,
    "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
    "type": "快閃店",
    "city": "臺北市",
@@ -506,6 +527,7 @@
    "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
   },
   "huashan-eb26ed297f34": {
+   "frozen": true,
    "title": "「Chiikawa Clinic」華山快閃店",
    "type": "快閃店",
    "city": "臺北市",
@@ -523,6 +545,7 @@
    "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…"
   },
   "huashan-c692d07cb91e": {
+   "frozen": true,
    "title": "史努比的英倫漫時光快閃店",
    "type": "快閃店",
    "city": "臺北市",
@@ -538,6 +561,186 @@
    "link": "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店",
    "ig": "https://www.instagram.com/p/Dgy0f1OB-Rh/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
    "description": "史努比今年冬天換上滿滿英倫風情！ 《史努比的英倫漫時光》期間限定快閃店將於 2026年12月18日至2027年4月6日，在華山1914文化創意產業園區（中4A館1F）盛大開幕。 本次快閃店集結3座超過2公尺高的巨型充氣偶與濃濃英式風情主題打卡牆，邀請粉絲一同走進倫敦街頭，享受悠閒浪漫的英倫漫時光。 必拍亮點：超過2米的…"
+  },
+  "w-53b2a5e2e7": {
+   "frozen": true,
+   "title": "《寶可夢》30週年主題快閃店（南港LaLaport）",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-11-25",
+   "endDate": "2026-12-13",
+   "venue": "南港LaLaport 1F 中央廣場",
+   "hours": "依百貨營業時間",
+   "price": "免費",
+   "image": "https://img.4gamers.com.tw/news-image/bbc298fc-980b-4512-9bdf-9a45bb7d078c.jpg",
+   "link": "https://www.4gamers.com.tw/news/detail/83452/pokemon-30-th-anniversary-pop-up-store-in-taiwan",
+   "ig": "",
+   "description": ""
+  },
+  "w-a0f33413b0": {
+   "frozen": true,
+   "title": "MAINICHI HAMUCHIMA 限定快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-11-16",
+   "endDate": "2026-12-31",
+   "venue": "有點市 松菸旗艦店",
+   "hours": "11:30-18:30",
+   "price": "免費",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/16/35523366.png&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600",
+   "link": "https://udn.com/news/story/7270/9882347",
+   "ig": "",
+   "description": ""
+  },
+  "w-2f3a6dbaeb": {
+   "frozen": true,
+   "title": "2026 第九屆台北插畫藝術節「畫的不好又怎樣？」",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "venue": "松山文創園區",
+   "hours": "10:00-18:00",
+   "price": "付費",
+   "image": "https://jioujiou.tw/wp-content/uploads/2024/12/台北展覽.jpg",
+   "link": "https://jioujiou.tw/taipei-exhibition/",
+   "ig": "",
+   "description": ""
+  },
+  "w-1dd23ffa47": {
+   "frozen": true,
+   "title": "《我們不可能成為戀人！絕對不行。》動畫快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-03",
+   "endDate": "2026-12-17",
+   "venue": "大安區忠孝東路四段181巷33號1F",
+   "hours": "12:00-20:00",
+   "price": "免費",
+   "image": "https://img.4gamers.com.tw/news-image/62058196-e516-4d91-8212-b17d0ef7c739.jpg",
+   "link": "https://www.4gamers.com.tw/news/detail/83505/watashi-ga-koibito-ni-nareru-wakenaijan-muri-muri-pop-up-store",
+   "ig": "",
+   "description": ""
+  },
+  "w-c6990ed761": {
+   "frozen": true,
+   "title": "《絕區零》西門地下市快閃活動",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "遊戲"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "venue": "西門地下市 3號廣場",
+   "hours": "12/11 17:00-20:00（僅周邊販售）；12/12-12/13 11:00-18:00（周邊販售至20:00）",
+   "price": "",
+   "image": "https://img.4gamers.com.tw/news-image/81953054-c422-48e0-99da-598f64409374.jpg",
+   "link": "https://www.4gamers.com.tw/news/detail/83771/zenless-zone-zero-pop-up-store-in-ximen-2026",
+   "ig": "",
+   "description": ""
+  },
+  "w-2db922afe5": {
+   "frozen": true,
+   "title": "CWT-74 台灣同人誌販售會 台北場",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "venue": "國立臺灣大學綜合體育館",
+   "hours": "10:30-16:30（16:10 停止入場）",
+   "price": "付費",
+   "image": "https://anihk.com/images/events/92b34f4f251f3b456ce7-full.webp",
+   "link": "https://anihk.com/events/cwt-74",
+   "ig": "",
+   "description": ""
+  },
+  "w-637fd0132f": {
+   "frozen": true,
+   "title": "2026 條通祭「條音派對」",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "venue": "林森公園（台北市中山區）",
+   "hours": "14:00-22:00",
+   "price": "付費",
+   "image": "https://i0.wp.com/yololab.net/wp-content/uploads/2026/10/YOLO-LAB%E5%8E%9F%E5%89%B5%E7%B7%A8%E8%BC%AF%E5%B0%81%E9%9D%A2%EF%BD%9C2026%E6%A2%9D%E9%80%9A%E7%A5%AD%E6%A2%9D%E9%9F%B3%E6%B4%BE%E5%B0%8D%E5%8F%B0%E5%8C%97%E6%9E%97%E6%A3%AE%E5%85%AC%E5%9C%92.png?fit=1344%2C768&ssl=1",
+   "link": "https://yololab.net/archives/tiaotong-festival-2026-taipei-linsen-park-lineup-tickets",
+   "ig": "",
+   "description": "盧廣仲、Yuragi、Hello Nico、溫蒂漫步、陳珊妮、ALI、拍謝少年、Suspended 4th 等；持票者當日 14:00–21:00 實名報到。"
+  },
+  "w-c83145cf91": {
+   "frozen": true,
+   "title": "大巨蛋拾光祭 音樂市集（一起上東區音樂市集×ELLE Weekend）",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "venue": "臺北大巨蛋園區 松菸大道",
+   "hours": "12/11 16:00-20:00；12/12-12/13 11:00-20:00",
+   "price": "免費",
+   "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795720857330-bec5e7c5338444a39499251aa1c31b5f-850x446.webp",
+   "link": "https://www.walkerland.com.tw/subject/view/425801",
+   "ig": "",
+   "description": "12/12 上山、DJ Ryan、甜約翰；12/13 康士坦的變化球、DJ Jolin。12/12 K-pop 主題日。"
+  },
+  "w-ba08cc8a9e": {
+   "frozen": true,
+   "title": "新北歡樂耶誕城 萌幻巨星耶誕演唱會",
+   "type": "市集&活動",
+   "city": "新北市",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "venue": "新北市市民廣場（板橋）",
+   "hours": "18:00-22:00",
+   "price": "免費",
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202611/6B06AE594012C1795599961.png",
+   "link": "https://www.marieclaire.com.tw/entertainment/music/97295",
+   "ig": "",
+   "description": "壓軸：盧廣仲、玖壹壹。"
+  },
+  "m-mxof9zn3": {
+   "frozen": true,
+   "title": "路遙圓創 期間限定快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-16",
+   "endDate": "2027-01-14",
+   "venue": "南港 LaLaport 1F中央廣場",
+   "hours": "11:00-21:30",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxof9n86msws.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": ""
   }
  },
  "added": [
