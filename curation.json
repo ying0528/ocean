@@ -48,7 +48,7 @@
   "w-601802a957": "hidden",
   "w-e9bf89344a": "pending",
   "huashan-f85729a2c303": "hidden",
-  "huashan-9e463e0ddd5f": "pending",
+  "huashan-9e463e0ddd5f": "approved",
   "w-b78fa27ac3": "approved",
   "w-8778879d28": "pending",
   "w-f14b4502b7": "pending",
@@ -226,6 +226,23 @@
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
    "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
+  },
+  "huashan-9e463e0ddd5f": {
+   "title": "Mr.Donothing in 華山 1914",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-10-30",
+   "endDate": "2027-01-05",
+   "venue": "華山文創園區 中3B 1F 玻璃屋",
+   "hours": "11:00-21:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
+   "link": "https://www.huashan1914.com/exhibition/MrDonothingin華山1914",
+   "ig": "https://www.instagram.com/p/DfE2J0_vReg/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "MrDonothing in 華山 1914"
   }
  },
  "added": []
