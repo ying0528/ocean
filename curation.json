@@ -90,7 +90,7 @@
   "w-b7612b6501": "pending",
   "w-56bef331e4": "pending",
   "songshan-757b9d2c261d": "hidden",
-  "huashan-74fc4baa336f": "pending",
+  "huashan-74fc4baa336f": "approved",
   "w-cb2302f0d6": "hidden",
   "cksmh-b3aad695137b": "hidden",
   "songshan-ccb458e91c5f": "hidden",
@@ -485,6 +485,23 @@
    "link": "",
    "ig": "https://www.instagram.com/h3plus.studio/",
    "description": ""
+  },
+  "huashan-74fc4baa336f": {
+   "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-17",
+   "endDate": "2027-01-31",
+   "venue": "華山文創園區 中7A館 維修工場",
+   "hours": "11:00-19:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
+   "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+   "ig": "",
+   "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
   }
  },
  "added": [
