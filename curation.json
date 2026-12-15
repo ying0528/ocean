@@ -67,7 +67,7 @@
   "huashan-c45ad8fbffae": "pending",
   "huashan-2fd56909ea8d": "hidden",
   "huashan-25710c7c2603": "hidden",
-  "cksmh-4c2b9b886464": "pending",
+  "cksmh-4c2b9b886464": "approved",
   "songshan-489d32f74a80": "hidden",
   "songshan-c851c9b8236e": "hidden",
   "huashan-0c44f64d6a09": "hidden",
@@ -313,6 +313,23 @@
    "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
    "ig": "https://www.instagram.com/p/Df6LCN6k7EU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
+  },
+  "cksmh-4c2b9b886464": {
+   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+   "type": "展覽",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-10",
+   "endDate": "2027-01-31",
+   "venue": "中正紀念堂 中央通廊",
+   "hours": "09:00-18:00",
+   "price": "免費",
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+   "ig": "",
+   "description": ""
   }
  },
  "added": []
