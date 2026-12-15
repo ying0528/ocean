@@ -264,7 +264,8 @@ async function loadCuration(){
 let loadedAt=null;
 async function loadAll(){
   loadedAt=new Date();
-  const [a,b,c]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),loadCuration()]);
+  const [a,b,c,vh]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),loadCuration(),fetchJSON("venue_hours.json")]);
+  if(vh)VENUES=vh;
   scraped=a||{events:[]}; manual=b||{events:[]};
   const base=Object.assign({status:{},edits:{},added:[]},c||{});
   // 重新讀取時，保留這台裝置還沒存檔的修改
@@ -282,6 +283,13 @@ function normPrice(p,type){p=(p||"").trim();
   return "";}
 // IG 連結：沒填 ig 但官方連結本身是 IG 的，就當 IG
 function splitLinks(x){if(!x.ig&&/instagram\.com/i.test(x.link||"")){x.ig=x.link;x.link=""}return x}
+// 場館營業時間表（venue_hours.json）：地點符合就用場館時間；聯名、keep 名單、妳手動改過的除外
+let VENUES={venues:[],keep:[]};
+function venueHours(x,edited){
+  if(x.type==="聯名"||edited)return;
+  if((VENUES.keep||[]).some(k=>(x.title||"").includes(k)))return;
+  for(const r of VENUES.venues||[]){try{if(new RegExp(r.match,"i").test(x.venue||"")){x.hours=r.hours;return}}catch(e){}}
+}
 function merge(){
   const map=new Map();
   for(const e of [...(scraped.events||[]),...(manual.events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
@@ -290,7 +298,7 @@ function merge(){
     x.status=cur.status[e.id]||e.status||"pending";
     if(!Array.isArray(x.tags)||!x.tags.length)x.tags=["其他"];
     if(!TYPES.includes(x.type))x.type="展覽";
-    x.price=normPrice(x.price,x.type);splitLinks(x);
+    x.price=normPrice(x.price,x.type);splitLinks(x);venueHours(x,!!(cur.edits[e.id]||{}).hours&&(cur.edits[e.id].hours!==e.hours));
     return x;
   }).filter(e=>!e.city||e.city==="臺北市"||e.city==="新北市");
 }

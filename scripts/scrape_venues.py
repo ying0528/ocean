@@ -661,15 +661,15 @@ def main():
 
 
 # 商場快閃常寫「營業時間以百貨公告為準」→ 用商場營業時間（來源：官方／新聞，2026/12 查）
-MALL_HOURS = [
-    (r"LaLaport", "依商場營業時間：週日至週四 11:00-21:30，週五、六 11:00-22:00"),
-    (r"林口.*(三井|OUTLET|Outlet)|三井.*林口", "依商場營業時間：週一至週四 11:00-21:30，週五 11:00-22:00，週六日 10:30-22:00"),
-    (r"板橋大遠百|Mega ?City", "依百貨營業時間：11:00-22:00"),
-    (r"新光三越|南西|信義新天地|A11|A8|A9|A4", "依百貨營業時間：週日至週四 11:00-21:30，週五、六及例假日前一天 11:00-22:00"),
-    (r"R79|中山地下書街", "依誠品R79營業時間：11:00-21:30"),
-    (r"BOOKOFF", "依BOOKOFF營業時間：10:00-22:00"),
-    (r"TAMASHII SPOT|台北地下街\s*66", "12:00-20:15"),
-]
+def _load_venue_hours():
+    try:
+        d = json.loads((ROOT / "venue_hours.json").read_text(encoding="utf-8"))
+        return [(v["match"], v["hours"]) for v in d.get("venues", [])]
+    except Exception:  # noqa: BLE001
+        return []
+
+
+MALL_HOURS = _load_venue_hours()  # 場館營業時間表只維護 venue_hours.json 一份
 
 
 def fallback_hours(e):
