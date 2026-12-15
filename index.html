@@ -188,7 +188,7 @@
     <label>結束日期<input type="date" id="f_end"></label>
     <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
     <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
-    <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option></select></label>
+    <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option><option>預約制</option></select></label>
     <div class="full imgbox">圖片
       <div class="imgdrop" id="imgDrop" contenteditable="true" spellcheck="false" aria-label="貼上圖片"><img id="imgPrev" alt="" hidden><span id="imgHint" contenteditable="false">複製圖片後，點這裡按「貼上」（電腦按 Ctrl+V／⌘V）</span></div>
       <div class="imgbtns">
@@ -272,9 +272,10 @@ async function loadAll(){
     added:[...(base.added||[]).filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
   merge();
 }
-// 票價只分「免費／付費」：舊資料的文字自動換算；快閃店沒寫就當免費入場
+// 票價只分「免費／付費／預約制」：舊資料的文字自動換算；快閃店沒寫就當免費入場
 function normPrice(p,type){p=(p||"").trim();
-  if(p==="免費"||p==="付費")return p;
+  if(p==="免費"||p==="付費"||p==="預約制")return p;
+  if(/需.*預約|預約制|抽籤/.test(p)&&!/部分|首日|週末/.test(p))return "預約制";
   if(!p)return type==="快閃店"?"免費":"";
   if(/^免費|(入場|展覽)免費|周邊|加購|商品區|抽籤/.test(p))return "免費";
   if(/\d|票|元|\$/.test(p))return "付費";

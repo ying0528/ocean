@@ -157,9 +157,10 @@ async function fetchJSON(f){
   for(const u of [RAW(f), f+"?t="+Date.now()]){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
   return null;
 }
-// 票價只分「免費／付費」：舊資料的文字自動換算；快閃店沒寫就當免費入場
+// 票價只分「免費／付費／預約制」：舊資料的文字自動換算；快閃店沒寫就當免費入場
 function normPrice(p,type){p=(p||"").trim();
-  if(p==="免費"||p==="付費")return p;
+  if(p==="免費"||p==="付費"||p==="預約制")return p;
+  if(/需.*預約|預約制|抽籤/.test(p)&&!/部分|首日|週末/.test(p))return "預約制";
   if(!p)return type==="快閃店"?"免費":"";
   if(/^免費|(入場|展覽)免費|周邊|加購|商品區|抽籤/.test(p))return "免費";
   if(/\d|票|元|\$/.test(p))return "付費";
