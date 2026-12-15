@@ -53,7 +53,7 @@
   "w-8778879d28": "pending",
   "w-f14b4502b7": "pending",
   "w-b26cf6bd03": "pending",
-  "huashan-fc24896207b4": "pending",
+  "huashan-fc24896207b4": "approved",
   "huashan-280eee820f8c": "pending",
   "huashan-1115a873666f": "pending",
   "songshan-80ae88f8ecc8": "hidden",
@@ -295,6 +295,23 @@
    "link": "https://kusuriya.tropicse.com/",
    "ig": "https://www.instagram.com/p/DfoeiKdvnDs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
    "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…"
+  },
+  "huashan-fc24896207b4": {
+   "title": "San-X Universe Happiness to You",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "venue": "華山文創園區 中7B館 維修工場",
+   "hours": "11:00-18:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
+   "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+   "ig": "https://www.instagram.com/p/Df6LCN6k7EU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
   }
  },
  "added": []
