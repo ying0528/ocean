@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:12+08:00",
+ "updatedAt": "2026-12-15T16:39+08:00",
  "count": 60,
  "sources": {
   "華山文創園區": 29,
@@ -548,7 +548,7 @@
    "city": "臺北市",
    "price": "",
    "link": "https://www.tainex.com.tw/event/743",
-   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "description": "",
    "source": "tainex"
   },
   {
@@ -1246,12 +1246,7 @@
    "price": "",
    "description": "DoGa，是全國第一家研發出辣椒與芝麻結合的辣味零食專賣店。以創新改良辣椒面貌，打破辣椒作為配角的概念。DoGa明星商品「香酥脆椒」風靡亞洲辣味市場20年，嚴選新鮮辣椒去籽填入香濃白芝麻，打造外酥內香、脆口香辣的堅果零食，顆顆飽滿、辛辣入口、濃郁衝鼻。2022年全面升級，延伸多元辣味零食與風味商品，結合流行選物與生活周…"
   },
-  "https://www.tainex.com.tw/event/743": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": "2026 臺灣服務業國際博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
-  },
+  "https://www.tainex.com.tw/event/743": {},
   "https://oddradio.fonticket.com/search?openExternalBrowser=1": {
    "image": "https://cdn.fontrip.com/fonticket/photo/178606410223395510_630x210.png",
    "hours": "",
