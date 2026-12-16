@@ -13,7 +13,7 @@
   "w-2f3a6dbaeb": "approved",
   "w-c6990ed761": "approved",
   "twtc-e1ca111e2b39": "approved",
-  "huashan-fff3528d9b81": "pending",
+  "huashan-fff3528d9b81": "approved",
   "w-3f7766c525": "pending",
   "twtc-fe5b3db7ef20": "hidden",
   "tainex-161d252c553c": "hidden",
@@ -939,6 +939,25 @@
    "link": "https://www.huashan1914.com/exhibition/LINE Rangers",
    "ig": "",
    "description": "✨ 李多慧 12/19（六）現身華山！一起展開銀河應援任務！ 🚀 人氣啦啦隊女神李多慧即將現身華山劇場，與粉絲近距離互動！💖 《LINE Rangers 銀河特攻隊》將於 12/19（六）–12/20（日）在華山劇場舉辦「銀河特派任務－多慧應援作戰」，邀請大家一起加入銀河冒險！ 🌟 活動精彩亮點 💃 李多慧限定…"
+  },
+  "huashan-fff3528d9b81": {
+   "title": "散步遊者市集 新歲與歡慶",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "venue": "華山文創園區 忠孝三角",
+   "hours": "12:00-18:30",
+   "price": "",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85_banner-1920x1080.jpg",
+   "link": "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶",
+   "ig": "",
+   "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
