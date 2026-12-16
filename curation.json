@@ -126,7 +126,7 @@
   "w-eaa5ec310e": "hidden",
   "w-637fd0132f": "approved",
   "w-ba08cc8a9e": "approved",
-  "w-f69aa61b90": "pending",
+  "w-f69aa61b90": "approved",
   "ntsec-6d35b4df5076": "approved",
   "songshan-af3fbc9f9c81": "hidden",
   "cksmh-7a0f9be406f3": "hidden",
@@ -197,16 +197,19 @@
    "type": "市集&活動",
    "city": "臺北市",
    "tags": [
-    "藝文"
+    "其他"
    ],
-   "startDate": "2026-12-12",
+   "startDate": "2026-12-19",
    "endDate": "2026-12-20",
    "venue": "美麗華 1F 海景大道",
-   "hours": "13:00-20:00（僅 12/12-13、12/19-20）",
+   "hours": "13:00-20:00",
    "price": "",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxiljnpfwqqa.jpg",
    "link": "https://www.twmarket.tw/2026-12-1212-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E7%BE%8E%E9%BA%97%E8%8F%AF-%E6%96%9C%E6%A7%93%E8%81%B7%E4%BA%BA%E5%B8%82%E9%9B%86%EF%BC%9A%E8%81%96%E8%AA%95%E7%AB%A5%E8%A9%B1%C2%B7%E5%86%AC%E6%97%A5/",
-   "description": "只有兩個週末開"
+   "ig": "",
+   "description": "只有兩個週末開",
+   "frozen": true,
+   "manual": true
   },
   "w-45afaa710d": {
    "frozen": true,
