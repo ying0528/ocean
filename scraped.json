@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-15T23:46+08:00",
- "count": 61,
+ "updatedAt": "2026-12-16T17:38+08:00",
+ "count": 63,
  "sources": {
-  "華山文創園區": 30,
+  "華山文創園區": 32,
   "松山文創園區": 16,
   "南港展覽館": 1,
   "台北世貿": 6,
@@ -480,24 +480,6 @@
    "source": "songshan"
   },
   {
-   "id": "ntsec-65e3c0bd3bd7",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-15",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-e1d3325d1b5a",
    "title": "GOOD OLD DAYS 生活選物 聯名好物 快閃",
    "type": "聯名",
@@ -514,6 +496,24 @@
    "link": "https://www.huashan1914.com/exhibition/goodolddays",
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-70f4aa5dd38b",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-16",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "cksmh-e85b0a3e10c3",
@@ -843,6 +843,24 @@
    "source": "songshan"
   },
   {
+   "id": "huashan-44204796b4c1",
+   "title": "Jo Malone London Gift man 聖誕快閃",
+   "type": "快閃店",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83.jpg",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "hours": "11:00-19:00",
+   "venue": "華山文創園區 金八廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃",
+   "description": "今年聖誕，Jo Malone London 將 Gift Man 化身為品牌的佳節送禮驚喜使者， 搭乘充滿英倫風情的復古禮物車穿梭城市，把 Jo Malone London 最具代表性的英倫送禮藝術與佳節喜悅帶到大家身邊。 迎接年末送禮季，Jo Malone London 攜手 LINE 購物串聯線上與線下購物體驗， …",
+   "source": "huashan"
+  },
+  {
    "id": "huashan-1115a873666f",
    "title": "LINE Rangers 銀河特派任務－多慧應援作戰",
    "type": "市集&活動",
@@ -952,6 +970,24 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-cc2e541cb192",
+   "title": "《與幾米頭碰頭》展覽商店",
+   "type": "展覽",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/BN-01%20(1).jpg",
+   "startDate": "2026-12-24",
+   "endDate": "2027-02-14",
+   "hours": "10:00-21:00",
+   "venue": "華山文創園區 東1A館 車庫工坊",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》展覽商店",
+   "description": "《與幾米頭碰頭》全境式沉浸互動展聖誕夜開展！展覽商店同步揭幕，月亮與小男孩入口處迎賓 集結展覽獨家與首發新品，推限定拍貼機與27款聯名盲抽卡機，商店持展覽票享95折 《與幾米頭碰頭》全境式沉浸互動展於2026年12月24日在華山正式開展，展覽商店也於同日揭幕！展期橫跨聖誕節、跨年與農曆新年，正值人們交換祝福的歲末年初；…",
    "source": "huashan"
   },
   {
@@ -1485,6 +1521,18 @@
    "hours": "11:00-19:00",
    "price": "",
    "description": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World しあわせが集まる 幸福不一定是什麼了不起的大事，也可能是一個微笑、一份陪伴，或是許多平凡小事的集合。 迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi），以充滿童趣的線條與招牌微笑小人物，帶領觀…"
+  },
+  "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃": {
+   "image": "https://files.huashan1914.com/Jo Malone London Gift man 聖誕快閃.jpg",
+   "hours": "11:00-19:00",
+   "price": "",
+   "description": "今年聖誕，Jo Malone London 將 Gift Man 化身為品牌的佳節送禮驚喜使者， 搭乘充滿英倫風情的復古禮物車穿梭城市，把 Jo Malone London 最具代表性的英倫送禮藝術與佳節喜悅帶到大家身邊。 迎接年末送禮季，Jo Malone London 攜手 LINE 購物串聯線上與線下購物體驗， …"
+  },
+  "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》展覽商店": {
+   "image": "https://files.huashan1914.com/BN-11.jpg",
+   "hours": "10:00-21:00",
+   "price": "",
+   "description": "《與幾米頭碰頭》全境式沉浸互動展聖誕夜開展！展覽商店同步揭幕，月亮與小男孩入口處迎賓 集結展覽獨家與首發新品，推限定拍貼機與27款聯名盲抽卡機，商店持展覽票享95折 《與幾米頭碰頭》全境式沉浸互動展於2026年12月24日在華山正式開展，展覽商店也於同日揭幕！展期橫跨聖誕節、跨年與農曆新年，正值人們交換祝福的歲末年初；…"
   }
  }
 }
