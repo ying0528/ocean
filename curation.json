@@ -142,7 +142,8 @@
   "w-8c8e40181a": "hidden",
   "w-c113c9cfef": "approved",
   "w-316aef61c3": "approved",
-  "tainex-722ac61964b7": "hidden"
+  "tainex-722ac61964b7": "hidden",
+  "w-bed6ff1784": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -998,6 +999,25 @@
    "link": "https://news.ltn.com.tw/news/life/breakingnews/5661849",
    "ig": "",
    "description": ""
+  },
+  "w-bed6ff1784": {
+   "title": "攤玩聖誕市集",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-20",
+   "venue": "西門町電影公園",
+   "hours": "14:00-20:00",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpytsar7840.jpg",
+   "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "ig": "",
+   "description": "",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
