@@ -1,0 +1,592 @@
+{
+ "weekStart": "2026-12-16",
+ "weekEnd": "2026-12-20",
+ "coverDate": "12/18-12/20",
+ "publishDate": "2026-12-16",
+ "title": "12/18-12/20",
+ "createdAt": "2026-12-16T10:37:00.952Z",
+ "filter": "這段期間有開的",
+ "canvaDesign": "DAHdSk9DbOA",
+ "template": {
+  "cover": 18,
+  "cover12": 19,
+  "itinerary": 20,
+  "perPage": 2
+ },
+ "stops": [
+  {
+   "no": 1,
+   "place": "華山1914文創園區",
+   "label": "華山文創園區",
+   "time": "",
+   "events": [
+    {
+     "id": "huashan-91f488daad11",
+     "title": "三麗鷗閨蜜好時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-03-01",
+     "period": "12/17-3/1",
+     "hours": "11:00-20:00",
+     "price": "免費",
+     "venue": "華山文創園區 西4館 包裝工場",
+     "venueLabel": "華山文創園區 西4館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
+     "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74fc4baa336f",
+     "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-31",
+     "period": "12/17-1/31",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7A館 維修工場",
+     "venueLabel": "華山文創園區 中7A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+     "ig": ""
+    },
+    {
+     "id": "huashan-fc24896207b4",
+     "title": "San-X Universe Happiness to You",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "12/18-4/6",
+     "hours": "11:00-18:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7B館 維修工場",
+     "venueLabel": "華山文創園區 中7B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
+     "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+     "ig": "https://www.instagram.com/p/Df6LCN6k7EU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-eb26ed297f34",
+     "title": "「Chiikawa Clinic」華山快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-01-10",
+     "period": "12/18-1/10",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "華山文創園區 中2館",
+     "venueLabel": "華山文創園區 中2館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+     "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
+     "ig": "https://www.instagram.com/p/DggzCyGkzT_/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "huashan-c692d07cb91e",
+     "title": "史努比的英倫漫時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "12/18-4/6",
+     "hours": "10:30-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中4A館",
+     "venueLabel": "華山文創園區 中4A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%A1%8C%E9%8A%B7-%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA-1125%E6%9B%B4%E6%96%B0_1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店",
+     "ig": "https://www.instagram.com/p/Dgy0f1OB-Rh/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-280eee820f8c",
+     "title": "真珠美人魚 POP-UP SHOP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "12/18-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中5B館 鍋爐室",
+     "venueLabel": "華山文創園區 中5B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
+     "ig": "https://www.instagram.com/p/Df1X2yrPb-n/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-44204796b4c1",
+     "title": "Jo Malone London Gift man 聖誕快閃",
+     "type": "快閃店",
+     "tags": [
+      "藝文"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 金八廣場",
+     "venueLabel": "華山文創園區",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83.jpg",
+     "link": "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃",
+     "ig": ""
+    },
+    {
+     "id": "huashan-1115a873666f",
+     "title": "LINE Rangers 銀河特派任務－多慧應援作戰",
+     "type": "市集&活動",
+     "tags": [
+      "藝文"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "10:00-17:00",
+     "price": "",
+     "venue": "華山文創園區 華山劇場",
+     "venueLabel": "華山文創園區",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/web_1_banner1600x700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/LINE Rangers",
+     "ig": ""
+    },
+    {
+     "id": "huashan-fff3528d9b81",
+     "title": "散步遊者市集 新歲與歡慶",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "12:00-18:30",
+     "price": "",
+     "venue": "華山文創園區 忠孝三角",
+     "venueLabel": "華山文創園區",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85_banner-1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶",
+     "ig": ""
+    },
+    {
+     "id": "huashan-eeac731033f7",
+     "title": "死亡筆記本【正義的對決】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "12/19-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 西1館 第二乾餾場",
+     "venueLabel": "華山文創園區 西1館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
+     "link": "https://deathnote.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfZiTy6vuvT/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-dd0edd7b71bb",
+     "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "12/19-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 中4B館 米酒作業場",
+     "venueLabel": "華山文創園區 中4B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96-1920x1080.jpg",
+     "link": "https://kusuriya.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfoeiKdvnDs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-ade2753c82",
+     "title": "《宅一番》動漫主場 快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "12/18-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山1914文創園區 西二館",
+     "venueLabel": "華山文創園區 西2館",
+     "image": "https://ytimg.yam.com/img/blob/20261210/1200x630/10281567.jpg",
+     "link": "https://travel.yam.com/article/141902",
+     "ig": "https://www.instagram.com/p/Dgyu3PCE5eB/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "place": "松山文創園區",
+   "label": "松山文創園區",
+   "time": "",
+   "events": [
+    {
+     "id": "w-c113c9cfef",
+     "title": "好日市集「聖誕節的形狀」",
+     "type": "市集&活動",
+     "tags": [
+      "藝文"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "13:00-19:00",
+     "price": "",
+     "venue": "松山文創園區 文創大街",
+     "venueLabel": "松山文創園區 文創大街",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpyqrwhee62.jpg",
+     "link": "https://gds.apothecary1969.com/web/activity/activity.jsp",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "place": "台北世貿",
+   "label": "台北世貿",
+   "time": "",
+   "events": [
+    {
+     "id": "twtc-e1ca111e2b39",
+     "title": "2026萬代卡牌嘉年華",
+     "type": "市集&活動",
+     "tags": [
+      "遊戲"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "09:00 ~ 17:00",
+     "price": "",
+     "venue": "台北世貿一館",
+     "venueLabel": "台北世貿一館",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxh98jv68g7y.jpg",
+     "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "place": "西門町",
+   "label": "西門",
+   "time": "",
+   "events": [
+    {
+     "id": "w-bed6ff1784",
+     "title": "攤玩聖誕市集",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2026-12-20",
+     "period": "12/18-12/20",
+     "hours": "14:00-20:00",
+     "price": "",
+     "venue": "西門町電影公園",
+     "venueLabel": "西門町電影公園",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpytsar7840.jpg",
+     "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+     "ig": ""
+    },
+    {
+     "id": "m-mxoi07qz",
+     "title": "《死亡筆記本》快閃活動",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-24",
+     "period": "12/17-1/24",
+     "hours": "11:00 – 21:00 (12/17 13:00入場)",
+     "price": "免費",
+     "venue": "西門地下市 第三廣場",
+     "venueLabel": "西門地下市 第三廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxohz6ft5vqd.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgwPtNaBeve/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ=="
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "place": "南港 LaLaport",
+   "label": "南港 LaLaport",
+   "time": "",
+   "events": [
+    {
+     "id": "m-mxof9zn3",
+     "title": "路遙圓創 期間限定快閃店",
+     "type": "快閃店",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-16",
+     "endDate": "2027-01-14",
+     "period": "即日起-1/14",
+     "hours": "11:00-21:30",
+     "price": "免費",
+     "venue": "南港 LaLaport 1F中央廣場",
+     "venueLabel": "南港 LaLaport 1F中央廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxof9n86msws.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "place": "新光三越 A8",
+   "label": "新光三越 A8",
+   "time": "",
+   "events": [
+    {
+     "id": "w-fc09089361",
+     "title": "《甄嬛傳》快閃店：熹妃回宮",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-15",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "依百貨營業時間",
+     "price": "免費",
+     "venue": "新光三越 A8 館 3 樓",
+     "venueLabel": "新光三越 A8 館 3 樓",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxofhpk688ym.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/h3plus.studio/"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "place": "買動漫台北旗艦店",
+   "label": "買動漫台北旗艦店",
+   "time": "",
+   "events": [
+    {
+     "id": "w-ffa049c383",
+     "title": "《棕色塵埃2》3.5週年冬季快閃店",
+     "type": "快閃店",
+     "tags": [
+      "遊戲"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-01-03",
+     "period": "12/19-1/3",
+     "hours": "平日 12:00-21:30，假日 11:00-21:30",
+     "price": "免費",
+     "venue": "買動漫台北旗艦店",
+     "venueLabel": "買動漫台北旗艦店",
+     "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/11/23205314/2026decmyacgBrownDust23point5myacgprologue01.jpg",
+     "link": "https://www.moelong.com/moelongnews/archives/70724",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "place": "美麗華",
+   "label": "美麗華",
+   "time": "",
+   "events": [
+    {
+     "id": "w-f69aa61b90",
+     "title": "斜槓職人市集：聖誕童話·冬日好時光",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "13:00-20:00",
+     "price": "",
+     "venue": "美麗華 1F 海景大道",
+     "venueLabel": "美麗華 1F 海景大道",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxiljnpfwqqa.jpg",
+     "link": "https://www.twmarket.tw/2026-12-1212-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E7%BE%8E%E9%BA%97%E8%8F%AF-%E6%96%9C%E6%A7%93%E8%81%B7%E4%BA%BA%E5%B8%82%E9%9B%86%EF%BC%9A%E8%81%96%E8%AA%95%E7%AB%A5%E8%A9%B1%C2%B7%E5%86%AC%E6%97%A5/",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "place": "圓山花博",
+   "label": "圓山花博",
+   "time": "",
+   "events": [
+    {
+     "id": "w-c641cb3e82",
+     "title": "台北風情聖誕嘉年華 飛行船市集",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "12:00-20:00",
+     "price": "",
+     "venue": "圓山花博公園 入口廣場",
+     "venueLabel": "圓山花博公園 入口廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpyvnmrua2v.jpg",
+     "link": "https://www.twmarket.tw/2026-12-1912-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E5%9C%93%E5%B1%B1%E8%8A%B1%E5%8D%9A%E5%85%A5%E5%8F%A3%E5%BB%A3%E5%A0%B4-%E5%8F%B0%E5%8C%97%E9%A2%A8%E6%83%85%E8%81%96%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF/",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "place": "臺北流行音樂中心",
+   "label": "臺北流行音樂中心",
+   "time": "",
+   "events": [
+    {
+     "id": "w-316aef61c3",
+     "title": "2026 北流耶誕小鎮",
+     "type": "市集&活動",
+     "tags": [
+      "音樂"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2026-12-20",
+     "period": "12/19-12/20",
+     "hours": "13:00-22:00",
+     "price": "免費",
+     "venue": "臺北流行音樂中心 陽光廣場",
+     "venueLabel": "臺北流行音樂中心 陽光廣場",
+     "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661849_1_1.jpg",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5661849",
+     "ig": ""
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "type": "cover"
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-91f488daad11",
+    "huashan-74fc4baa336f"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-fc24896207b4",
+    "huashan-eb26ed297f34"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-c692d07cb91e",
+    "huashan-280eee820f8c"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-44204796b4c1",
+    "huashan-1115a873666f"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-fff3528d9b81",
+    "huashan-eeac731033f7"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-dd0edd7b71bb",
+    "w-ade2753c82"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-c113c9cfef",
+    "twtc-e1ca111e2b39"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-bed6ff1784",
+    "m-mxoi07qz"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "m-mxof9zn3",
+    "w-fc09089361"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-ffa049c383",
+    "w-f69aa61b90"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-c641cb3e82",
+    "w-316aef61c3"
+   ]
+  }
+ ],
+ "coverPage": 19,
+ "coverSlots": 12,
+ "coverImages": [
+  "huashan-91f488daad11",
+  "huashan-74fc4baa336f",
+  "huashan-fc24896207b4",
+  "huashan-eb26ed297f34",
+  "huashan-c692d07cb91e",
+  "huashan-280eee820f8c",
+  "huashan-eeac731033f7",
+  "twtc-e1ca111e2b39",
+  "w-fc09089361",
+  "w-ffa049c383",
+  "huashan-fff3528d9b81",
+  "huashan-dd0edd7b71bb"
+ ]
+}
