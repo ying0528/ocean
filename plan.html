@@ -106,7 +106,7 @@
   </div>
 
   <section class="step">
-    <h2>4. 貼文分頁預覽 <small>封面放前 6 個活動的圖；行程頁一頁 2 個活動</small></h2>
+    <h2>4. 貼文分頁預覽 <small>封面放前 6 個活動的圖（超過 12 個活動改用 12 圖封面）；行程頁一頁 2 個活動</small></h2>
     <div class="pages" id="pages"></div>
     <div id="checks"></div>
     <div class="row" style="margin-top:10px">
@@ -271,7 +271,7 @@ function buildPlan(){
   const pub=d($("#pub").value);
   const plan={weekStart:$("#ws").value,weekEnd:$("#we").value,coverDate:$("#title").value.trim(),publishDate:$("#pub").value,
     title:$("#title").value.trim(),createdAt:new Date().toISOString(),
-    filter:mode==="only"?"只看本週末":"這段期間有開的",canvaDesign:"DAHdSk9DbOA",template:{cover:18,itinerary:19,perPage:2},stops:[],pages:[{type:"cover"}]};
+    filter:mode==="only"?"只看本週末":"這段期間有開的",canvaDesign:"DAHdSk9DbOA",template:{cover:18,cover12:19,itinerary:20,perPage:2},stops:[],pages:[{type:"cover"}]};
   stops.forEach((s,i)=>{
     const evs=stopEvents(s).filter(e=>s.picked.has(e.id))
       .map(e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e,pub),
@@ -280,7 +280,10 @@ function buildPlan(){
   });
   // 範本：行程頁一頁 2 個活動，照行程順序接著排
   const all=plan.stops.flatMap(s=>s.events.map(e=>e.id));
-  plan.coverImages=all.slice(0,6);
+  // 活動超過 12 個用第 19 頁（12 張圖的封面），否則用第 18 頁（6 張圖）
+  const big=all.length>12;
+  plan.coverPage=big?19:18;
+  plan.coverImages=all.slice(0,big?12:6);
   for(let k=0;k<all.length;k+=2)plan.pages.push({type:"itinerary",eventIds:all.slice(k,k+2)});
   return plan;
 }
@@ -288,7 +291,7 @@ function buildPlan(){
 function renderPages(){
   const plan=buildPlan(), byId=new Map(plan.stops.flatMap(s=>s.events).map(e=>[e.id,e]));
   $("#pages").innerHTML=plan.pages.map((p,i)=>{
-    if(p.type==="cover")return `<div class="pg cover"><b>封面</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
+    if(p.type==="cover")return `<div class="pg cover"><b>封面（${plan.coverImages.length} 張圖）</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
     return `<div class="pg"><b>行程</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
@@ -320,7 +323,7 @@ function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan())
 function renderAll(){renderPlaces();renderStops();renderPages()}
 
 function instruction(path){
-  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用第18頁封面、第19頁行程範本，先給我看預覽再存檔。`;
+  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用範本（活動 12 個以內用第18頁封面、超過 12 個用第19頁 12 圖封面，行程用第20頁），，先給我看預覽再存檔。`;
 }
 async function save(){
   const plan=buildPlan(), path=`plans/${plan.weekStart||"plan"}.json`;
