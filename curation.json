@@ -143,7 +143,8 @@
   "w-c113c9cfef": "approved",
   "w-316aef61c3": "approved",
   "tainex-722ac61964b7": "hidden",
-  "w-bed6ff1784": "approved"
+  "w-bed6ff1784": "approved",
+  "w-c641cb3e82": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1014,6 +1015,25 @@
    "price": "",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpytsar7840.jpg",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "ig": "",
+   "description": "",
+   "frozen": true,
+   "manual": true
+  },
+  "w-c641cb3e82": {
+   "title": "台北風情聖誕嘉年華 飛行船市集",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "venue": "圓山花博公園 入口廣場",
+   "hours": "12:00-20:00",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpyvnmrua2v.jpg",
+   "link": "https://www.twmarket.tw/2026-12-1912-20-%E5%8F%B0%E5%8C%97%E5%B8%82-%E5%9C%93%E5%B1%B1%E8%8A%B1%E5%8D%9A%E5%85%A5%E5%8F%A3%E5%BB%A3%E5%A0%B4-%E5%8F%B0%E5%8C%97%E9%A2%A8%E6%83%85%E8%81%96%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF/",
    "ig": "",
    "description": "",
    "frozen": true,
