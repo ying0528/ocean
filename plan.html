@@ -38,6 +38,8 @@
   .ev:first-of-type{border-top:0}
   .ev img{width:44px;height:44px;object-fit:cover;border-radius:6px;flex:none;background:#eee}
   .ev .noimg{width:44px;height:44px;border-radius:6px;flex:none;background:#f1e3df;color:var(--warn);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center}
+  .ev .grip{flex:none;cursor:grab;touch-action:none;user-select:none;color:var(--muted);font-size:18px;line-height:44px;padding:0 4px}
+  .ev.dragging{opacity:.55;background:#eef3fb;border-radius:8px}
   .ev .meta{color:var(--muted);font-size:12.5px}
   .tag{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:999px;color:#fff;margin-right:4px}
   .t-展覽{background:var(--t-ex)}.t-快閃店{background:var(--t-pop)}.t-市集\&活動{background:var(--t-mkt)}.t-聯名{background:var(--t-col)}
@@ -216,10 +218,10 @@ function visible(){
   return EVENTS.filter(inWindow).filter(e=>(!ftype||e.type===ftype)&&(!ftag||(e.tags||["其他"]).includes(ftag))).filter(e=>!q||(e.title+" "+(e.venue||"")+" "+e.place).toLowerCase().includes(q));
 }
 
-function evRow(e,checkbox,checked){
+function evRow(e,checkbox,checked,grip){
   const img=safeUrl(e.image);
   const miss=[!e.hours&&"營業時間",!e.price&&"票價"].filter(Boolean);
-  return `<label class="ev">${checkbox?`<input type="checkbox" data-id="${esc(e.id)}" ${checked?"checked":""}>`:""}
+  return `<label class="ev" data-eid="${esc(e.id)}">${grip?`<span class="grip" title="拖曳調整順序">⠿</span>`:""}${checkbox?`<input type="checkbox" data-id="${esc(e.id)}" ${checked?"checked":""}>`:""}
     ${img?`<img src="${esc(img)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:`<span class="noimg">缺圖</span>`}
     <span><span class="tag t-${esc(e.type)}">${esc(e.type)}</span>${esc(e.title)}
       <div class="meta">${esc(period(e))}｜${esc(e.venue||"")}</div>
@@ -239,10 +241,16 @@ function renderPlaces(){
     :`<div class="empty">這段日期沒有已上架的活動。可以改成「這段期間有開的」或調整日期。</div>`;
 }
 
+// 同一站的活動照拖曳後的順序排（沒排過的照原本順序接在後面）
+function stopEvents(s){
+  const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)), ord=s.order||[];
+  const pos=id=>{const i=ord.indexOf(id);return i<0?1e6:i};
+  return evs.map((e,i)=>[e,i]).sort((a,b)=>pos(a[0].id)-pos(b[0].id)||a[1]-b[1]).map(x=>x[0]);
+}
 function renderStops(){
   if(!stops.length){$("#stops").innerHTML=`<div class="empty">從左邊按「加入行程」。</div>`;return}
   $("#stops").innerHTML=stops.map((s,i)=>{
-    const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e));
+    const evs=stopEvents(s);
     return `<div class="stop" data-i="${i}">
       <div class="sh"><span class="no">${i+1}</span>
         <input class="pl" value="${esc(s.label)}" data-f="label" title="頁面上顯示的地點名稱">
@@ -251,7 +259,7 @@ function renderStops(){
         <button class="ghost" data-mv="1" ${i===stops.length-1?"disabled":""}>↓</button>
         <button class="ghost" data-rm="1">移除</button>
         <button class="ghost" data-all="1">全選</button><button class="ghost" data-all="0">全不選</button></div>
-      ${evs.map(e=>evRow(e,true,s.picked.has(e.id))).join("")||`<div class="empty">這段日期這裡沒有活動</div>`}</div>`;
+      ${evs.map(e=>evRow(e,true,s.picked.has(e.id),true)).join("")||`<div class="empty">這段日期這裡沒有活動</div>`}</div>`;
   }).join("");
 }
 
@@ -265,7 +273,7 @@ function buildPlan(){
     title:$("#title").value.trim(),createdAt:new Date().toISOString(),
     filter:mode==="only"?"只看本週末":"這段期間有開的",canvaDesign:"DAHdSk9DbOA",template:{cover:18,itinerary:19,perPage:2},stops:[],pages:[{type:"cover"}]};
   stops.forEach((s,i)=>{
-    const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)&&s.picked.has(e.id))
+    const evs=stopEvents(s).filter(e=>s.picked.has(e.id))
       .map(e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e,pub),
         hours:e.hours||"",price:e.price||"",venue:e.venue||"",venueLabel:venueLabel(e.venue),image:e.image||"",link:e.link||"",ig:e.ig||""}));
     plan.stops.push({no:i+1,place:s.place,label:s.label,time:s.time||"",events:evs});
@@ -348,6 +356,27 @@ function hint(){
     ?`只列出活動日期整個落在 ${ws?md(ws):"?"}–${we?md(we):"?"} 之內的（例如只開 12/12–12/13 的快閃）。`
     :`列出 ${ws?md(ws):"?"}–${we?md(we):"?"} 之間任何一天有開的已上架活動。`;
 }
+
+// 拖曳排序（滑鼠、手機都可以）：按住 ⠿ 上下拖
+let drag=null;
+document.addEventListener("pointerdown",e=>{
+  const g=e.target.closest(".grip");if(!g)return;
+  const row=g.closest(".ev"),st=g.closest(".stop");if(!row||!st)return;
+  e.preventDefault();drag={row,st,i:+st.dataset.i};row.classList.add("dragging");g.setPointerCapture&&g.setPointerCapture(e.pointerId);
+});
+document.addEventListener("pointermove",e=>{
+  if(!drag)return;e.preventDefault();
+  const rows=[...drag.st.querySelectorAll(".ev")].filter(r=>r!==drag.row);
+  let before=null;for(const r of rows){const b=r.getBoundingClientRect();if(e.clientY<b.top+b.height/2){before=r;break}}
+  if(before)before.parentNode.insertBefore(drag.row,before);else if(rows.length)rows[rows.length-1].after(drag.row);
+},{passive:false});
+function endDrag(){
+  if(!drag)return;drag.row.classList.remove("dragging");
+  stops[drag.i].order=[...drag.st.querySelectorAll(".ev")].map(r=>r.dataset.eid);
+  drag=null;renderPages();
+}
+document.addEventListener("pointerup",endDrag);document.addEventListener("pointercancel",endDrag);
+document.addEventListener("click",e=>{if(e.target.closest(".grip"))e.preventDefault()},true);
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
