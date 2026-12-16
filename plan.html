@@ -114,6 +114,11 @@
     </div>
   </section>
 </div>
+<section class="step" style="max-width:inherit">
+  <h2>5. 貼文文案 <small>依選好的行程自動產生，可以先在框裡修改再複製</small></h2>
+  <textarea id="caption" rows="18" style="width:100%;font:inherit;line-height:1.6;padding:10px;border-radius:10px;border:1.5px solid var(--line)"></textarea>
+  <div class="row" style="margin-top:8px"><button class="primary" id="capBtn">複製文案</button> <button class="ghost" id="capReset">依目前行程重新產生</button></div>
+</section>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -288,9 +293,22 @@ function renderPages(){
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
   const blocking=plan.stops.length<2||plan.stops.some(s=>!s.events.length)||noImg.length>0;
   $("#saveBtn").disabled=blocking||!token(); $("#copyBtn").disabled=blocking;
+  renderCaption();
   $("#saveHint").textContent=!token()?"儲存需要先登入管理模式（管理網址 admin.html）":"";
 }
 
+// IG 貼文文案（格式照海風月刊固定版本）
+function caption(plan){
+  const lines=[`【${plan.coverDate||""}雙北活動懶人包】`,""];
+  for(const s of plan.stops){ if(!s.events.length)continue;
+    lines.push(`📍${s.label||s.place}`); for(const e of s.events)lines.push(`▶${e.title}`); lines.push(""); }
+  lines.push("(相關資訊如有錯誤，請以活動官網為準)","————————","展覽•快閃•活動•市集","分享自己感興趣的精選活動",
+    "如果我們喜好一致就追蹤起來吧!","👉月底更：當月展覽、當月快閃店","👉不定期週更：每週週末限定活動","👉其他：展覽速逛、探店",
+    "#快閃店 #假日活動 #台北景點 #新北景點 #台北活動");
+  return lines.join("\n");
+}
+let capEdited=false;
+function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan()); }
 function renderAll(){renderPlaces();renderStops();renderPages()}
 
 function instruction(path){
@@ -337,7 +355,7 @@ document.addEventListener("click",e=>{
   if(t.parentElement&&t.parentElement.id==="tagsSeg"){ftag=t.dataset.g;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));renderPlaces();return}
   if(t.parentElement&&t.parentElement.id==="mode"){mode=t.dataset.m;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));hint();renderAll();return}
   if(t.dataset.add){const p=t.dataset.add;const ids=visible().filter(x=>x.place===p).map(x=>x.id); // 依目前的類型／細類篩選預先勾選
-    stops.push({place:p,label:p,time:"",picked:new Set(ids)});renderAll();return}
+    stops.push({place:p,label:p.replace("華山1914文創園區","華山文創園區"),time:"",picked:new Set(ids)});renderAll();return}
   const st=t.closest(".stop");
   if(st){const i=+st.dataset.i;
     if(t.dataset.rm){stops.splice(i,1)}
@@ -346,6 +364,8 @@ document.addEventListener("click",e=>{
     renderAll();return}
   if(t.id==="saveBtn")save();
   if(t.id==="copyBtn")copyOnly();
+  if(t.id==="capReset"){capEdited=false;renderCaption();return}
+  if(t.id==="capBtn"){navigator.clipboard.writeText($("#caption").value).then(()=>toast("文案已複製"),()=>{$("#caption").select();toast("請長按選取後複製")})}
 });
 document.addEventListener("change",e=>{
   const st=e.target.closest(".stop");
@@ -357,6 +377,7 @@ document.addEventListener("input",e=>{
   const st=e.target.closest(".stop");
   if(st&&e.target.dataset.f){stops[+st.dataset.i][e.target.dataset.f]=e.target.value;renderPages()}
   if(e.target.id==="q")renderPlaces();
+  if(e.target.id==="caption")capEdited=true;
   if(e.target.id==="title"){titleEdited=true;renderPages()}
 });
 
