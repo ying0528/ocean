@@ -95,13 +95,16 @@
       <h2>3. 行程（2–3 站） <small>每站預設帶入該地點全部活動，可取消勾選</small></h2>
       <div id="stops"><div class="empty">從左邊按「加入行程」。</div></div>
       <div class="row" style="margin-top:8px">
-        <label style="flex:1">封面標題 <input id="title" style="width:100%"></label>
+        <label style="flex:1">封面時間 <input id="title" style="width:100%" placeholder="12/18-12/20"></label>
+        <label>發布時間 <input type="date" id="pub"></label>
+      </div>
+      <div class="sub" style="color:var(--muted);margin-top:4px">封面時間只是封面上的字；發布那天已經開始的活動，日期會寫成「即日起-結束日」。
       </div>
     </section>
   </div>
 
   <section class="step">
-    <h2>4. 貼文分頁預覽 <small>同一地點一頁最多 3 個活動；4 個拆成 2＋2</small></h2>
+    <h2>4. 貼文分頁預覽 <small>封面放前 6 個活動的圖；行程頁一頁 2 個活動</small></h2>
     <div class="pages" id="pages"></div>
     <div id="checks"></div>
     <div class="row" style="margin-top:10px">
@@ -129,9 +132,10 @@ function md(dt){return `${dt.getMonth()+1}/${dt.getDate()}`}
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
 function b64(str){return btoa(unescape(encodeURIComponent(str)))}
 function unb64(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
-function period(e){
+function period(e,pub){
   const s=d(e.startDate),en=d(e.endDate);
   if(!s&&!en)return"";
+  if(pub&&s&&s<=pub)return en?`即日起-${md(en)}`:"即日起";
   if(!en)return `${md(s)}-售完為止`;
   if(!s||+s===+en)return md(en);
   return `${md(s)}-${md(en)}`;
@@ -145,6 +149,11 @@ const PLACES=[
   [/R79|中山地下書街/,"誠品 R79"],[/台北地下街/,"台北地下街"],[/大巨蛋/,"臺北大巨蛋"],[/花博/,"圓山花博"],
   [/板橋大遠百|Mega City/i,"板橋大遠百"],[/林口.*(三井|Outlet)/i,"林口三井 Outlet"],[/西門/,"西門町"],[/京站/,"京站時尚廣場"],
 ];
+// 貼文上的地點：華山只寫到「館」（華山文創園區 中5B館），後面的空間名省略
+function venueLabel(v){v=v||"";
+  if(/華山/.test(v)){const m=v.match(/[東西中北南]\s*\d+\s*[A-Za-z]?\s*館|[東西中北南][一二三四五六七八九十]館/);
+    return "華山文創園區"+(m?" "+m[0].replace(/\s/g,"").replace(/^(.)([一二三四五六七八九十])館$/,(x,a,b)=>a+("一二三四五六七八九十".indexOf(b)+1)+"館"):"")}
+  return v}
 function placeOf(v){
   v=v||"";
   for(const [re,name] of PLACES) if(re.test(v)) return name;
@@ -246,25 +255,28 @@ function split(n){if(n<=3)return[n];const k=Math.ceil(n/3),base=Math.floor(n/k),
 
 function buildPlan(){
   const [ws,we]=win();
-  const plan={weekStart:$("#ws").value,weekEnd:$("#we").value,title:$("#title").value.trim(),createdAt:new Date().toISOString(),
-    filter:mode==="only"?"只看本週末":"這段期間有開的",canvaDesign:"DAHdSk9DbOA",stops:[],pages:[{type:"cover"}]};
+  const pub=d($("#pub").value);
+  const plan={weekStart:$("#ws").value,weekEnd:$("#we").value,coverDate:$("#title").value.trim(),publishDate:$("#pub").value,
+    title:$("#title").value.trim(),createdAt:new Date().toISOString(),
+    filter:mode==="only"?"只看本週末":"這段期間有開的",canvaDesign:"DAHdSk9DbOA",template:{cover:18,itinerary:19,perPage:2},stops:[],pages:[{type:"cover"}]};
   stops.forEach((s,i)=>{
     const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)&&s.picked.has(e.id))
-      .map(e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e),
-        hours:e.hours||"",price:e.price||"",venue:e.venue||"",image:e.image||"",link:e.link||"",ig:e.ig||""}));
+      .map(e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e,pub),
+        hours:e.hours||"",price:e.price||"",venue:e.venue||"",venueLabel:venueLabel(e.venue),image:e.image||"",link:e.link||"",ig:e.ig||""}));
     plan.stops.push({no:i+1,place:s.place,label:s.label,time:s.time||"",events:evs});
-    const sizes=split(evs.length);let k=0;
-    sizes.forEach((n,j)=>{plan.pages.push({type:"stop",stop:i+1,part:j+1,of:sizes.length,eventIds:evs.slice(k,k+n).map(e=>e.id)});k+=n});
   });
+  // 範本：行程頁一頁 2 個活動，照行程順序接著排
+  const all=plan.stops.flatMap(s=>s.events.map(e=>e.id));
+  plan.coverImages=all.slice(0,6);
+  for(let k=0;k<all.length;k+=2)plan.pages.push({type:"itinerary",eventIds:all.slice(k,k+2)});
   return plan;
 }
 
 function renderPages(){
   const plan=buildPlan(), byId=new Map(plan.stops.flatMap(s=>s.events).map(e=>[e.id,e]));
   $("#pages").innerHTML=plan.pages.map((p,i)=>{
-    if(p.type==="cover")return `<div class="pg cover"><b>封面</b>${esc(plan.title||"（標題）")}<br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
-    const s=plan.stops[p.stop-1];
-    return `<div class="pg"><b>${s.no}. ${esc(s.label)}${p.of>1?` ${p.part}/${p.of}`:""}</b><ol>${p.eventIds.map(id=>`<li>${esc(byId.get(id).title)}</li>`).join("")}</ol><span class="pno">P${i+1}</span></div>`;
+    if(p.type==="cover")return `<div class="pg cover"><b>封面</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
+    return `<div class="pg"><b>行程</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
   if(plan.stops.length<2)probs.push("行程至少要 2 個地點");
@@ -282,7 +294,7 @@ function renderPages(){
 function renderAll(){renderPlaces();renderStops();renderPages()}
 
 function instruction(path){
-  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），用版型B、先給我看預覽再存檔。`;
+  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用第18頁封面、第19頁行程範本，先給我看預覽再存檔。`;
 }
 async function save(){
   const plan=buildPlan(), path=`plans/${plan.weekStart||"plan"}.json`;
@@ -308,7 +320,9 @@ function defaults(){
   const t=new Date();t.setHours(0,0,0,0);
   const sun=new Date(t);sun.setDate(t.getDate()+((7-t.getDay())%7));
   $("#ws").value=iso(t);$("#we").value=iso(sun);
-  $("#title").value=`${md(t)}-${md(sun)} 週末半日行程`;
+  const fri=new Date(sun);fri.setDate(sun.getDate()-2);
+  $("#title").value=`${md(fri)}-${md(sun)}`;
+  $("#pub").value=iso(t);
 }
 function hint(){
   const [ws,we]=win();
@@ -336,7 +350,8 @@ document.addEventListener("click",e=>{
 document.addEventListener("change",e=>{
   const st=e.target.closest(".stop");
   if(st&&e.target.type==="checkbox"){const s=stops[+st.dataset.i];e.target.checked?s.picked.add(e.target.dataset.id):s.picked.delete(e.target.dataset.id);renderPages()}
-  if(e.target.id==="ws"||e.target.id==="we"){const [a,b]=win();if(!titleEdited&&a&&b)$("#title").value=`${md(a)}-${md(b)} 週末半日行程`;hint();renderAll()}
+  if(e.target.id==="ws"||e.target.id==="we"){const [a,b]=win();hint();renderAll()}
+  if(e.target.id==="pub")renderPages();
 });
 document.addEventListener("input",e=>{
   const st=e.target.closest(".stop");
