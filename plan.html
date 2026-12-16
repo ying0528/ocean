@@ -40,6 +40,12 @@
   .ev .noimg{width:44px;height:44px;border-radius:6px;flex:none;background:#f1e3df;color:var(--warn);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center}
   .ev .grip{flex:none;cursor:grab;touch-action:none;user-select:none;color:var(--muted);font-size:18px;line-height:44px;padding:0 4px}
   .ev.dragging{opacity:.55;background:#eef3fb;border-radius:8px}
+  .cp{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+  .cp button{position:relative;padding:0;border:2.5px solid transparent;border-radius:8px;background:none;width:76px;height:76px;overflow:hidden;cursor:pointer}
+  .cp button img{width:100%;height:100%;object-fit:cover;display:block}
+  .cp button.on{border-color:var(--navy)}
+  .cp button .n{position:absolute;top:3px;left:3px;background:var(--navy);color:#fff;border-radius:50%;width:22px;height:22px;font-size:12px;line-height:22px;text-align:center}
+  .cp button:not(.on) img{opacity:.55}
   .ev .meta{color:var(--muted);font-size:12.5px}
   .tag{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:999px;color:#fff;margin-right:4px}
   .t-展覽{background:var(--t-ex)}.t-快閃店{background:var(--t-pop)}.t-市集\&活動{background:var(--t-mkt)}.t-聯名{background:var(--t-col)}
@@ -106,7 +112,8 @@
   </div>
 
   <section class="step">
-    <h2>4. 貼文分頁預覽 <small>封面放前 6 個活動的圖（超過 12 個活動改用 12 圖封面）；行程頁一頁 2 個活動</small></h2>
+    <h2>4. 貼文分頁預覽 <small>封面圖自己點選（6 張；超過 12 個活動改用 12 圖封面）；行程頁一頁 2 個活動</small></h2>
+    <div id="coverPick"></div>
     <div class="pages" id="pages"></div>
     <div id="checks"></div>
     <div class="row" style="margin-top:10px">
@@ -283,15 +290,19 @@ function buildPlan(){
   // 活動超過 12 個用第 19 頁（12 張圖的封面），否則用第 18 頁（6 張圖）
   const big=all.length>12;
   plan.coverPage=big?19:18;
-  plan.coverImages=all.slice(0,big?12:6);
+  const picked=new Set(all);
+  coverSel=coverSel.filter(id=>picked.has(id));
+  plan.coverSlots=big?12:6;
+  plan.coverImages=coverSel.slice(0,plan.coverSlots);   // 照點選順序放進封面格子
   for(let k=0;k<all.length;k+=2)plan.pages.push({type:"itinerary",eventIds:all.slice(k,k+2)});
   return plan;
 }
 
 function renderPages(){
   const plan=buildPlan(), byId=new Map(plan.stops.flatMap(s=>s.events).map(e=>[e.id,e]));
+  renderCoverPick(plan,byId);
   $("#pages").innerHTML=plan.pages.map((p,i)=>{
-    if(p.type==="cover")return `<div class="pg cover"><b>封面（${plan.coverImages.length} 張圖）</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
+    if(p.type==="cover")return `<div class="pg cover"><b>封面（${plan.coverImages.length}/${plan.coverSlots} 張圖）</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
     return `<div class="pg"><b>行程</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
@@ -301,8 +312,10 @@ function renderPages(){
   if(noImg.length)probs.push(`缺圖片（每個活動都要有圖）：${noImg.join("、")}——請先到活動雷達按「編輯」，從相簿選圖或直接貼上圖片`);
   const noInfo=evs.filter(e=>!e.hours||!e.price).map(e=>e.title);
   if(noInfo.length)probs.push(`缺營業時間或票價：${noInfo.join("、")}（可以先送，Claude 會再查；查不到會標「請確認」）`);
+  const coverShort=evs.length>0&&plan.coverImages.length<Math.min(plan.coverSlots,evs.length);
+  if(coverShort)probs.push(`封面圖片還沒選滿：${plan.coverImages.length}／${plan.coverSlots}`);
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
-  const blocking=plan.stops.length<2||plan.stops.some(s=>!s.events.length)||noImg.length>0;
+  const blocking=plan.stops.length<2||plan.stops.some(s=>!s.events.length)||noImg.length>0||coverShort;
   $("#saveBtn").disabled=blocking||!token(); $("#copyBtn").disabled=blocking;
   renderCaption();
   $("#saveHint").textContent=!token()?"儲存需要先登入管理模式（管理網址 admin.html）":"";
@@ -318,7 +331,15 @@ function caption(plan){
     "#快閃店 #假日活動 #台北景點 #新北景點 #台北活動");
   return lines.join("\n");
 }
-let capEdited=false;
+let capEdited=false, coverSel=[];
+// 封面圖：自己點選，點的順序＝封面格子順序（左上→右）
+function renderCoverPick(plan,byId){
+  const evs=plan.stops.flatMap(s=>s.events), N=plan.coverSlots;
+  if(!evs.length){$("#coverPick").innerHTML="";return}
+  $("#coverPick").innerHTML=`<div class="sub"><b>選封面圖片</b>：已選 ${plan.coverImages.length}／${N}（照點的順序放，再點一次取消）</div>
+    <div class="cp">${evs.map(e=>{const k=coverSel.indexOf(e.id);const img=safeUrl(e.image);
+      return `<button data-cov="${esc(e.id)}" class="${k>=0?"on":""}" title="${esc(e.title)}">${img?`<img src="${esc(img)}" alt="" referrerpolicy="no-referrer">`:`<span class="noimg">缺圖</span>`}${k>=0?`<span class="n">${k+1}</span>`:""}</button>`}).join("")}</div>`;
+}
 function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan()); }
 function renderAll(){renderPlaces();renderStops();renderPages()}
 
@@ -396,6 +417,9 @@ document.addEventListener("click",e=>{
     renderAll();return}
   if(t.id==="saveBtn")save();
   if(t.id==="copyBtn")copyOnly();
+  if(t.dataset.cov){const id=t.dataset.cov,k=coverSel.indexOf(id),N=buildPlan().coverSlots;
+    if(k>=0)coverSel.splice(k,1);else if(coverSel.length<N)coverSel.push(id);else{toast(`封面最多 ${N} 張，先點掉一張再選`);return}
+    renderPages();return}
   if(t.id==="capReset"){capEdited=false;renderCaption();return}
   if(t.id==="capBtn"){navigator.clipboard.writeText($("#caption").value).then(()=>toast("文案已複製"),()=>{$("#caption").select();toast("請長按選取後複製")})}
 });
