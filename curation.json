@@ -140,7 +140,8 @@
   "m-mxoi07qz": "approved",
   "w-36e5576341": "hidden",
   "w-8c8e40181a": "hidden",
-  "w-c113c9cfef": "approved"
+  "w-c113c9cfef": "approved",
+  "w-316aef61c3": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -978,6 +979,24 @@
    "description": "",
    "frozen": true,
    "manual": true
+  },
+  "w-316aef61c3": {
+   "frozen": true,
+   "title": "2026 北流耶誕小鎮",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "venue": "臺北流行音樂中心 陽光廣場",
+   "hours": "13:00-22:00",
+   "price": "免費",
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661849_1_1.jpg",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5661849",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
