@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-16",
  "events": [
   {
    "id": "w-53b2a5e2e7",
@@ -1577,6 +1577,195 @@
    "city": "臺北市",
    "link": "https://www.marieclaire.com.tw/lifestyle/taste/97500",
    "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B151A7BDD4DE1796545147.jpeg",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-2cac6eff41",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "2026新北歡樂耶誕城",
+   "type": "市集&活動",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "hours": "17:30-23:00",
+   "price": "",
+   "venue": "新北市民廣場、板橋車站站前廣場、萬坪公園、府中廣場",
+   "city": "新北市",
+   "link": "https://news.tvbs.com.tw/travel/4039630",
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a1d482-8600-72d7-8c47-c7cb6a5e0e94.jpg?t=16x9&c=0,0,1200,675&w=1200&h=675",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-53e0376a75",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "新北歡樂耶誕城 萌幻市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "hours": "市民廣場、站前廣場每日11:00-22:00；板橋站南廣場平日15:00-22:00、假日11:00-22:00；府中廣場週末14:00-22:00",
+   "price": "",
+   "venue": "新北市民廣場、板橋車站站前廣場、捷運環狀線板橋站南廣場、府中廣場",
+   "city": "新北市",
+   "link": "https://news.ltn.com.tw/news/NewTaipei/breakingnews/5636276",
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/10/5636276_2_1.jpg",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-f25a03009c",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "RE:START 新板誠品耶誕市集",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "hours": "平日15:00-22:00；假日14:00-22:00",
+   "price": "",
+   "venue": "誠品生活新板店 1F 大門口半戶外廣場",
+   "city": "新北市",
+   "link": "https://www.twmarket.tw/2026-11-1312-27-%E6%96%B0%E5%8C%97%E5%B8%82-%E8%AA%A0%E5%93%81%E6%96%B0%E6%9D%BF%E5%BA%97-restart-%E5%B8%82%E9%9B%86%E5%93%81%E7%89%8C%E6%8B%9B%E5%8B%9F/",
+   "image": "",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-80270898ae",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "2026 五股夏綠地耶誕嘉年華",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "hours": "17:30起",
+   "price": "",
+   "venue": "五股環保藝術公園",
+   "city": "新北市",
+   "link": "https://supertaste.tvbs.com.tw/hot/362651",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a217448ef873e4994ff40073f60162.jpg",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-57086f5656",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "2026臺北耶誕愛無限",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-03",
+   "endDate": "2027-01-01",
+   "hours": "17:00-22:00",
+   "price": "",
+   "venue": "大安森林公園、捷運大安森林公園站陽光大廳",
+   "city": "臺北市",
+   "link": "https://supertaste.tvbs.com.tw/hot/362792",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a23fff320172ae8f4a790c176b84c1.jpg",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-d2ecbca717",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "2026繽紛耶誕玩台北",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-05",
+   "endDate": "2027-01-03",
+   "hours": "依百貨營業時間",
+   "price": "",
+   "venue": "臺北市17大百貨、市府東門廣場",
+   "city": "臺北市",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5663845",
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/05/5663845_2_1.jpg",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-63a9b5d129",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "2026公館聖誕季「誕願與你 奇遇水博」",
+   "type": "市集&活動",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-31",
+   "hours": "週二至週四09:00-20:00；週五至週日09:00-21:00（週一休園）",
+   "price": "付費",
+   "venue": "臺北自來水園區",
+   "city": "臺北市",
+   "link": "https://www.peoplenews.tw/articles/lifestyle/71438",
+   "image": "https://www.peoplenews.tw/wp-content/uploads/2026/12/WLVwhesO4M79-e1796370361674.webp",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-36e5576341",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "【2026 TSO 特別企劃】國王歌手與TSO的聖誕音樂會",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-18",
+   "hours": "19:30-21:20",
+   "price": "付費",
+   "venue": "國家音樂廳",
+   "city": "臺北市",
+   "link": "https://www.opentix.life/event/2080142462134394880",
+   "image": "https://s3.resource.opentix.life/upload/program/1796355651703YFaOsVGt38.png",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-8c8e40181a",
+   "source": "每週搜尋",
+   "status": "pending",
+   "foundAt": "2026-12-16",
+   "title": "【TSO推廣系列】聖誕音樂會",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-19",
+   "hours": "19:30",
+   "price": "預約制",
+   "venue": "臺北市中山堂中正廳",
+   "city": "臺北市",
+   "link": "https://www.opentix.life/event/2118621728713228289",
+   "image": "https://s3.resource.opentix.life/upload/program/1795062465193EWbwyqf3js.jpeg",
    "description": "",
    "ig": ""
   }
