@@ -145,7 +145,8 @@
   "tainex-722ac61964b7": "hidden",
   "w-bed6ff1784": "approved",
   "w-c641cb3e82": "approved",
-  "w-83d70e4f9e": "hidden"
+  "w-83d70e4f9e": "hidden",
+  "huashan-44204796b4c1": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1058,6 +1059,24 @@
    "description": "",
    "frozen": true,
    "manual": true
+  },
+  "huashan-44204796b4c1": {
+   "frozen": true,
+   "title": "Jo Malone London Gift man 聖誕快閃",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "venue": "華山文創園區 金八廣場",
+   "hours": "11:00-19:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83.jpg",
+   "link": "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃",
+   "ig": "",
+   "description": "今年聖誕，Jo Malone London 將 Gift Man 化身為品牌的佳節送禮驚喜使者， 搭乘充滿英倫風情的復古禮物車穿梭城市，把 Jo Malone London 最具代表性的英倫送禮藝術與佳節喜悅帶到大家身邊。 迎接年末送禮季，Jo Malone London 攜手 LINE 購物串聯線上與線下購物體驗， …"
   }
  },
  "added": [
