@@ -323,7 +323,7 @@ function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan())
 function renderAll(){renderPlaces();renderStops();renderPages()}
 
 function instruction(path){
-  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用範本（活動 12 個以內用第18頁封面、超過 12 個用第19頁 12 圖封面，行程用第20頁），，先給我看預覽再存檔。`;
+  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用範本（活動 12 個以內用第18頁封面、超過 12 個用第19頁 12 圖封面，行程用第20頁），先給我看預覽再存檔。`;
 }
 async function save(){
   const plan=buildPlan(), path=`plans/${plan.weekStart||"plan"}.json`;
