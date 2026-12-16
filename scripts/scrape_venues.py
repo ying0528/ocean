@@ -6,7 +6,7 @@
 
 每筆活動會自動判斷：
   主分類 type：展覽／快閃店／市集&活動／聯名
-  細類 tags：動漫／熱門IP／藝文／音樂／遊戲／其他
+  細類 tags：動漫／熱門IP／藝文／音樂／遊戲／市集／其他
 """
 import hashlib
 import json
@@ -157,6 +157,7 @@ TAG_RULES = [
     ("熱門IP", r"Hello Kitty|HELLO KITTY|Kitty|三麗鷗|Sanrio|SANRIO|San-X|拉拉熊|角落生物|史努比|Snoopy|SNOOPY|米飛兔|Miffy|幾米|LINE FRIENDS|BT21|Mr\.? ?Donothing|麵包超人|蛋黃哥|卡娜赫拉|小熊維尼|維尼|姆明|嚕嚕米|Moomin|茶小熊|反應過激的貓|史努比|波隆那|好想兔|貓貓蟲|咖波|大耳狗|酷洛米|美樂蒂|布丁狗|MAINICHIHAMUCHIMA|早午餐兄弟|路遙圓創|ANKYUNGMANDOO|IP"),
     ("遊戲", r"卡牌|TCG|萬代|BANDAI|遊戲|電競|GAME|Game|game|SEGA|任天堂|Nintendo|PlayStation|電玩|桌遊|GAMFORCE|Steam"),
     ("音樂", r"音樂|演唱|樂團|LIVE|Live|耳機|爵士|DJ|偶像|演奏"),
+    ("市集", r"市集|[Mm]arket|MARKET"),
     ("藝文", r"藝術|藝文|設計|插畫|文創|書|攝影|美術|工藝|畢業展|文學|博物|劇|舞|沉浸|光影|手作|紙博|文具"),
 ]
 
