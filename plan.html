@@ -166,6 +166,7 @@ const PLACES=[
 // 貼文上的地點：華山只寫到「館」（華山文創園區 中5B館），後面的空間名省略
 function venueLabel(v){v=v||"";
   if(/華山/.test(v)){const m=v.match(/[東西中北南]\s*\d+\s*[A-Za-z]?\s*館|[東西中北南][一二三四五六七八九十]館/);
+    if(!m){const rest=v.replace(/^.*?園區\s*/,"").split(/[ \/／（(，,]/)[0];return "華山文創園區"+(rest?" "+rest:"")}
     return "華山文創園區"+(m?" "+m[0].replace(/\s/g,"").replace(/^(.)([一二三四五六七八九十])館$/,(x,a,b)=>a+("一二三四五六七八九十".indexOf(b)+1)+"館"):"")}
   return v}
 function placeOf(v){
