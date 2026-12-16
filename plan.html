@@ -70,7 +70,7 @@
 </head>
 <body>
 <header><div class="hwrap">
-  <div><h1>週末半日行程</h1><div class="sub">從已上架活動挑 2–3 個地點，自動排好貼文頁數</div></div>
+  <div><h1>週末半日行程</h1><div class="sub">從已上架活動挑地點，自動排好貼文頁數</div></div>
   <a class="back" href="./?admin">← 回活動雷達</a>
 </div></header>
 
@@ -100,7 +100,7 @@
       <div id="places"></div>
     </section>
     <section class="step">
-      <h2>3. 行程（2–3 站） <small>每站預設帶入該地點全部活動，可取消勾選</small></h2>
+      <h2>3. 行程 <small>每站預設帶入該地點全部活動，可取消勾選</small></h2>
       <div id="stops"><div class="empty">從左邊按「加入行程」。</div></div>
       <div class="row" style="margin-top:8px">
         <label style="flex:1">封面時間 <input id="title" style="width:100%" placeholder="12/18-12/20"></label>
@@ -243,7 +243,7 @@ function renderPlaces(){
   const used=new Set(stops.map(s=>s.place));
   $("#places").innerHTML=arr.length?arr.map(([p,evs])=>`<div class="place">
       <div class="ph"><span><span class="pn">${esc(p)}</span> <span class="cnt">${evs.length} 個活動</span></span>
-      <button class="ghost" data-add="${esc(p)}" ${used.has(p)||stops.length>=3?"disabled":""}>${used.has(p)?"已加入":"加入行程"}</button></div>
+      <button class="ghost" data-add="${esc(p)}" ${used.has(p)?"disabled":""}>${used.has(p)?"已加入":"加入行程"}</button></div>
       ${evs.map(e=>evRow(e,false)).join("")}</div>`).join("")
     :`<div class="empty">這段日期沒有已上架的活動。可以改成「這段期間有開的」或調整日期。</div>`;
 }
@@ -306,7 +306,7 @@ function renderPages(){
     return `<div class="pg"><b>行程</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
-  if(plan.stops.length<2)probs.push("行程至少要 2 個地點");
+  if(!plan.stops.length)probs.push("請先加入至少 1 個地點");
   plan.stops.forEach(s=>{if(!s.events.length)probs.push(`第 ${s.no} 站沒有勾選活動`)});
   const noImg=evs.filter(e=>!e.image).map(e=>e.title);
   if(noImg.length)probs.push(`缺圖片（每個活動都要有圖）：${noImg.join("、")}——請先到活動雷達按「編輯」，從相簿選圖或直接貼上圖片`);
@@ -315,7 +315,7 @@ function renderPages(){
   const coverShort=evs.length>0&&plan.coverImages.length<Math.min(plan.coverSlots,evs.length);
   if(coverShort)probs.push(`封面圖片還沒選滿：${plan.coverImages.length}／${plan.coverSlots}`);
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
-  const blocking=plan.stops.length<2||plan.stops.some(s=>!s.events.length)||noImg.length>0||coverShort;
+  const blocking=!plan.stops.length||plan.stops.some(s=>!s.events.length)||noImg.length>0||coverShort;
   $("#saveBtn").disabled=blocking||!token(); $("#copyBtn").disabled=blocking;
   renderCaption();
   $("#saveHint").textContent=!token()?"儲存需要先登入管理模式（管理網址 admin.html）":"";
