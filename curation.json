@@ -139,7 +139,8 @@
   "w-ade2753c82": "approved",
   "m-mxoi07qz": "approved",
   "w-36e5576341": "hidden",
-  "w-8c8e40181a": "hidden"
+  "w-8c8e40181a": "hidden",
+  "w-c113c9cfef": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -956,6 +957,25 @@
    "link": "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶",
    "ig": "",
    "description": "遊者扛著一兜行囊，裝滿寶藏 隨手一撒五彩玲瓏的，巧手捏成的果實。 在人來人往裡，分享耶誕的喜悅。 𓂅 散步遊者市集 新歲與歡慶 日期｜12/19(六) – 12/20(日) 時間｜12:00 ～18:30 pm 地點｜華山文創園區 忠孝3角+中三前廣場 𓂅 ⭔ Live演出 12/19__14:00-17:00 祐…",
+   "frozen": true,
+   "manual": true
+  },
+  "w-c113c9cfef": {
+   "title": "好日市集「聖誕節的形狀」",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "venue": "松山文創園區 文創大街",
+   "hours": "13:00-19:00",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxpyqrwhee62.jpg",
+   "link": "https://gds.apothecary1969.com/web/activity/activity.jsp",
+   "ig": "",
+   "description": "",
    "frozen": true,
    "manual": true
   }
