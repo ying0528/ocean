@@ -12,7 +12,7 @@
   "songshan-4067eda08d6b": "hidden",
   "w-2f3a6dbaeb": "approved",
   "w-c6990ed761": "approved",
-  "twtc-e1ca111e2b39": "pending",
+  "twtc-e1ca111e2b39": "approved",
   "huashan-fff3528d9b81": "pending",
   "w-3f7766c525": "pending",
   "twtc-fe5b3db7ef20": "hidden",
@@ -161,6 +161,7 @@
    "description": ""
   },
   "twtc-e1ca111e2b39": {
+   "frozen": true,
    "title": "2026萬代卡牌嘉年華",
    "type": "市集&活動",
    "city": "臺北市",
@@ -174,6 +175,7 @@
    "price": "",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxh98jv68g7y.jpg",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574",
+   "ig": "",
    "description": ""
   },
   "huashan-4f39c1a20454": {
