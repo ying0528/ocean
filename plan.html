@@ -146,7 +146,12 @@ function md(dt){return `${dt.getMonth()+1}/${dt.getDate()}`}
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
 function b64(str){return btoa(unescape(encodeURIComponent(str)))}
 function unb64(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
+// 多個日期區間（例如每週六日）：列出發布日（沒有的話今天）之後還沒結束的前 3 段
+function ranges(e){return Array.isArray(e.ranges)&&e.ranges.length>1?e.ranges.filter(r=>r&&r.s).map(r=>({s:r.s,e:r.e||r.s})).sort((a,b)=>a.s.localeCompare(b.s)):null}
 function period(e,pub){
+  const rs=ranges(e);
+  if(rs){const ref=pub||d(iso(new Date()));const act=rs.filter(r=>d(r.e)>=ref).slice(0,3);
+    if(act.length)return act.map(r=>{const a=d(r.s),b=d(r.e);return a<=ref?`即日起-${md(b)}`:+a===+b?md(a):`${md(a)}-${md(b)}`}).join("、")}
   const s=d(e.startDate),en=d(e.endDate);
   if(!s&&!en)return"";
   if(pub&&s&&s<=pub)return en?`即日起-${md(en)}`:"即日起";
@@ -217,6 +222,8 @@ async function load(){
 function win(){return [d($("#ws").value),d($("#we").value)]}
 function inWindow(e){
   const [ws,we]=win(); if(!ws||!we) return true;
+  const rs=ranges(e);
+  if(rs)return rs.some(r=>{const a=d(r.s),b=d(r.e);return mode==="only"?a>=ws&&b<=we:a<=we&&b>=ws});
   const s=d(e.startDate)||d(e.endDate), en=d(e.endDate);
   if(mode==="only") return !!s&&!!en&&s>=ws&&en<=we;          // 活動期間完全落在這段日期內
   return (!s||s<=we)&&(!en||en>=ws);                          // 這段日期內有開

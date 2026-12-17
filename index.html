@@ -184,8 +184,9 @@
     <label>主分類<select id="f_type"><option>展覽</option><option>快閃店</option><option>市集&amp;活動</option><option>聯名</option></select></label>
     <label>縣市<select id="f_city"><option>臺北市</option><option>新北市</option></select></label>
     <div class="full" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
-    <label>開始日期<input type="date" id="f_start"></label>
-    <label>結束日期<input type="date" id="f_end"></label>
+    <div class="full" id="f_dates"></div>
+    <div class="full" style="margin-top:-4px"><button type="button" class="ghost" id="addRange" style="padding:6px 12px;font-size:13px">＋ 新增日期區間</button>
+      <span style="font-size:12px;color:var(--muted)">同一個活動、地點、時間但日期有跳開（例如每週六日）才需要；最多 3 個</span></div>
     <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
     <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
     <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option><option>預約制</option></select></label>
@@ -233,7 +234,17 @@ function today(){const t=new Date();return new Date(t.getFullYear(),t.getMonth()
 function iso(dt){return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`}
 const WD="日一二三四五六";
 function md(dt,withYear){return `${withYear?dt.getFullYear()+"/":""}${dt.getMonth()+1}/${dt.getDate()}`}
+// 多個日期區間：ranges=[{s,e}]（照日期排）。顯示時只列還沒結束的前 3 個，過期的自動讓下一個遞補
+function allRanges(e){
+  if(Array.isArray(e.ranges)&&e.ranges.length>1)return e.ranges.filter(r=>r&&r.s).map(r=>({s:r.s,e:r.e||r.s})).sort((a,b)=>a.s.localeCompare(b.s));
+  return null;
+}
+function activeRanges(e){const rs=allRanges(e);if(!rs)return null;const t=iso(today());return rs.filter(r=>r.e>=t)}
+function rangeText(r){const t0=today(),s=d(r.s),en=d(r.e),yr=x=>x.getFullYear()!==t0.getFullYear();
+  if(+s===+en)return `${md(s,yr(s))}（${WD[s.getDay()]}）`;
+  return `${s<=t0?"即日起":md(s,yr(s))}-${md(en,yr(en))}`}
 function period(e){
+  const ar=activeRanges(e); if(ar&&ar.length)return ar.slice(0,3).map(rangeText).join("、");
   const s=d(e.startDate)||d(e.endDate),en=endOf(e,s),t0=today();
   if(!s)return"";
   const yr=x=>x.getFullYear()!==t0.getFullYear();
@@ -343,7 +354,7 @@ window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();
 // 只記錄「這台裝置改了什麼」，存檔時套在 GitHub 最新版上，不會蓋掉別台裝置的修改
 let changes={status:{},edits:{},added:{}};
 // 上架時把當下顯示的內容存成快照（frozen），之後刷新場館、改規則都不會再動到已上架的活動
-const SNAP=["title","type","city","tags","startDate","endDate","venue","hours","price","image","link","ig","description"];
+const SNAP=["title","type","city","tags","startDate","endDate","ranges","venue","hours","price","image","link","ig","description"];
 function freeze(id){const e=ALL.find(x=>x.id===id);if(!e)return;
   const ed=cur.edits[id]||{};if(ed.frozen)return;
   const snap={frozen:true};SNAP.forEach(k=>snap[k]=Array.isArray(e[k])?[...e[k]]:(e[k]??""));if(ed.manual)snap.manual=true;
@@ -364,6 +375,8 @@ function inWhen(e){
   else if(w==="7"){from=t0;to=new Date(t0);to.setDate(t0.getDate()+7)}
   else if(w==="thismonth"){from=t0;to=new Date(t0.getFullYear(),t0.getMonth()+1,0)}
   else if(w==="nextmonth"){from=new Date(t0.getFullYear(),t0.getMonth()+1,1);to=new Date(t0.getFullYear(),t0.getMonth()+2,0)}
+  const ar=activeRanges(e);
+  if(ar)return ar.some(r=>!(d(r.e)<from||d(r.s)>to));
   return !(en<from||s>to);
 }
 function curView(){return isAdmin()?view:"approved"}
@@ -384,7 +397,7 @@ function filtered(){
 }
 function sorted(list){
   const mode=$("#sort").value, ts=iso(today());
-  const eff=e=>{const s=e.startDate||e.endDate||"9999";return s<ts?ts:s};
+  const eff=e=>{const ar=activeRanges(e);const s=(ar&&ar[0]?ar[0].s:e.startDate)||e.endDate||"9999";return s<ts?ts:s};
   // 待確認：跟主題有關的（細類不只是「其他」）排前面
   const rel=e=>view==="pending"&&e.tags.every(t=>t==="其他")?1:0;
   if(mode==="end")return list.sort((a,b)=>rel(a)-rel(b)||(a.endDate||"9").localeCompare(b.endDate||"9"));
@@ -393,7 +406,8 @@ function sorted(list){
 }
 
 function card(e){
-  const t0=today(),s=d(e.startDate),en=endOf(e,s);
+  const ar=activeRanges(e), r0=ar&&ar[0];
+  const t0=today(),s=r0?d(r0.s):d(e.startDate),en=r0?d(r0.e):endOf(e,s);
   let badge="";
   if(s&&s>t0){const n=Math.round((s-t0)/864e5);badge=n<=7?`<span class="badge soon">${n===0?"今天":n+" 天後"}開始</span>`:""}
   else if(en){const n=Math.round((en-t0)/864e5);badge=n===0?`<span class="badge soon">最後一天</span>`:n<=7?`<span class="badge soon">剩 ${n} 天</span>`:""}
@@ -454,14 +468,33 @@ function render(){
 
 
 // ---- 編輯 / 新增 ----
-let editingId=null;
+let editingId=null, hiddenRanges=[];
+function addDateRow(s="",e=""){
+  const box=$("#f_dates"),n=box.children.length;if(n>=3)return;
+  const row=document.createElement("div");row.className="drow";
+  row.style.cssText="display:grid;grid-template-columns:1fr 1fr 38px;gap:10px;align-items:end;margin-bottom:6px";
+  row.innerHTML=`<label>${n?`第 ${n+1} 段 開始`:"開始日期"}<input type="date" class="ds" value="${esc(s)}"></label><label>${n?"結束":"結束日期"}<input type="date" class="de" value="${esc(e)}"></label>${n?`<button type="button" class="ghost delRange" style="padding:8px 10px" title="刪掉這段">✕</button>`:"<span></span>"}`;
+  box.appendChild(row);
+  $("#addRange").hidden=box.children.length>=3;
+}
+document.addEventListener("click",ev=>{
+  if(ev.target.id==="addRange"){addDateRow();return}
+  const del=ev.target.closest(".delRange");if(del){del.closest(".drow").remove();
+    [...$("#f_dates").children].forEach((r,i)=>{const ls=r.querySelectorAll("label");ls[0].firstChild.textContent=i?`第 ${i+1} 段 開始`:"開始日期";ls[1].firstChild.textContent=i?"結束":"結束日期"});
+    $("#addRange").hidden=$("#f_dates").children.length>=3}
+});
 function openEditor(e){
   editingId=e?e.id:null;
   $("#edTitle").textContent=e?"編輯活動":"新增活動";
   $("#f_tags").innerHTML=TAGS.map(t=>`<label><input type="checkbox" value="${t}" ${e&&e.tags.includes(t)?"checked":""}> ${t}</label>`).join("");
   const v=(k,def="")=>e?(e[k]||def):def;
   $("#f_title").value=v("title");$("#f_type").value=v("type","快閃店");$("#f_city").value=v("city","臺北市");
-  $("#f_start").value=v("startDate");$("#f_end").value=v("endDate");$("#f_venue").value=v("venue");
+  // 日期區間：顯示還沒結束的前 3 個，第 4 個以後先收著，等前面的過期再遞補
+  const ar=e?activeRanges(e):null;
+  let rows=ar&&ar.length?ar:[{s:v("startDate"),e:v("endDate")}];
+  hiddenRanges=rows.slice(3);rows=rows.slice(0,3);
+  $("#f_dates").innerHTML="";rows.forEach(r=>addDateRow(r.s,r.e));
+  $("#f_venue").value=v("venue");
   $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_ig").value=v("ig");$("#f_desc").value=v("description");
   showPrev(safeUrl(v("image")));imgMsg("");
   $("#editor").showModal();
@@ -519,8 +552,13 @@ $("#edSave").onclick=()=>{
   if(uploading){toast("圖片還在上傳，等一下");return}
   const data={title:$("#f_title").value.trim(),type:$("#f_type").value,city:$("#f_city").value,
     tags:[...document.querySelectorAll("#f_tags input:checked")].map(i=>i.value),
-    startDate:$("#f_start").value,endDate:$("#f_end").value||$("#f_start").value,venue:$("#f_venue").value.trim(),
+    venue:$("#f_venue").value.trim(),
     hours:$("#f_hours").value.trim(),price:$("#f_price").value,image:$("#f_image").value.trim(),link:$("#f_link").value.trim(),ig:$("#f_ig").value.trim(),description:$("#f_desc").value.trim()};
+  const rs=[...$("#f_dates").children].map(r=>({s:r.querySelector(".ds").value,e:r.querySelector(".de").value||r.querySelector(".ds").value})).filter(r=>r.s);
+  if(rs.some(r=>r.e<r.s)){toast("有一段的結束日期比開始日期早");return}
+  const all=[...rs,...hiddenRanges].sort((a,b)=>a.s.localeCompare(b.s));
+  data.startDate=all[0]?.s||"";data.endDate=all.length?all.map(r=>r.e).sort().pop():"";
+  data.ranges=all.length>1?all:[];
   if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
   if(!data.tags.length)data.tags=["其他"];
   data.frozen=true;data.manual=true;

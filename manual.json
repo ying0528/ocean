@@ -1448,7 +1448,21 @@
    "link": "https://www.marieclaire.com.tw/lifestyle/travel/97373",
    "description": "",
    "imageTried": true,
-   "hoursTried": true
+   "hoursTried": true,
+   "ranges": [
+    {
+     "s": "2026-12-18",
+     "e": "2026-12-20"
+    },
+    {
+     "s": "2026-12-24",
+     "e": "2026-12-27"
+    },
+    {
+     "s": "2026-12-31",
+     "e": "2027-01-03"
+    }
+   ]
   },
   {
    "id": "w-181c9e888c",
@@ -1469,7 +1483,25 @@
    "city": "臺北市",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
    "description": "",
-   "imageTried": true
+   "imageTried": true,
+   "ranges": [
+    {
+     "s": "2026-12-04",
+     "e": "2026-12-06"
+    },
+    {
+     "s": "2026-12-11",
+     "e": "2026-12-13"
+    },
+    {
+     "s": "2026-12-18",
+     "e": "2026-12-20"
+    },
+    {
+     "s": "2026-12-25",
+     "e": "2026-12-27"
+    }
+   ]
   },
   {
    "id": "w-ade2753c82",
