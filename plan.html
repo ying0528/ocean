@@ -119,7 +119,7 @@
         <label style="flex:1" class="mo">封面月份 <select id="month" style="width:100%"></select></label>
         <label>發布時間 <input type="date" id="pub"></label>
       </div>
-      <div class="sub" style="color:var(--muted);margin-top:4px"><span class="wk">封面時間只是封面上的字；</span>發布那天已經開始的活動，日期會寫成「即日起-結束日」。<span class="mo">「即將開始」只列發布時間之後、封面月份結束前開始的活動。</span>
+      <div class="sub" style="color:var(--muted);margin-top:4px"><span class="wk">封面時間只是封面上的字；</span>發布那天已經開始的活動，日期會寫成「即日起-結束日」。<span class="mo">兩組都只列封面月份還有在開的活動（結束日在該月 1 號以後）；「即將開始」是發布時間之後、封面月份結束前開始的活動。</span>
       </div>
     </section>
   </div>
@@ -297,15 +297,18 @@ function split(n){if(n<=3)return[n];const k=Math.ceil(n/3),base=Math.floor(n/k),
 // ===== 每月活動 =====
 function pubDate(){return d($("#pub").value)||d(iso(new Date()))}
 function monthEnd(){const v=$("#month").value;if(!v)return null;const [y,m]=v.split("-").map(Number);return new Date(y,m,0)}
+function monthStart(){const v=$("#month").value;if(!v)return null;const [y,m]=v.split("-").map(Number);return new Date(y,m-1,1)}
 function filt(e){const q=$("#q").value.trim().toLowerCase();
   return (!ftype||e.type===ftype)&&(!ftag||(e.tags||["其他"]).includes(ftag))&&(!q||(e.title+" "+(e.venue||"")+" "+e.place).toLowerCase().includes(q))}
 // 進行中：發布時間當天已開始、還沒結束（照結束日，快結束的在前）
 // 即將開始：發布時間之後、封面月份結束前開始（照開始日，早開始的在前）
 function monthlyGroups(){
-  const p=pubDate(), me=monthEnd();
-  const on=EVENTS.filter(e=>{const s=d(e.startDate),en=d(e.endDate);return s&&s<=p&&(!en||en>=p)&&filt(e)})
+  // 兩組都要「封面月份還有在開」：結束日在封面月份 1 號以後（例：選 11 月，10/20-10/27 不列；10/27-11/15 可以）
+  const p=pubDate(), me=monthEnd(), ms=monthStart();
+  const inMonth=e=>{const en=d(e.endDate);return !en||!ms||en>=ms};
+  const on=EVENTS.filter(e=>{const s=d(e.startDate),en=d(e.endDate);return s&&s<=p&&(!en||en>=p)&&inMonth(e)&&filt(e)})
     .sort((a,b)=>(a.endDate||"9999").localeCompare(b.endDate||"9999")||a.title.localeCompare(b.title));
-  const up=EVENTS.filter(e=>{const s=d(e.startDate);return s&&s>p&&(!me||s<=me)&&filt(e)})
+  const up=EVENTS.filter(e=>{const s=d(e.startDate);return s&&s>p&&(!me||s<=me)&&inMonth(e)&&filt(e)})
     .sort((a,b)=>a.startDate.localeCompare(b.startDate)||(a.endDate||"9").localeCompare(b.endDate||"9"));
   return {on,up};
 }
