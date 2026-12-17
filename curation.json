@@ -14,7 +14,7 @@
   "w-c6990ed761": "approved",
   "twtc-e1ca111e2b39": "approved",
   "huashan-fff3528d9b81": "approved",
-  "w-3f7766c525": "pending",
+  "w-3f7766c525": "approved",
   "twtc-fe5b3db7ef20": "hidden",
   "tainex-161d252c553c": "hidden",
   "w-43b95a59a6": "approved",
@@ -1235,6 +1235,26 @@
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。",
    "startDate": "2026-12-16",
    "endDate": "2027-02-15",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "w-3f7766c525": {
+   "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "venue": "西門地下市 6號店",
+   "hours": "11:00-21:00",
+   "price": "免費",
+   "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
+   "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-25",
+   "endDate": "2027-01-08",
    "ranges": [],
    "frozen": true,
    "manual": true
