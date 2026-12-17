@@ -39,6 +39,30 @@
   .types button.on[data-t="快閃店"]{background:var(--t-pop)}
   .types button.on[data-t="市集&活動"]{background:var(--t-mkt)}
   .types button.on[data-t="聯名"]{background:var(--t-col)}
+  .section{display:flex;gap:0;margin:16px 0 0;background:#fff;border-radius:999px;padding:4px;box-shadow:var(--shadow);width:max-content;max-width:100%}
+  .section button{font-weight:800;font-size:15px;padding:9px 20px;background:transparent;border-radius:999px}
+  .section button.on{background:var(--navy);color:#fff}
+  .section button[data-s="collab"].on{background:var(--t-col)}
+  body.collab .types,body.collab #city,body.collab #tagRow{display:none}
+  .gal{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;background:var(--navy-soft)}
+  .gal .track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .gal .track::-webkit-scrollbar{display:none}
+  .gal .track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+  .gal .dots{position:absolute;left:0;right:0;bottom:8px;display:flex;gap:5px;justify-content:center;pointer-events:none}
+  .gal .dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+  .gal .dots i.on{background:var(--t-col);box-shadow:0 0 0 1.5px #fff}
+  .gal .nav{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.9);border:0;padding:0;font-size:20px;display:grid;place-items:center;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+  .gal .nav.l{left:6px}.gal .nav.r{right:6px}
+  .gal .cnt{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;border-radius:999px;padding:1px 8px}
+  .card.col .desc{-webkit-line-clamp:4}
+  .multi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .multi .th{position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:var(--navy-soft)}
+  .multi .th img{width:100%;height:100%;object-fit:cover;display:block}
+  .multi .th .x{position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:50%;border:0;padding:0;background:rgba(0,0,0,.6);color:#fff;font-size:12px;line-height:22px}
+  .multi .th .n{position:absolute;left:3px;bottom:3px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;border-radius:999px;padding:0 6px}
+  .multi .add{aspect-ratio:1/1;border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;color:var(--muted);font-size:22px;cursor:pointer;background:#fff}
+  #editor.col .nocol{display:none!important}
+  #editor:not(.col) .onlycol{display:none!important}
   .filters{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);display:grid;gap:10px}
   .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .row label{font-size:13px;color:var(--muted)}
@@ -142,12 +166,15 @@
     <button data-v="pending">待確認 <small id="nP"></small></button>
     <button data-v="hidden">已隱藏 <small id="nH"></small></button>
   </div>
+  <div class="section" id="section">
+    <button data-s="events" class="on">活動</button>
+    <button data-s="collab">聯名</button>
+  </div>
   <div class="types" id="types">
     <button data-t="" class="on">全部</button>
     <button data-t="展覽">展覽</button>
     <button data-t="快閃店">快閃店</button>
     <button data-t="市集&活動">市集&活動</button>
-    <button data-t="聯名">聯名</button>
   </div>
   <div class="filters">
     <div class="row">
@@ -195,15 +222,24 @@
   <div class="form">
     <label class="full">活動名稱<input id="f_title"></label>
     <label>主分類<select id="f_type"><option>展覽</option><option>快閃店</option><option>市集&amp;活動</option><option>聯名</option></select></label>
-    <label>縣市<select id="f_city"><option>臺北市</option><option>新北市</option></select></label>
-    <div class="full" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
+    <label class="nocol">縣市<select id="f_city"><option>臺北市</option><option>新北市</option></select></label>
+    <div class="full nocol" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
     <div class="full" id="f_dates"></div>
-    <div class="full" style="margin-top:-4px"><button type="button" class="ghost" id="addRange" style="padding:6px 12px;font-size:13px">＋ 新增日期區間</button>
+    <div class="full nocol" style="margin-top:-4px"><button type="button" class="ghost" id="addRange" style="padding:6px 12px;font-size:13px">＋ 新增日期區間</button>
       <span class="rangehint">同一個活動、地點、時間但日期有跳開（例如每週六日）才需要；最多 3 個</span></div>
-    <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
-    <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
-    <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option><option>預約制</option></select></label>
-    <div class="full imgbox">圖片
+    <label class="full nocol">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
+    <label class="nocol">營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
+    <label class="nocol">活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option><option>預約制</option></select></label>
+    <div class="full imgbox onlycol">圖片（最多 5 張，第 1 張是封面）
+      <div class="multi" id="multi"></div>
+      <div class="imgbtns">
+        <label class="pick">🖼️ 從相簿選圖（可多選）<input type="file" id="f_files" accept="image/*" multiple hidden></label>
+        <button type="button" id="pasteBtn2">📋 貼上剪貼簿圖片</button>
+      </div>
+      <div style="display:flex;gap:6px"><input id="f_imgurl" placeholder="或貼上圖片網址 https://…" style="flex:1"><button type="button" id="addUrl" class="ghost" style="border:1.5px solid var(--line)">加入</button></div>
+      <div id="imgStatus2" class="imgstatus"></div>
+    </div>
+    <div class="full imgbox nocol">圖片
       <div class="imgdrop" id="imgDrop" contenteditable="true" spellcheck="false" aria-label="貼上圖片"><img id="imgPrev" alt="" hidden><span id="imgHint" contenteditable="false">複製圖片後，點這裡按「貼上」（電腦按 Ctrl+V／⌘V）</span></div>
       <div class="imgbtns">
         <label class="pick">🖼️ 從相簿選圖<input type="file" id="f_file" accept="image/*" hidden></label>
@@ -213,9 +249,9 @@
       <input id="f_image" placeholder="或貼上圖片網址 https://…">
       <div id="imgStatus" class="imgstatus"></div>
     </div>
-    <label class="full">官網連結<input id="f_link" placeholder="https://…（官網、售票頁、FB 都可以）"></label>
+    <label class="full"><span id="linkLbl">活動連結</span><input id="f_link" placeholder="https://…（官網、售票頁、FB 都可以）"></label>
     <label class="full">IG 連結（可空白）<input id="f_ig" placeholder="https://www.instagram.com/p/…"></label>
-    <label class="full">備註／介紹<textarea id="f_desc" rows="2"></textarea></label>
+    <label class="full"><span id="descLbl">備註／介紹</span><textarea id="f_desc" rows="2"></textarea></label>
   </div>
   <div class="dlg-actions">
     <button id="edCancel">取消</button>
@@ -235,7 +271,7 @@ const $=s=>document.querySelector(s);
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
 
 let scraped={events:[]}, manual={events:[]}, cur={status:{},edits:{},added:[]}, curSha=null;
-let ALL=[], view="approved", types=new Set(), tags=new Set(), shown=PAGE;
+let ALL=[], view="approved", types=new Set(), tags=new Set(), shown=PAGE, section="events";
 const token=()=>store.get("gh_token");
 const ADMIN_URL=/[?&]admin\b/.test(location.search);
 const isAdmin=()=>ADMIN_URL&&!!token();
@@ -367,7 +403,7 @@ window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();
 // 只記錄「這台裝置改了什麼」，存檔時套在 GitHub 最新版上，不會蓋掉別台裝置的修改
 let changes={status:{},edits:{},added:{}};
 // 上架時把當下顯示的內容存成快照（frozen），之後刷新場館、改規則都不會再動到已上架的活動
-const SNAP=["title","type","city","tags","startDate","endDate","ranges","venue","hours","price","image","link","ig","description"];
+const SNAP=["title","type","city","tags","startDate","endDate","ranges","images","venue","hours","price","image","link","ig","description"];
 function freeze(id){const e=ALL.find(x=>x.id===id);if(!e)return;
   const ed=cur.edits[id]||{};if(ed.frozen)return;
   const snap={frozen:true};SNAP.forEach(k=>snap[k]=Array.isArray(e[k])?[...e[k]]:(e[k]??""));if(ed.manual)snap.manual=true;
@@ -400,9 +436,10 @@ function filtered(){
   const q=$("#q").value.trim().toLowerCase(), city=$("#city").value, v=curView();
   return ALL.filter(e=>{
     if(e.status!==v||!notEnded(e))return false;
-    if(types.size&&!types.has(e.type))return false;
-    if(city&&e.city&&e.city!==city)return false;
-    if(tags.size&&!e.tags.some(t=>tags.has(t)))return false;
+    if(section==="collab"?e.type!=="聯名":e.type==="聯名")return false;
+    if(section==="events"&&types.size&&!types.has(e.type))return false;
+    if(section==="events"&&city&&e.city&&e.city!==city)return false;
+    if(section==="events"&&tags.size&&!e.tags.some(t=>tags.has(t)))return false;
     if(!inWhen(e))return false;
     if(q){const blob=[e.title,e.venue,e.description,e.type,e.tags.join(" ")].join(" ").toLowerCase();if(!q.split(/\s+/).every(w=>blob.includes(w)))return false}
     return true;
@@ -418,6 +455,36 @@ function sorted(list){
   return list.sort((a,b)=>rel(a)-rel(b)||eff(a).localeCompare(eff(b))||(a.endDate||"9").localeCompare(b.endDate||"9"));
 }
 
+// 聯名卡片：多張圖片（左右滑）＋名稱、日期、介紹、官網／IG
+function imgsOf(e){const a=(Array.isArray(e.images)&&e.images.length?e.images:[e.image]).map(safeUrl).filter(Boolean);return [...new Set(a)].slice(0,5)}
+function colCard(e){
+  const imgs=imgsOf(e),link=safeUrl(e.link),ig=safeUrl(e.ig),id=esc(e.id);
+  const admin=isAdmin()?`<div class="admin">
+      ${e.status!=="approved"?`<button class="ok" data-act="approve" data-id="${id}">✓ 上架</button>`:""}
+      ${e.status!=="hidden"?`<button class="no" data-act="hide" data-id="${id}">✕ 隱藏</button>`:""}
+      ${e.status!=="pending"?`<button data-act="pending" data-id="${id}">↺ 待確認</button>`:""}
+      <button data-act="edit" data-id="${id}">✎ 編輯</button>
+      <span class="src">${esc(e.source||"")}</span></div>`:"";
+  return `<article class="card col ${esc(e.status)}">
+    <div class="label"><span class="t-聯名">聯名</span></div>
+    <div class="gal">${imgs.length?`<div class="track">${imgs.map(u=>`<img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div>`:`<div style="display:grid;place-items:center;height:100%;font-size:46px">🤝</div>`}
+      ${imgs.length>1?`<span class="cnt">1/${imgs.length}</span><button class="nav l" data-gal="-1" aria-label="上一張">‹</button><button class="nav r" data-gal="1" aria-label="下一張">›</button><div class="dots">${imgs.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>`:""}</div>
+    <div class="body">
+      <div class="title">${esc(e.title)}</div>
+      <div class="info"><div><b>活動期間｜</b>${esc(period(e))}</div></div>
+      ${e.description?`<div class="desc">${esc(e.description)}</div>`:""}
+      <div class="foot">
+        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官網連結 ↗</a>`:""}
+        ${ig?`<a class="ig" href="${esc(ig)}" target="_blank" rel="noopener" aria-label="Instagram"><img src="ig.png" alt="">IG連結</a>`:""}
+      </div>
+      ${admin}
+    </div></article>`;
+}
+function galSync(track){const g=track.closest(".gal"),n=track.children.length,i=Math.round(track.scrollLeft/track.clientWidth);
+  g.querySelectorAll(".dots i").forEach((d,k)=>d.classList.toggle("on",k===i));const c=g.querySelector(".cnt");if(c)c.textContent=`${i+1}/${n}`}
+document.addEventListener("scroll",ev=>{const t=ev.target;if(t.classList&&t.classList.contains("track"))galSync(t)},true);
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-gal]");if(!b)return;const t=b.closest(".gal").querySelector(".track");
+  t.scrollBy({left:t.clientWidth*(+b.dataset.gal),behavior:"smooth"})});
 function card(e){
   const ar=activeRanges(e), r0=ar&&ar[0];
   const t0=today(),s=r0?d(r0.s):d(e.startDate),en=r0?d(r0.e):endOf(e,s);
@@ -456,18 +523,18 @@ function card(e){
 
 function buildTagRow(){
   const counts={};
-  ALL.filter(e=>e.status===curView()&&notEnded(e)&&(!types.size||types.has(e.type))).forEach(e=>e.tags.forEach(t=>counts[t]=(counts[t]||0)+1));
+  ALL.filter(e=>e.status===curView()&&notEnded(e)&&e.type!=="聯名"&&(!types.size||types.has(e.type))).forEach(e=>e.tags.forEach(t=>counts[t]=(counts[t]||0)+1));
   $("#tagRow").innerHTML=`<label>細類</label>`+TAGS.map(t=>`<button class="chip ${tags.has(t)?"on":""}" data-tag="${t}">${t} <small>${counts[t]||0}</small></button>`).join("");
 }
 function render(){
   const list=sorted(filtered());
   buildTagRow();
   if(isAdmin()){
-    const c=s=>ALL.filter(e=>e.status===s&&notEnded(e)).length;
+    const c=s=>ALL.filter(e=>e.status===s&&notEnded(e)&&((section==="collab")===(e.type==="聯名"))).length;
     $("#nA").textContent=c("approved");$("#nP").textContent=c("pending");$("#nH").textContent=c("hidden");
   }
   $("#list").innerHTML=list.length
-    ? list.slice(0,shown).map(card).join("")+(list.length>shown?`<div class="more"><button id="moreBtn">再顯示更多（還有 ${list.length-shown} 筆）</button></div>`:"")
+    ? list.slice(0,shown).map(e=>e.type==="聯名"?colCard(e):card(e)).join("")+(list.length>shown?`<div class="more"><button id="moreBtn">再顯示更多（還有 ${list.length-shown} 筆）</button></div>`:"")
     : `<div class="empty">${isAdmin()&&view==="approved"&&!ALL.some(e=>e.status==="approved")?"還沒有上架的活動，到「待確認」挑選要上架的活動吧！":"沒有符合條件的活動 🔍"}</div>`;
   const up=scraped.updatedAt?new Date(scraped.updatedAt):null;
   const failed=Object.entries(scraped.sources||{}).filter(([k,v])=>typeof v==="string").map(([k])=>k);
@@ -481,7 +548,15 @@ function render(){
 
 
 // ---- 編輯 / 新增 ----
-let editingId=null, hiddenRanges=[];
+let editingId=null, hiddenRanges=[], gallery=[];
+function applyTypeUI(){const col=$("#f_type").value==="聯名";$("#editor").classList.toggle("col",col);
+  $("#linkLbl").textContent=col?"官網連結":"活動連結";$("#descLbl").textContent=col?"介紹":"備註／介紹";
+  [...$("#f_dates").children].slice(1).forEach(r=>r.hidden=col)}
+function renderMulti(){
+  $("#multi").innerHTML=gallery.map((u,i)=>`<div class="th"><img src="${esc(u)}" alt="" referrerpolicy="no-referrer"><span class="n">${i?i+1:"封面"}</span><button type="button" class="x" data-rm="${i}" aria-label="移除">✕</button></div>`).join("")
+    +(gallery.length<5?`<label class="add" title="加入圖片">＋<input type="file" accept="image/*" multiple hidden class="addf"></label>`:"");
+}
+function addGallery(url){if(gallery.length>=5){toast("最多 5 張");return false}if(url&&!gallery.includes(url))gallery.push(url);renderMulti();return true}
 function addDateRow(s="",e=""){
   const box=$("#f_dates"),n=box.children.length;if(n>=3)return;
   const row=document.createElement("div");row.className="drow";
@@ -509,6 +584,7 @@ function openEditor(e){
   $("#f_venue").value=v("venue");
   $("#f_hours").value=v("hours");$("#f_price").value=v("price");$("#f_image").value=v("image");$("#f_link").value=v("link");$("#f_ig").value=v("ig");$("#f_desc").value=v("description");
   showPrev(safeUrl(v("image")));imgMsg("");
+  gallery=e?imgsOf(e):[];renderMulti();applyTypeUI();
   $("#editor").showModal();
 }
 // ---- 圖片：從相簿選、貼上 → 壓縮 → 上傳到 GitHub（images/） ----
@@ -522,6 +598,34 @@ function shrink(file,max=1600){return new Promise((res,rej)=>{
     g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(b=>b?res(b):rej(new Error("轉檔失敗")),"image/jpeg",.86)};
   im.onerror=()=>rej(new Error("讀不到這張圖片"));im.src=url;})}
 function blob64(b){return new Promise(r=>{const f=new FileReader();f.onload=()=>r(String(f.result).split(",")[1]);f.readAsDataURL(b)})}
+// 聯名：一次可傳多張，依序加到圖片列
+async function uploadMany(files){
+  files=[...files].filter(f=>f&&/^image\//.test(f.type));if(!files.length)return;
+  const room=5-gallery.length;if(room<=0){toast("最多 5 張");return}
+  if(files.length>room)toast(`只會加入前 ${room} 張（最多 5 張）`);
+  if(!isAdmin()){$("#imgStatus2").textContent="上傳圖片需要管理金鑰";return}
+  uploading=true;$("#edSave").disabled=true;
+  try{for(const [i,f] of files.slice(0,room).entries()){$("#imgStatus2").textContent=`上傳中…（${i+1}/${Math.min(files.length,room)}）`;addGallery(await putImage(f))}
+    $("#imgStatus2").textContent="✓ 已上傳，記得按「儲存並上架」"}
+  catch(e){$("#imgStatus2").textContent="上傳失敗："+e.message}
+  finally{uploading=false;$("#edSave").disabled=false}
+}
+async function putImage(file){
+  const blob=await shrink(file),t=new Date();
+  const path=`images/${t.getFullYear()}${String(t.getMonth()+1).padStart(2,"0")}/${t.getTime().toString(36)}${Math.random().toString(36).slice(2,6)}.jpg`;
+  const r=await fetch(`${API}/contents/${path}`,{method:"PUT",headers:{...hdr(),"Content-Type":"application/json"},
+    body:JSON.stringify({message:"上傳活動圖片",content:await blob64(blob),branch:BRANCH})});
+  if(!r.ok)throw new Error("GitHub 回應 "+r.status);
+  return `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}`;
+}
+document.addEventListener("change",ev=>{if(ev.target.id==="f_files"||ev.target.classList.contains("addf")){const fs=ev.target.files;uploadMany([...fs]);ev.target.value=""}});
+document.addEventListener("click",ev=>{
+  const rm=ev.target.closest("[data-rm]");if(rm){gallery.splice(+rm.dataset.rm,1);renderMulti();return}
+  if(ev.target.id==="addUrl"){const u=$("#f_imgurl").value.trim();if(!safeUrl(u)){toast("請貼 https:// 開頭的圖片網址");return}if(addGallery(u))$("#f_imgurl").value="";return}
+  if(ev.target.id==="pasteBtn2"){(async()=>{try{const items=await navigator.clipboard.read();const fs=[];
+    for(const it of items){const t=it.types.find(x=>x.startsWith("image/"));if(t){const b=await it.getType(t);fs.push(new File([b],"paste."+t.split("/")[1],{type:t}))}}
+    if(fs.length)uploadMany(fs);else toast("剪貼簿裡沒有圖片")}catch(e){toast("瀏覽器不讓讀剪貼簿，請用「從相簿選圖」")}})()}
+});
 async function uploadImage(file){
   if(!file||!/^image\//.test(file.type)){imgMsg("這不是圖片檔",1);return}
   if(!isAdmin()){imgMsg("上傳圖片需要管理金鑰",1);return}
@@ -560,8 +664,10 @@ $("#pasteBtn").onclick=async()=>{
 $("#clearImg").onclick=()=>{$("#f_image").value="";showPrev("");imgMsg("")};
 $("#f_image").addEventListener("input",()=>showPrev(safeUrl($("#f_image").value.trim())));
 $("#edCancel").onclick=()=>$("#editor").close();
+$("#f_type").addEventListener("change",applyTypeUI);
 $("#edSave").onclick=()=>{
   if(uploading){toast("圖片還在上傳，等一下");return}
+  const isCol=$("#f_type").value==="聯名";
   const data={title:$("#f_title").value.trim(),type:$("#f_type").value,city:$("#f_city").value,
     tags:[...document.querySelectorAll("#f_tags input:checked")].map(i=>i.value),
     venue:$("#f_venue").value.trim(),
@@ -571,6 +677,10 @@ $("#edSave").onclick=()=>{
   const all=[...rs,...hiddenRanges].sort((a,b)=>a.s.localeCompare(b.s));
   data.startDate=all[0]?.s||"";data.endDate=all.length?all.map(r=>r.e).sort().pop():"";
   data.ranges=all.length>1?all:[];
+  if(isCol){ // 聯名只留：名稱、日期、圖片（最多5張）、官網、IG、介紹
+    const r0=rs[0]||{};data.startDate=r0.s||"";data.endDate=r0.e||"";data.ranges=[];
+    data.venue="";data.hours="";data.price="";data.tags=["其他"];data.images=gallery.slice(0,5);data.image=data.images[0]||"";
+  }
   if(!data.title||!data.startDate){toast("請填活動名稱和開始日期");return}
   if(!data.tags.length)data.tags=["其他"];
   data.frozen=true;data.manual=true;
@@ -641,6 +751,9 @@ $("#savePw").onclick=async()=>{
   finally{$("#savePw").disabled=false}
 };
 ["#q","#city","#when","#sort"].forEach(s=>$(s).addEventListener("input",()=>{shown=PAGE;render()}));
+$("#section").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;section=b.dataset.s;
+  document.querySelectorAll("#section button").forEach(x=>x.classList.toggle("on",x===b));
+  document.body.classList.toggle("collab",section==="collab");shown=PAGE;render()};
 $("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;const t=b.dataset.t;
   if(!t)types.clear();else types.has(t)?types.delete(t):types.add(t);
   if(types.size===TYPES.length)types.clear();
