@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>海風月刊｜週末半日行程</title>
+<title>海風月刊｜貼文編輯</title>
 <style>
   :root{--navy:#1f3263;--paper:#f4f3ef;--card:#fff;--ink:#2b2b33;--muted:#7b7b86;--line:#e4e2dc;
     --t-ex:#e3b54f;--t-pop:#f39bb4;--t-mkt:#5b8fb9;--t-col:#9b7fd1;--warn:#c2573a;--shadow:0 6px 18px rgba(31,50,99,.08)}
@@ -65,21 +65,29 @@
   .empty{color:var(--muted);font-size:14px;padding:6px 0}
   .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;transition:.25s;z-index:9;font-size:14px}
   .toast.show{transform:translateX(-50%) translateY(0)}
+  body.monthly .wk{display:none!important}
+  body:not(.monthly) .mo{display:none!important}
+  .grp{margin-bottom:14px}
+  .grp h3{margin:4px 0 6px;font-size:15px;display:flex;gap:8px;align-items:center}
+  .grp h3 small{color:var(--muted);font-weight:400}
+  .grp h3 .ghost{margin-left:auto;font-size:12.5px;padding:4px 10px}
+  .kind{display:flex;gap:8px;align-items:center;margin:0 0 10px}
+  .kind select{font:inherit;font-weight:700;border:1.5px solid var(--navy);border-radius:10px;padding:6px 10px;color:var(--navy);background:#fff}
   textarea{width:100%;font:13px/1.5 ui-monospace,Menlo,monospace;border:1.5px solid var(--line);border-radius:10px;padding:8px}
 </style>
 </head>
 <body>
 <header><div class="hwrap">
-  <div><h1>週末半日行程</h1><div class="sub">從已上架活動挑地點，自動排好貼文頁數</div></div>
-  <a class="back" href="./?admin">← 回活動雷達</a>
+  <div><h1>貼文編輯</h1><div class="sub">從已上架活動挑選，自動排好貼文頁數和文案</div></div>
+  <a class="back" href="./?admin">← 回主頁</a>
 </div></header>
 
 <div class="wrap">
   <section class="step">
-    <h2>1. 行程日期 <small>例：12/10–12/15</small></h2>
+    <h2><span class="wk">1. 行程日期 <small>例：12/10–12/15</small></span><span class="mo">1. 篩選 <small>進行中／即將開始以「發布時間」分界</small></span></h2>
     <div class="row">
-      <input type="date" id="ws"> ～ <input type="date" id="we">
-      <span class="seg" id="mode">
+      <span class="wk"><input type="date" id="ws"> ～ <input type="date" id="we"></span>
+      <span class="seg wk" id="mode">
         <button data-m="open" class="on">這段期間有開的</button>
         <button data-m="only">只看本週末</button>
       </span>
@@ -91,29 +99,34 @@
       <span class="sub" style="color:var(--muted)">細類</span>
       <span class="seg" id="tagsSeg"><button data-g="" class="on">全部</button><button data-g="動漫">動漫</button><button data-g="熱門IP">熱門IP</button><button data-g="藝文">藝文</button><button data-g="音樂">音樂</button><button data-g="遊戲">遊戲</button><button data-g="市集">市集</button><button data-g="其他">其他</button></span>
     </div>
-    <div class="sub" style="color:var(--muted);margin-top:6px" id="modeHint"></div>
+    <div class="sub wk" style="color:var(--muted);margin-top:6px" id="modeHint"></div>
   </section>
 
   <div class="grid">
     <section class="step">
-      <h2>2. 挑地點 <small id="pcount"></small></h2>
-      <div id="places"></div>
+      <h2 class="wk">2. 挑地點 <small id="pcount"></small></h2>
+      <div id="places" class="wk"></div>
+      <h2 class="mo">2. 挑活動 <small id="mcount"></small></h2>
+      <div id="mlist" class="mo"></div>
     </section>
     <section class="step">
-      <h2>3. 行程 <small>每站預設帶入該地點全部活動，可取消勾選</small></h2>
-      <div id="stops"><div class="empty">從左邊按「加入行程」。</div></div>
+      <div class="kind"><b>貼文種類</b><select id="kind"><option value="weekend">週末活動</option><option value="monthly">每月活動</option></select></div>
+      <h2><span class="wk">3. 行程 <small>每站預設帶入該地點全部活動，可取消勾選</small></span><span class="mo">3. 已選活動 <small>進行中照結束日、即將開始照開始日排</small></span></h2>
+      <div id="stops" class="wk"><div class="empty">從左邊按「加入行程」。</div></div>
+      <div id="msel" class="mo"></div>
       <div class="row" style="margin-top:8px">
-        <label style="flex:1">封面時間 <input id="title" style="width:100%" placeholder="12/18-12/20"></label>
+        <label style="flex:1" class="wk">封面時間 <input id="title" style="width:100%" placeholder="12/18-12/20"></label>
+        <label style="flex:1" class="mo">封面月份 <select id="month" style="width:100%"></select></label>
         <label>發布時間 <input type="date" id="pub"></label>
       </div>
-      <div class="sub" style="color:var(--muted);margin-top:4px">封面時間只是封面上的字；發布那天已經開始的活動，日期會寫成「即日起-結束日」。
+      <div class="sub" style="color:var(--muted);margin-top:4px"><span class="wk">封面時間只是封面上的字；</span>發布那天已經開始的活動，日期會寫成「即日起-結束日」。<span class="mo">「即將開始」只列發布時間之後、封面月份結束前開始的活動。</span>
       </div>
     </section>
   </div>
 
   <section class="step">
-    <h2>4. 貼文分頁預覽 <small>封面圖自己點選（6 張；超過 12 個活動改用 12 圖封面）；行程頁一頁 2 個活動</small></h2>
-    <div id="coverPick"></div>
+    <h2>4. 貼文分頁預覽 <small class="wk">封面圖自己點選（6 張；超過 12 個活動改用 12 圖封面）；行程頁一頁 2 個活動</small><small class="mo">封面只改月份；行程頁一頁 2 個活動</small></h2>
+    <div id="coverPick" class="wk"></div>
     <div class="pages" id="pages"></div>
     <div id="checks"></div>
     <div class="row" style="margin-top:10px">
@@ -180,7 +193,7 @@ function placeOf(v){
   return (v.split(/[ （(，,]/)[0]||"其他地點").trim();
 }
 
-let EVENTS=[], mode="open", stops=[], titleEdited=false, ftype="", ftag="";
+let EVENTS=[], mode="open", stops=[], titleEdited=false, ftype="", ftag="", kind="weekend", mpicked=new Set();
 
 async function fetchJSON(f){
   for(const u of [RAW(f), f+"?t="+Date.now()]){try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
@@ -281,7 +294,50 @@ function renderStops(){
 // 一頁最多 3 個；超過就平均拆（4→2+2、5→3+2、7→3+2+2）
 function split(n){if(n<=3)return[n];const k=Math.ceil(n/3),base=Math.floor(n/k),extra=n%k;return Array.from({length:k},(_,i)=>base+(i<extra?1:0))}
 
+// ===== 每月活動 =====
+function pubDate(){return d($("#pub").value)||d(iso(new Date()))}
+function monthEnd(){const v=$("#month").value;if(!v)return null;const [y,m]=v.split("-").map(Number);return new Date(y,m,0)}
+function filt(e){const q=$("#q").value.trim().toLowerCase();
+  return (!ftype||e.type===ftype)&&(!ftag||(e.tags||["其他"]).includes(ftag))&&(!q||(e.title+" "+(e.venue||"")+" "+e.place).toLowerCase().includes(q))}
+// 進行中：發布時間當天已開始、還沒結束（照結束日，快結束的在前）
+// 即將開始：發布時間之後、封面月份結束前開始（照開始日，早開始的在前）
+function monthlyGroups(){
+  const p=pubDate(), me=monthEnd();
+  const on=EVENTS.filter(e=>{const s=d(e.startDate),en=d(e.endDate);return s&&s<=p&&(!en||en>=p)&&filt(e)})
+    .sort((a,b)=>(a.endDate||"9999").localeCompare(b.endDate||"9999")||a.title.localeCompare(b.title));
+  const up=EVENTS.filter(e=>{const s=d(e.startDate);return s&&s>p&&(!me||s<=me)&&filt(e)})
+    .sort((a,b)=>a.startDate.localeCompare(b.startDate)||(a.endDate||"9").localeCompare(b.endDate||"9"));
+  return {on,up};
+}
+function renderMonthly(){
+  const {on,up}=monthlyGroups(), P=pubDate();
+  $("#mcount").textContent=`進行中 ${on.length}／即將開始 ${up.length}`;
+  const grp=(key,name,list)=>`<div class="grp"><h3>${name} <small>${list.length} 個</small><button class="ghost" data-mall="${key}" data-v="1">全選</button><button class="ghost" data-mall="${key}" data-v="0">全不選</button></h3>
+    ${list.map(e=>evRow(e,true,mpicked.has(e.id))).join("")||`<div class="empty">沒有活動</div>`}</div>`;
+  $("#mlist").innerHTML=grp("on","▶ 進行中",on)+grp("up","▶ 即將開始",up);
+  const {pon,pup}=monthlyPicked();
+  const li=(e,t)=>`<div class="ev"><span>${esc(e.title)}<div class="meta">${esc(t)}｜${esc(venueLabel(e.venue))}</div></span></div>`;
+  $("#msel").innerHTML=(pon.length+pup.length)?
+    `<div class="grp"><h3>▶ 現在就能逛 <small>${pon.length} 個</small></h3>${pon.map(e=>li(e,e.endDate?md(d(e.endDate))+" 結束":"售完為止")).join("")||`<div class="empty">（沒有選）</div>`}</div>
+     <div class="grp"><h3>▶ 即將開幕 <small>${pup.length} 個</small></h3>${pup.map(e=>li(e,md(d(e.startDate))+" 開幕")).join("")||`<div class="empty">（沒有選）</div>`}</div>`
+    :`<div class="empty">從左邊勾選要放進貼文的活動。</div>`;
+}
+function monthlyPicked(){const {on,up}=monthlyGroups();return {pon:on.filter(e=>mpicked.has(e.id)),pup:up.filter(e=>mpicked.has(e.id))}}
+function buildMonthly(){
+  const pub=pubDate(),{pon,pup}=monthlyPicked(), mv=$("#month").value, mnum=mv?+mv.split("-")[1]:"";
+  const ev=e=>({id:e.id,title:e.title,type:e.type,tags:e.tags,startDate:e.startDate||"",endDate:e.endDate||"",period:period(e,pub),
+    hours:e.hours||"",price:e.price||"",venue:e.venue||"",venueLabel:venueLabel(e.venue),image:e.image||"",link:e.link||"",ig:e.ig||""});
+  const plan={kind:"monthly",coverMonth:mv,coverText:`${mnum}月`,publishDate:$("#pub").value,createdAt:new Date().toISOString(),
+    canvaDesign:"DAHdSk9DbOA",template:{cover:1,itinerary:20,perPage:2},
+    groups:[{name:"現在就能逛",events:pon.map(ev)},{name:"即將開幕",events:pup.map(ev)}],pages:[{type:"cover"}]};
+  plan.stops=plan.groups.map((g,i)=>({no:i+1,label:g.name,events:g.events}));   // 讓預覽、檢查共用
+  const all=[...pon,...pup].map(e=>e.id);
+  for(let k=0;k<all.length;k+=2)plan.pages.push({type:"itinerary",eventIds:all.slice(k,k+2)});
+  plan.coverImages=[];plan.coverSlots=0;
+  return plan;
+}
 function buildPlan(){
+  if(kind==="monthly")return buildMonthly();
   const [ws,we]=win();
   const pub=d($("#pub").value);
   const plan={weekStart:$("#ws").value,weekEnd:$("#we").value,coverDate:$("#title").value.trim(),publishDate:$("#pub").value,
@@ -310,27 +366,42 @@ function renderPages(){
   const plan=buildPlan(), byId=new Map(plan.stops.flatMap(s=>s.events).map(e=>[e.id,e]));
   renderCoverPick(plan,byId);
   $("#pages").innerHTML=plan.pages.map((p,i)=>{
+    if(p.type==="cover"&&plan.kind==="monthly")return `<div class="pg cover"><b>封面（範本第 1 頁）</b><span style="font-size:26px;font-weight:800">${esc(plan.coverText||"?月")}</span>雙北<br><small>發布：${esc(plan.publishDate||"?")}</small><span class="pno">P${i+1}</span></div>`;
     if(p.type==="cover")return `<div class="pg cover"><b>封面（${plan.coverImages.length}/${plan.coverSlots} 張圖）</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
     return `<div class="pg"><b>行程</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
-  if(!plan.stops.length)probs.push("請先加入至少 1 個地點");
-  plan.stops.forEach(s=>{if(!s.events.length)probs.push(`第 ${s.no} 站沒有勾選活動`)});
+  const M=plan.kind==="monthly";
+  if(M){if(!evs.length)probs.push("請先勾選要放進貼文的活動");if(!plan.coverMonth)probs.push("請選封面月份")}
+  else{if(!plan.stops.length)probs.push("請先加入至少 1 個地點");
+  plan.stops.forEach(s=>{if(!s.events.length)probs.push(`第 ${s.no} 站沒有勾選活動`)});}
   const noImg=evs.filter(e=>!e.image).map(e=>e.title);
   if(noImg.length)probs.push(`缺圖片（每個活動都要有圖）：${noImg.join("、")}——請先到活動雷達按「編輯」，從相簿選圖或直接貼上圖片`);
   const noInfo=evs.filter(e=>!e.hours||!e.price).map(e=>e.title);
   if(noInfo.length)probs.push(`缺營業時間或票價：${noInfo.join("、")}（可以先送，Claude 會再查；查不到會標「請確認」）`);
-  const coverShort=evs.length>0&&plan.coverImages.length<Math.min(plan.coverSlots,evs.length);
+  const coverShort=!M&&evs.length>0&&plan.coverImages.length<Math.min(plan.coverSlots,evs.length);
   if(coverShort)probs.push(`封面圖片還沒選滿：${plan.coverImages.length}／${plan.coverSlots}`);
   $("#checks").innerHTML=probs.map(p=>`<div class="warn">・${esc(p)}</div>`).join("");
-  const blocking=!plan.stops.length||plan.stops.some(s=>!s.events.length)||noImg.length>0||coverShort;
+  const blocking=M?(!evs.length||!plan.coverMonth||noImg.length>0):(!plan.stops.length||plan.stops.some(s=>!s.events.length)||noImg.length>0||coverShort);
   $("#saveBtn").disabled=blocking||!token(); $("#copyBtn").disabled=blocking;
   renderCaption();
   $("#saveHint").textContent=!token()?"儲存需要先登入管理模式（管理網址 admin.html）":"";
 }
 
 // IG 貼文文案（格式照海風月刊固定版本）
+const CAP_TAIL=["————————","展覽•快閃•活動•市集","分享自己感興趣的精選活動",
+    "如果我們喜好一致就追蹤起來吧!","👉月底更：當月展覽、當月快閃店","👉不定期週更：每週週末限定活動","👉其他：展覽速逛、探店",
+    "#快閃店 #假日活動 #台北景點 #新北景點 #台北活動"];
+function captionMonthly(plan){
+  const [on,up]=plan.groups, L=[`【${plan.coverText}雙北活動懶人包】`,"動漫｜熱門IP｜文創｜流行",""];
+  const item=(e,t)=>{L.push(`📍${e.title}(${t})`);if(e.venueLabel||e.venue)L.push(`地點｜${e.venueLabel||e.venue}`);L.push("")};
+  if(on.events.length){L.push("▶現在就能逛🏃‍➡️","");on.events.forEach(e=>item(e,e.endDate?md(d(e.endDate))+"結束":"售完為止"))}
+  if(up.events.length){L.push("▶即將開幕","");up.events.forEach(e=>item(e,md(d(e.startDate))+"開幕"))}
+  L.push("(相關資訊如有不同，請以活動官網為準)",...CAP_TAIL);
+  return L.join("\n");
+}
 function caption(plan){
+  if(plan.kind==="monthly")return captionMonthly(plan);
   const lines=[`【${plan.coverDate||""}雙北活動懶人包】`,""];
   for(const s of plan.stops){ if(!s.events.length)continue;
     lines.push(`📍${s.label||s.place}`); for(const e of s.events)lines.push(`▶${e.title}`); lines.push(""); }
@@ -349,19 +420,20 @@ function renderCoverPick(plan,byId){
       return `<button data-cov="${esc(e.id)}" class="${k>=0?"on":""}" title="${esc(e.title)}">${img?`<img src="${esc(img)}" alt="" referrerpolicy="no-referrer">`:`<span class="noimg">缺圖</span>`}${k>=0?`<span class="n">${k+1}</span>`:""}</button>`}).join("")}</div>`;
 }
 function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan()); }
-function renderAll(){renderPlaces();renderStops();renderPages()}
+function renderAll(){if(kind==="monthly")renderMonthly();else{renderPlaces();renderStops()}renderPages()}
 
 function instruction(path){
+  if(kind==="monthly")return `請幫我把每月活動做成 Canva 貼文：${path?`repo 的 ${path}`:"以下 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），封面用第1頁範本（只改月份數字），行程用第20頁範本，先給我看預覽再存檔。`;
   return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），套用範本（活動 12 個以內用第18頁封面、超過 12 個用第19頁 12 圖封面，行程用第20頁），先給我看預覽再存檔。`;
 }
 async function save(){
-  const plan=buildPlan(), path=`plans/${plan.weekStart||"plan"}.json`;
+  const plan=buildPlan(), path=plan.kind==="monthly"?`plans/monthly-${plan.coverMonth}.json`:`plans/${plan.weekStart||"plan"}.json`;
   $("#saveBtn").disabled=true;
   try{
     let sha;const g=await fetch(`${API}/contents/${path}?ref=${BRANCH}`,{headers:hdr(),cache:"no-store"});
     if(g.ok)sha=(await g.json()).sha;
     const r=await fetch(`${API}/contents/${path}`,{method:"PUT",headers:{...hdr(),"Content-Type":"application/json"},
-      body:JSON.stringify({message:`週末行程 ${plan.weekStart}～${plan.weekEnd}`,content:b64(JSON.stringify(plan,null,1)),branch:BRANCH,...(sha?{sha}:{})})});
+      body:JSON.stringify({message:plan.kind==="monthly"?`每月活動 ${plan.coverMonth}`:`週末行程 ${plan.weekStart}～${plan.weekEnd}`,content:b64(JSON.stringify(plan,null,1)),branch:BRANCH,...(sha?{sha}:{})})});
     if(!r.ok)throw new Error(r.status);
     await navigator.clipboard.writeText(instruction(path)).catch(()=>{});
     toast("已儲存！指令已複製，貼給 Claude 就會開始做 Canva");
@@ -381,6 +453,11 @@ function defaults(){
   const fri=new Date(sun);fri.setDate(sun.getDate()-2);
   $("#title").value=`${md(fri)}-${md(sun)}`;
   $("#pub").value=iso(t);
+  // 封面月份：今天起 12 個月；20 號以後預設下個月（月底發下個月的懶人包）
+  const opts=[];for(let i=-1;i<12;i++){const m=new Date(t.getFullYear(),t.getMonth()+i,1);opts.push(`${m.getFullYear()}-${String(m.getMonth()+1).padStart(2,"0")}`)}
+  $("#month").innerHTML=opts.map(v=>`<option value="${v}">${v.slice(0,4)} 年 ${+v.slice(5)} 月</option>`).join("");
+  const def=new Date(t.getFullYear(),t.getMonth()+(t.getDate()>=20?1:0),1);
+  $("#month").value=`${def.getFullYear()}-${String(def.getMonth()+1).padStart(2,"0")}`;
 }
 function hint(){
   const [ws,we]=win();
@@ -412,8 +489,9 @@ document.addEventListener("click",e=>{if(e.target.closest(".grip"))e.preventDefa
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
-  if(t.parentElement&&t.parentElement.id==="types"){ftype=t.dataset.t;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));renderPlaces();return}
-  if(t.parentElement&&t.parentElement.id==="tagsSeg"){ftag=t.dataset.g;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));renderPlaces();return}
+  if(t.parentElement&&t.parentElement.id==="types"){ftype=t.dataset.t;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));kind==="monthly"?renderAll():renderPlaces();return}
+  if(t.parentElement&&t.parentElement.id==="tagsSeg"){ftag=t.dataset.g;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));kind==="monthly"?renderAll():renderPlaces();return}
+  if(t.dataset.mall){const {on,up}=monthlyGroups();(t.dataset.mall==="on"?on:up).forEach(e=>t.dataset.v==="1"?mpicked.add(e.id):mpicked.delete(e.id));renderAll();return}
   if(t.parentElement&&t.parentElement.id==="mode"){mode=t.dataset.m;[...t.parentElement.children].forEach(b=>b.classList.toggle("on",b===t));hint();renderAll();return}
   if(t.dataset.add){const p=t.dataset.add;const ids=visible().filter(x=>x.place===p).map(x=>x.id); // 依目前的類型／細類篩選預先勾選
     stops.push({place:p,label:p.replace("華山1914文創園區","華山文創園區"),time:"",picked:new Set(ids)});renderAll();return}
@@ -433,14 +511,17 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("change",e=>{
   const st=e.target.closest(".stop");
+  if(e.target.id==="kind"){kind=e.target.value;document.body.classList.toggle("monthly",kind==="monthly");capEdited=false;renderAll();return}
+  if(e.target.closest("#mlist")&&e.target.type==="checkbox"){e.target.checked?mpicked.add(e.target.dataset.id):mpicked.delete(e.target.dataset.id);renderAll();return}
+  if(e.target.id==="month"){renderAll();return}
   if(st&&e.target.type==="checkbox"){const s=stops[+st.dataset.i];e.target.checked?s.picked.add(e.target.dataset.id):s.picked.delete(e.target.dataset.id);renderPages()}
   if(e.target.id==="ws"||e.target.id==="we"){const [a,b]=win();hint();renderAll()}
-  if(e.target.id==="pub")renderPages();
+  if(e.target.id==="pub"){kind==="monthly"?renderAll():renderPages()}
 });
 document.addEventListener("input",e=>{
   const st=e.target.closest(".stop");
   if(st&&e.target.dataset.f){stops[+st.dataset.i][e.target.dataset.f]=e.target.value;renderPages()}
-  if(e.target.id==="q")renderPlaces();
+  if(e.target.id==="q"){kind==="monthly"?renderAll():renderPlaces()}
   if(e.target.id==="caption")capEdited=true;
   if(e.target.id==="title"){titleEdited=true;renderPages()}
 });
