@@ -50,7 +50,7 @@
   "huashan-f85729a2c303": "hidden",
   "huashan-9e463e0ddd5f": "approved",
   "w-b78fa27ac3": "approved",
-  "w-8778879d28": "pending",
+  "w-8778879d28": "approved",
   "w-f14b4502b7": "approved",
   "w-b26cf6bd03": "pending",
   "huashan-fc24896207b4": "approved",
@@ -1100,6 +1100,25 @@
    "link": "https://www.moelong.com/moelongnews/archives/67070",
    "ig": "",
    "description": ""
+  },
+  "w-8778879d28": {
+   "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-05",
+   "endDate": "2027-01-10",
+   "venue": "大巨蛋秀泰影城 2F",
+   "hours": "12/5-12/15 平日13:00-22:00、假日11:00-22:00；12/16起 平日11:00-22:00、假日10:30-22:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0hxacsuys.jpg",
+   "link": "https://zeekmagazine.com/archives/269076",
+   "ig": "",
+   "description": "",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
