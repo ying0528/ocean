@@ -357,7 +357,7 @@ function buildPlan(){
   });
   // 範本：行程頁一頁 2 個活動，照行程順序接著排
   const all=plan.stops.flatMap(s=>s.events.map(e=>e.id));
-  // 活動超過 12 個用第 19 頁（12 張圖的封面），否則用第 18 頁（6 張圖）
+  // 活動超過 12 個用「週末封面 12 圖」，否則用「週末封面 6 圖」
   const big=all.length>12;
   plan.coverTemplate=big?TPL.cover12:TPL.cover6;
   const picked=new Set(all);
