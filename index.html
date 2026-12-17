@@ -94,10 +94,23 @@
   dialog::backdrop{background:rgba(20,30,60,.4)}
   dialog h2{margin:0 0 10px;font-size:19px}
   dialog p,dialog li{font-size:14px}
-  .form{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+  .form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 10px}
   .form label{font-size:12.5px;color:var(--muted);display:grid;gap:3px}
   .form .full{grid-column:1/-1}
-  .form input,.form select,.form textarea{width:100%}
+  .form input,.form select,.form textarea{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+  /* iPhone 的日期欄有預設最小寬度，會把畫面撐開 */
+  .form input[type=date]{-webkit-appearance:none;appearance:none;min-height:40px;display:block;text-align:left}
+  .form input[type=date]::-webkit-date-and-time-value{text-align:left}
+  .drow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 34px;gap:8px;align-items:end;margin-bottom:6px}
+  .drow .delRange{padding:8px 0;width:34px;height:40px}
+  .rangehint{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+  dialog#editor{overflow-x:hidden;box-sizing:border-box}
+  @media (max-width:560px){
+    dialog{width:calc(100vw - 16px);max-width:none;padding:16px 14px;margin:8px auto;max-height:calc(100dvh - 16px)}
+    .form{grid-template-columns:minmax(0,1fr)}
+    .form > label, .form > div{grid-column:1/-1}
+    .imgbtns{flex-wrap:wrap}
+  }
   .checks{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--ink)}
   .checks label{display:inline-flex;gap:4px;align-items:center;color:var(--ink);font-size:14px}
   .checks input{width:auto}
@@ -186,7 +199,7 @@
     <div class="full" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
     <div class="full" id="f_dates"></div>
     <div class="full" style="margin-top:-4px"><button type="button" class="ghost" id="addRange" style="padding:6px 12px;font-size:13px">＋ 新增日期區間</button>
-      <span style="font-size:12px;color:var(--muted)">同一個活動、地點、時間但日期有跳開（例如每週六日）才需要；最多 3 個</span></div>
+      <span class="rangehint">同一個活動、地點、時間但日期有跳開（例如每週六日）才需要；最多 3 個</span></div>
     <label class="full">活動地點<input id="f_venue" placeholder="華山文創園區 中5B館"></label>
     <label>營業時間<input id="f_hours" placeholder="11:00-19:00"></label>
     <label>活動票價<select id="f_price"><option value="">（未填）</option><option>免費</option><option>付費</option><option>預約制</option></select></label>
@@ -472,7 +485,6 @@ let editingId=null, hiddenRanges=[];
 function addDateRow(s="",e=""){
   const box=$("#f_dates"),n=box.children.length;if(n>=3)return;
   const row=document.createElement("div");row.className="drow";
-  row.style.cssText="display:grid;grid-template-columns:1fr 1fr 38px;gap:10px;align-items:end;margin-bottom:6px";
   row.innerHTML=`<label>${n?`第 ${n+1} 段 開始`:"開始日期"}<input type="date" class="ds" value="${esc(s)}"></label><label>${n?"結束":"結束日期"}<input type="date" class="de" value="${esc(e)}"></label>${n?`<button type="button" class="ghost delRange" style="padding:8px 10px" title="刪掉這段">✕</button>`:"<span></span>"}`;
   box.appendChild(row);
   $("#addRange").hidden=box.children.length>=3;
