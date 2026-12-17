@@ -168,7 +168,6 @@
    "description": ""
   },
   "twtc-e1ca111e2b39": {
-   "frozen": true,
    "title": "2026萬代卡牌嘉年華",
    "type": "市集&活動",
    "city": "臺北市",
@@ -179,11 +178,13 @@
    "endDate": "2026-12-20",
    "venue": "台北世貿一館",
    "hours": "09:00 ~ 17:00",
-   "price": "",
+   "price": "預約制",
    "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxh98jv68g7y.jpg",
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574",
    "ig": "",
-   "description": ""
+   "description": "",
+   "frozen": true,
+   "manual": true
   },
   "huashan-4f39c1a20454": {
    "frozen": true,
