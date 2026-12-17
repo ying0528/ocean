@@ -988,12 +988,13 @@
    "manual": true
   },
   "w-316aef61c3": {
-   "frozen": true,
    "title": "2026 北流耶誕小鎮",
    "type": "市集&活動",
    "city": "臺北市",
    "tags": [
-    "音樂"
+    "音樂",
+    "市集",
+    "其他"
    ],
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
@@ -1003,7 +1004,9 @@
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661849_1_1.jpg",
    "link": "https://news.ltn.com.tw/news/life/breakingnews/5661849",
    "ig": "",
-   "description": ""
+   "description": "",
+   "frozen": true,
+   "manual": true
   },
   "w-bed6ff1784": {
    "title": "攤玩聖誕市集",
