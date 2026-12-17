@@ -411,7 +411,7 @@ function caption(plan){
   const lines=[`【${plan.coverDate||""}雙北活動懶人包】`,""];
   for(const s of plan.stops){ if(!s.events.length)continue;
     lines.push(`📍${s.label||s.place}`); for(const e of s.events)lines.push(`▶${e.title}`); lines.push(""); }
-  lines.push("(相關資訊如有錯誤，請以活動官網為準)","————————","展覽•快閃•活動•市集","分享自己感興趣的精選活動",
+  lines.push("(相關資訊如有不同，請以活動官網為準)","————————","展覽•快閃•活動•市集","分享自己感興趣的精選活動",
     "如果我們喜好一致就追蹤起來吧!","👉月底更：當月展覽、當月快閃店","👉不定期週更：每週週末限定活動","👉其他：展覽速逛、探店",
     "#快閃店 #假日活動 #台北景點 #新北景點 #台北活動");
   return lines.join("\n");
