@@ -147,7 +147,8 @@
   "w-c641cb3e82": "approved",
   "w-83d70e4f9e": "hidden",
   "huashan-44204796b4c1": "approved",
-  "w-a1a17dd098": "approved"
+  "w-a1a17dd098": "approved",
+  "w-01307c3471": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1139,6 +1140,26 @@
    "link": "https://www.4gamers.com.tw/news/detail/83522/gakuen-idolmaster-steampunk-merch-preorder-justdan",
    "ig": "",
    "description": ""
+  },
+  "w-01307c3471": {
+   "title": "「粉紅兔執事的優雅日常」快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP",
+    "遊戲"
+   ],
+   "startDate": "2026-11-30",
+   "endDate": "2027-01-03",
+   "venue": "遠東百貨信義A13 9F",
+   "hours": "週日至週四 11:00–21:30；週五、週六及例假日前夕 11:00–22:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0ocatbqc5.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DgWquk6zJno/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==",
+   "description": "《戀與製作人》× MY FRIEND RABBIT",
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
