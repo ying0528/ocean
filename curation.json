@@ -28,7 +28,7 @@
   "huashan-a341af2c67d2": "pending",
   "twtc-b03461de6cc5": "hidden",
   "huashan-3a96d4b7be0d": "hidden",
-  "huashan-e1d3325d1b5a": "pending",
+  "huashan-e1d3325d1b5a": "approved",
   "huashan-4f39c1a20454": "approved",
   "w-04ae1d649e": "pending",
   "huashan-b6f982a85144": "hidden",
@@ -1215,6 +1215,27 @@
      "e": "2027-01-03"
     }
    ],
+   "frozen": true,
+   "manual": true
+  },
+  "huashan-e1d3325d1b5a": {
+   "title": "GOOD OLD DAYS 生活選物 聯名好物 快閃",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP",
+    "其他"
+   ],
+   "venue": "華山文創園區 中4E館 配電室",
+   "hours": "11:00-21:00",
+   "price": "免費",
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GODS_1600x700.jpg",
+   "link": "https://www.huashan1914.com/exhibition/goodolddays",
+   "ig": "",
+   "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。",
+   "startDate": "2026-12-16",
+   "endDate": "2027-02-15",
+   "ranges": [],
    "frozen": true,
    "manual": true
   }
