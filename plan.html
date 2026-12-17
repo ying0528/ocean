@@ -95,7 +95,7 @@
     </div>
     <div class="row" style="margin-top:8px" id="typeRow">
       <span class="sub" style="color:var(--muted)">類型</span>
-      <span class="seg" id="types"><button data-t="" class="on">全部</button><button data-t="展覽">展覽</button><button data-t="快閃店">快閃店</button><button data-t="市集&amp;活動">市集&amp;活動</button><button data-t="聯名">聯名</button></span>
+      <span class="seg" id="types"><button data-t="" class="on">全部</button><button data-t="展覽">展覽</button><button data-t="快閃店">快閃店</button><button data-t="市集&amp;活動">市集&amp;活動</button></span>
       <span class="sub" style="color:var(--muted)">細類</span>
       <span class="seg" id="tagsSeg"><button data-g="" class="on">全部</button><button data-g="動漫">動漫</button><button data-g="熱門IP">熱門IP</button><button data-g="藝文">藝文</button><button data-g="音樂">音樂</button><button data-g="遊戲">遊戲</button><button data-g="市集">市集</button><button data-g="其他">其他</button></span>
     </div>
@@ -229,7 +229,7 @@ async function load(){
   // 已上架的快照：來源不見了也照樣顯示
   for(const [id,ed] of Object.entries(cur.edits||{})) if(ed&&ed.frozen&&cur.status[id]==="approved"&&!map.has(id)) map.set(id,{id});
   EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);if(!(cur.status[e.id]==="approved"&&(cur.edits[e.id]||{}).frozen))venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
-    .filter(e=>e.status==="approved"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));
+    .filter(e=>e.status==="approved"&&e.type!=="聯名"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));   // 貼文不放聯名
 }
 
 function win(){return [d($("#ws").value),d($("#we").value)]}
