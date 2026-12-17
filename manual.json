@@ -1823,7 +1823,9 @@
    "link": "https://www.instagram.com/p/Df9S7TzEzqo/",
    "image": "",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-9ae1c792e1",
@@ -1842,9 +1844,11 @@
    "venue": "遠東 Garden City（大巨蛋）7F",
    "city": "臺北市",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=316167",
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/24/0b1fe5e602c235f12ac7effe2f21dgc5.JPG",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-b97f8da1bc",
@@ -1864,9 +1868,11 @@
    "venue": "誠品生活新店三樓黑盒子（新北市新店區中興路三段70號3F）",
    "city": "新北市",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=316502",
-   "image": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/49/c16e9fd0770c6ffb31e2c7e02f21fxx5.JPG",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-393dbab99e",
@@ -1887,7 +1893,9 @@
    "link": "https://www.instagram.com/p/Dgtq55BkWLb/",
    "image": "",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-0144fcd2b8",
@@ -1906,9 +1914,11 @@
    "venue": "LEIBLE COFFEE",
    "city": "臺北市",
    "link": "https://www.kadokawa.com.tw/blog/posts/20261112",
-   "image": "",
+   "image": "https://img.shoplineapp.com/media/image_clips/6af52370a8eb1f3768e00b16/original.JPG?1794450288=&owner_id=655b0f3c9b81d900188b35f1",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   }
  ]
 }
