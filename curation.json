@@ -151,7 +151,8 @@
   "w-01307c3471": "approved",
   "w-5d750e5282": "hidden",
   "m-mxr5c24p": "approved",
-  "w-0144fcd2b8": "approved"
+  "w-0144fcd2b8": "approved",
+  "w-355922910e": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1181,6 +1182,39 @@
    "startDate": "2026-12-19",
    "endDate": "2026-12-27",
    "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "w-355922910e": {
+   "title": "16號市集「走歐！過聖誕」",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "市集"
+   ],
+   "venue": "心中山線形公園（捷運中山站至雙連站）",
+   "hours": "每週五、六、日 13:00-20:00（12/24、12/31 加開）",
+   "price": "免費",
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202611/6B0D479225D321796032402.jpeg",
+   "link": "https://www.marieclaire.com.tw/lifestyle/travel/97373",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-18",
+   "endDate": "2027-01-03",
+   "ranges": [
+    {
+     "s": "2026-12-18",
+     "e": "2026-12-20"
+    },
+    {
+     "s": "2026-12-24",
+     "e": "2026-12-27"
+    },
+    {
+     "s": "2026-12-31",
+     "e": "2027-01-03"
+    }
+   ],
    "frozen": true,
    "manual": true
   }
