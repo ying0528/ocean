@@ -1919,6 +1919,71 @@
    "ig": "",
    "imageTried": true,
    "hoursTried": true
+  },
+  {
+   "id": "w-7c29d872bf",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-17",
+   "title": "好享聖誕夜未眠市集",
+   "type": "市集&活動",
+   "tags": [
+    "藝文",
+    "其他"
+   ],
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "hours": "12:00–19:00",
+   "price": "免費",
+   "venue": "花博公園圓山園區環形廣場（臺北市中山區玉門街1號）",
+   "city": "臺北市",
+   "link": "https://www.facebook.com/groups/3234744010161624/permalink/4271141649855183/",
+   "image": "",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-5ef07a4442",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-17",
+   "title": "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP",
+    "其他"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-13",
+   "hours": "",
+   "price": "",
+   "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+   "city": "臺北市",
+   "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
+   "image": "",
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-6d4dd6cedd",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-17",
+   "title": "2027台北設計玩創意文具展 × 2027台北國際玩具設計展",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-25",
+   "hours": "",
+   "price": "預約制",
+   "venue": "台北世界貿易中心展覽大樓一館（臺北市信義區信義路五段5號）",
+   "city": "臺北市",
+   "link": "https://www.instagram.com/p/DgFAhnCh1pz/",
+   "image": "",
+   "description": "",
+   "ig": ""
   }
  ]
 }
