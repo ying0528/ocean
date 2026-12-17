@@ -51,7 +51,7 @@
   "huashan-9e463e0ddd5f": "approved",
   "w-b78fa27ac3": "approved",
   "w-8778879d28": "pending",
-  "w-f14b4502b7": "pending",
+  "w-f14b4502b7": "approved",
   "w-b26cf6bd03": "pending",
   "huashan-fc24896207b4": "approved",
   "huashan-280eee820f8c": "approved",
@@ -1082,6 +1082,24 @@
    "link": "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃",
    "ig": "",
    "description": "今年聖誕，Jo Malone London 將 Gift Man 化身為品牌的佳節送禮驚喜使者， 搭乘充滿英倫風情的復古禮物車穿梭城市，把 Jo Malone London 最具代表性的英倫送禮藝術與佳節喜悅帶到大家身邊。 迎接年末送禮季，Jo Malone London 攜手 LINE 購物串聯線上與線下購物體驗， …"
+  },
+  "w-f14b4502b7": {
+   "frozen": true,
+   "title": "TOHO Special POP-UP STORE（哥吉拉、藥師少女等）",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-09-24",
+   "endDate": "2027-01-04",
+   "venue": "南港LaLaport B1F 迷你廣場",
+   "hours": "依百貨營業時間",
+   "price": "免費",
+   "image": "https://imgmoelong.sgp1.digitaloceanspaces.com/moelongnews/wp-content/uploads/2026/09/23191434/2026septohospecialpopstoreprologue01-1200x629.jpg",
+   "link": "https://www.moelong.com/moelongnews/archives/67070",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
