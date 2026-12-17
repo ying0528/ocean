@@ -146,7 +146,8 @@
   "w-bed6ff1784": "approved",
   "w-c641cb3e82": "approved",
   "w-83d70e4f9e": "hidden",
-  "huashan-44204796b4c1": "approved"
+  "huashan-44204796b4c1": "approved",
+  "w-a1a17dd098": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1119,6 +1120,25 @@
    "description": "",
    "frozen": true,
    "manual": true
+  },
+  "w-a1a17dd098": {
+   "frozen": true,
+   "title": "THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫",
+    "遊戲"
+   ],
+   "startDate": "2027-01-20",
+   "endDate": "2027-01-26",
+   "venue": "松山文創園區 三號倉庫",
+   "hours": "",
+   "price": "免費",
+   "image": "https://img.4gamers.com.tw/news-image/1a96f45d-4500-45ba-a6bc-9078bca312cd.jpg",
+   "link": "https://www.4gamers.com.tw/news/detail/83522/gakuen-idolmaster-steampunk-merch-preorder-justdan",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
