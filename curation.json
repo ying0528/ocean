@@ -150,7 +150,8 @@
   "w-a1a17dd098": "approved",
   "w-01307c3471": "approved",
   "w-5d750e5282": "hidden",
-  "m-mxr5c24p": "approved"
+  "m-mxr5c24p": "approved",
+  "w-0144fcd2b8": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1160,6 +1161,26 @@
    "link": "",
    "ig": "https://www.instagram.com/p/DgWquk6zJno/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==",
    "description": "《戀與製作人》× MY FRIEND RABBIT",
+   "frozen": true,
+   "manual": true
+  },
+  "w-0144fcd2b8": {
+   "title": "鴨梨子的午茶派對 DUCK-C4 CAFE",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "venue": "LEIBLE COFFEE",
+   "hours": "11:00-19:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5duakd90c.jpg",
+   "link": "https://twkadokawa.kktix.cc/events/duckc4",
+   "ig": "https://www.instagram.com/p/DfpB0KoGQm4/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-27",
+   "ranges": [],
    "frozen": true,
    "manual": true
   }
