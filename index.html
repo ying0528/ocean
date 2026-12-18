@@ -474,7 +474,7 @@ function colCard(e){
       <div class="info"><div><b>活動期間｜</b>${esc(period(e))}</div></div>
       ${e.description?`<div class="desc">${esc(e.description)}</div>`:""}
       <div class="foot">
-        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">官網連結 ↗</a>`:""}
+        ${link?`<a href="${esc(link)}" target="_blank" rel="noopener">活動連結 ↗</a>`:""}
         ${ig?`<a class="ig" href="${esc(ig)}" target="_blank" rel="noopener" aria-label="Instagram"><img src="ig.png" alt="">IG連結</a>`:""}
       </div>
       ${admin}
@@ -550,7 +550,7 @@ function render(){
 // ---- 編輯 / 新增 ----
 let editingId=null, hiddenRanges=[], gallery=[];
 function applyTypeUI(){const col=$("#f_type").value==="聯名";$("#editor").classList.toggle("col",col);
-  $("#linkLbl").textContent=col?"官網連結":"活動連結";$("#descLbl").textContent=col?"介紹":"備註／介紹";
+  $("#linkLbl").textContent="活動連結";$("#descLbl").textContent=col?"介紹":"備註／介紹";
   [...$("#f_dates").children].slice(1).forEach(r=>r.hidden=col)}
 function renderMulti(){
   $("#multi").innerHTML=gallery.map((u,i)=>`<div class="th"><img src="${esc(u)}" alt="" referrerpolicy="no-referrer"><span class="n">${i?i+1:"封面"}</span><button type="button" class="x" data-rm="${i}" aria-label="移除">✕</button></div>`).join("")
