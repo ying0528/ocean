@@ -1940,7 +1940,9 @@
    "link": "https://www.facebook.com/groups/3234744010161624/permalink/4271141649855183/",
    "image": "",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-5ef07a4442",
@@ -1955,14 +1957,16 @@
    ],
    "startDate": "2026-12-31",
    "endDate": "2027-01-13",
-   "hours": "",
+   "hours": "例假日 11:00-21:30（例假日前一日 11:00-22:00）",
    "price": "",
    "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
    "city": "臺北市",
    "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
-   "image": "",
+   "image": "https://www.qsquare.com.tw/uploadfile/filebook01_list/P261214000386f7/SLI/328_73_081e9e574dc436432f4b05e63ad3e5ba_1797213902.jpg",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-6d4dd6cedd",
@@ -1983,7 +1987,9 @@
    "link": "https://www.instagram.com/p/DgFAhnCh1pz/",
    "image": "",
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-cab6f6dcaf",
