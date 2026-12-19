@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-18T09:00+08:00",
- "count": 62,
+ "updatedAt": "2026-12-19T08:54+08:00",
+ "count": 65,
  "sources": {
   "華山文創園區": 30,
-  "松山文創園區": 17,
-  "南港展覽館": 1,
+  "松山文創園區": 19,
+  "南港展覽館": 2,
   "台北世貿": 6,
   "中正紀念堂": 7,
   "科教館": 4
@@ -625,24 +625,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-cc28514d8af8",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-18",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-eb26ed297f34",
    "title": "「Chiikawa Clinic」華山快閃店",
    "type": "快閃店",
@@ -823,6 +805,24 @@
    "link": "https://www.huashan1914.com/exhibition/LINE Rangers",
    "description": "✨ 李多慧 12/19（六）現身華山！一起展開銀河應援任務！ 🚀 人氣啦啦隊女神李多慧即將現身華山劇場，與粉絲近距離互動！💖 《LINE Rangers 銀河特攻隊》將於 12/19（六）–12/20（日）在華山劇場舉辦「銀河特派任務－多慧應援作戰」，邀請大家一起加入銀河冒險！ 🌟 活動精彩亮點 💃 李多慧限定…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-2e55ca7fede1",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-19",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-fff3528d9b81",
@@ -1062,6 +1062,24 @@
    "source": "songshan"
   },
   {
+   "id": "songshan-3ceb4070bdbc",
+   "title": "散步遊者市集 冬青日隅・聖誕小市",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1797560444_2cf67e2fc50d8d02039a.jpg",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "hours": "13:00-19:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
+   "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。",
+   "source": "songshan"
+  },
+  {
    "id": "huashan-c45ad8fbffae",
    "title": "膽大黨 Animation Works展",
    "type": "展覽",
@@ -1132,6 +1150,42 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
    "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，",
    "source": "songshan"
+  },
+  {
+   "id": "songshan-779bd92e9bc0",
+   "title": "流光藝境",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1797564507_5c5e1441a2e6f331fa5a.jpg",
+   "startDate": "2027-01-30",
+   "endDate": "2027-04-18",
+   "hours": "10:00-21:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4",
+   "description": "《流光藝境》以旅居加拿大的華裔女性藝術家 ZHEN-RU 的攝影創作為核心，攜手臺灣科技藝術團隊，將瞬息流轉的光色凝鍊為心靈的沉浸式藝術旅程。七大藝境融合光影、聲音、香氣與互動科技，開啟感官與想像交織",
+   "source": "songshan"
+  },
+  {
+   "id": "tainex-3a6a39b15ee1",
+   "title": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/assets/img/legacy/event-default-1.jpg",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-23",
+   "hours": "",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/744",
+   "description": "",
+   "source": "tainex"
   }
  ],
  "cacheVersion": 5,
@@ -1507,6 +1561,19 @@
    "hours": "10:00-18:00",
    "price": "",
    "description": "六名身分迥異的參賽者、一間密室、 五道莊子思想謎題、五千萬元獎金。 誰是這裡最快樂的人？ 什麼樣的人最有用？ 誰能解開謎題，活著逃出去？ 這一次，你不只是觀眾，而是第七位參賽者！ 戴上VR"
-  }
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "13:00-19:00",
+   "price": "免費入場",
+   "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "10:00-21:00",
+   "price": "",
+   "description": "《流光藝境》以旅居加拿大的華裔女性藝術家 ZHEN-RU 的攝影創作為核心，攜手臺灣科技藝術團隊，將瞬息流轉的光色凝鍊為心靈的沉浸式藝術旅程。七大藝境融合光影、聲音、香氣與互動科技，開啟感官與想像交織"
+  },
+  "https://www.tainex.com.tw/event/744": {}
  }
 }
