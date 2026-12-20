@@ -1,33 +1,15 @@
 {
- "updatedAt": "2026-12-19T08:54+08:00",
- "count": 65,
+ "updatedAt": "2026-12-20T08:02+08:00",
+ "count": 59,
  "sources": {
   "華山文創園區": 30,
   "松山文創園區": 19,
   "南港展覽館": 2,
   "台北世貿": 6,
-  "中正紀念堂": 7,
+  "中正紀念堂": "失敗：https://www.cksmh.gov.tw/News_Actives_photo.aspx?n=6067: 405 Client Error: Method Not Allowed for url: https://www.cksmh",
   "科教館": 4
  },
  "events": [
-  {
-   "id": "cksmh-c31808861555",
-   "title": "自由花蕊",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/51331/AD/51331_0_0_597284.jpg",
-   "startDate": "2025-11-24",
-   "endDate": "2030-12-31",
-   "hours": "",
-   "venue": "中正紀念堂 常設展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331",
-   "description": "",
-   "source": "cksmh"
-  },
   {
    "id": "songshan-ea15479296ef",
    "title": "XR 沉浸玩家 XR PLAYHOUSE｜三大 VR 節目",
@@ -246,24 +228,6 @@
    "source": "huashan"
   },
   {
-   "id": "cksmh-c5bdf39cfb33",
-   "title": "她的民主路",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61182/AD/61182_0_0_218110.png",
-   "startDate": "2026-11-05",
-   "endDate": "2030-12-31",
-   "hours": "",
-   "venue": "中正紀念堂 三樓多媒體人權展區",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "songshan-4067eda08d6b",
    "title": "松山文創園區藝術窗框計畫一海潮如息：水、土地與我們",
    "type": "展覽",
@@ -316,24 +280,6 @@
    "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6173",
    "description": "",
    "source": "ntsec"
-  },
-  {
-   "id": "cksmh-4c2b9b886464",
-   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
-   "startDate": "2026-11-10",
-   "endDate": "2027-01-31",
-   "hours": "09:00-18:00",
-   "venue": "中正紀念堂 中央通廊",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
-   "description": "",
-   "source": "cksmh"
   },
   {
    "id": "songshan-c851c9b8236e",
@@ -444,24 +390,6 @@
    "source": "huashan"
   },
   {
-   "id": "cksmh-e85b0a3e10c3",
-   "title": "鳩安居歲月-張克齊藝術回顧展",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61197/AD/61197_0_0_814512.jpg",
-   "startDate": "2026-12-16",
-   "endDate": "2027-01-05",
-   "hours": "",
-   "venue": "中正紀念堂 2展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "tainex-722ac61964b7",
    "title": "2026 臺灣服務業國際博覽會",
    "type": "市集&活動",
@@ -496,24 +424,6 @@
    "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36030",
    "description": "",
    "source": "twtc"
-  },
-  {
-   "id": "cksmh-b3aad695137b",
-   "title": "TOMICA & PLARAIL交通慶典 in TAIPEI",
-   "type": "展覽",
-   "tags": [
-    "熱門IP"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61193/AD/61193_0_0_203126.jpg",
-   "startDate": "2026-12-17",
-   "endDate": "2027-03-01",
-   "hours": "10:00-18:00",
-   "venue": "中正紀念堂 1展廳",
-   "city": "臺北市",
-   "price": "新台幣300元",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
-   "description": "",
-   "source": "cksmh"
   },
   {
    "id": "songshan-ccb458e91c5f",
@@ -716,24 +626,6 @@
    "source": "huashan"
   },
   {
-   "id": "cksmh-a00bede41dc7",
-   "title": "金赫獎年度設計展《鼓動未來》",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61195/AD/61195_0_0_461084.jpg",
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-23",
-   "hours": "",
-   "venue": "中正紀念堂 3展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "twtc-e1ca111e2b39",
    "title": "2026萬代卡牌嘉年華",
    "type": "市集&活動",
@@ -807,24 +699,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-2e55ca7fede1",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-19",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-fff3528d9b81",
    "title": "散步遊者市集 新歲與歡慶",
    "type": "市集&活動",
@@ -862,24 +736,6 @@
    "source": "huashan"
   },
   {
-   "id": "cksmh-7a0f9be406f3",
-   "title": "洄瀾情深 蔡美慧畫藝暨陶瓷展",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61194/AD/61194_0_0_293791.jpg",
-   "startDate": "2026-12-19",
-   "endDate": "2027-01-03",
-   "hours": "",
-   "venue": "中正紀念堂 4展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "huashan-dd0edd7b71bb",
    "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
    "type": "展覽",
@@ -897,6 +753,24 @@
    "link": "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展",
    "description": "繼高雄、台北兩站快閃店之後，《藥師少女的獨語》再度回到華山！「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區中4B館舉辦「藥師少女的獨語【宮廷的試煉】沉浸體驗展」。這一次，活動全面升級為沉浸體驗展，在享受大型場景布置，以及與由現場NPC互動的同時，與貓貓和壬氏攜手…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-8a69308d3842",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-20",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "songshan-2970e250b0aa",
@@ -1184,18 +1058,30 @@
    "city": "臺北市",
    "price": "",
    "link": "https://www.tainex.com.tw/event/744",
-   "description": "",
+   "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
+  },
+  {
+   "id": "cksmh-4c2b9b886464",
+   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
+   "startDate": "2026-11-10",
+   "endDate": "2027-01-31",
+   "hours": "09:00-18:00",
+   "venue": "中正紀念堂 中央通廊",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+   "description": "",
+   "source": "cksmh"
   }
  ],
  "cacheVersion": 5,
  "detailCache": {
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "週一至週日 10:00-18:00",
@@ -1267,12 +1153,6 @@
    "hours": "11:00-19:00（假日 11:00-20:00）",
    "price": "",
    "description": "在只有春冬兩季的雪國小町 每㇐顆生甜甜圈， 都來自雪國小町的手作日常， 手工細細揉出雪般柔軟、輕盈，且富含層次的生甜甜圈。 甜香緩緩升起，是時間靜靜流動的證明， 也是它為日常注入溫柔魔法的方式。 如今，這份療癒將被延續，每顆圈圈背後有著.... ㇐句藏在心裡的話， ㇐種你想保留的小確幸， ㇐場走進故事與風格的五感之旅。…"
-  },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
@@ -1346,22 +1226,10 @@
    "price": "",
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。"
   },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36030": {
    "image": "",
    "hours": "09:00-17:00",
    "price": "",
-   "description": ""
-  },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193": {
-   "image": "",
-   "hours": "10:00-18:00",
-   "price": "新台幣300元",
    "description": ""
   },
   "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6": {
@@ -1393,12 +1261,6 @@
    "hours": "11:00-19:00",
    "price": "免費入場",
    "description": "活動以毛寵為核心主題，匯聚國內外以毛孩為靈感的藝術家、插畫創作者與寵物生活品牌，打造一場融合藝術展覽與市集文化的複合型展會。這不只是一場市集，更是一次屬於毛孩與人共同參與的藝術生活體驗。"
-  },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
   },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=31574": {
    "image": "",
@@ -1508,12 +1370,6 @@
    "price": "",
    "description": "史努比今年冬天換上滿滿英倫風情！ 《史努比的英倫漫時光》期間限定快閃店將於 2026年12月18日至2027年4月6日，在華山1914文化創意產業園區（中4A館1F）盛大開幕。 本次快閃店集結3座超過2公尺高的巨型充氣偶與濃濃英式風情主題打卡牆，邀請粉絲一同走進倫敦街頭，享受悠閒浪漫的英倫漫時光。 必拍亮點：超過2米的…"
   },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR": {
    "image": "https://files.huashan1914.com/FV_1920_1080.jpg",
    "hours": "10:00-18:00",
@@ -1574,6 +1430,11 @@
    "price": "",
    "description": "《流光藝境》以旅居加拿大的華裔女性藝術家 ZHEN-RU 的攝影創作為核心，攜手臺灣科技藝術團隊，將瞬息流轉的光色凝鍊為心靈的沉浸式藝術旅程。七大藝境融合光影、聲音、香氣與互動科技，開啟感官與想像交織"
   },
-  "https://www.tainex.com.tw/event/744": {}
+  "https://www.tainex.com.tw/event/744": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  }
  }
 }
