@@ -172,7 +172,8 @@
   "w-181c9e888c": "approved",
   "w-80270898ae": "approved",
   "w-d2ecbca717": "hidden",
-  "w-57086f5656": "approved"
+  "w-57086f5656": "approved",
+  "w-29a7d83366": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1558,6 +1559,26 @@
    "ranges": [],
    "frozen": true,
    "manual": true
+  },
+  "w-29a7d83366": {
+   "frozen": true,
+   "title": "2027閃耀新北1314跨河煙火",
+   "type": "市集&活動",
+   "city": "新北市",
+   "tags": [
+    "音樂"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "ranges": "",
+   "images": "",
+   "venue": "淡水、八里兩岸（淡水金色水岸廣場）",
+   "hours": "17:00 起活動（煙火 20:27）",
+   "price": "免費",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a234fcd7c972609cde8aee5a1d3cd6.jpg",
+   "link": "https://supertaste.tvbs.com.tw/travel/362735",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
