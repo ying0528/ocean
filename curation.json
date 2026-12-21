@@ -173,7 +173,8 @@
   "w-80270898ae": "approved",
   "w-d2ecbca717": "hidden",
   "w-57086f5656": "approved",
-  "w-29a7d83366": "approved"
+  "w-29a7d83366": "approved",
+  "songshan-3ceb4070bdbc": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1579,6 +1580,26 @@
    "link": "https://supertaste.tvbs.com.tw/travel/362735",
    "ig": "",
    "description": ""
+  },
+  "songshan-3ceb4070bdbc": {
+   "frozen": true,
+   "title": "散步遊者市集 冬青日隅・聖誕小市",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "市集"
+   ],
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "ranges": "",
+   "images": "",
+   "venue": "松山文創園區",
+   "hours": "13:00-19:00",
+   "price": "免費",
+   "image": "https://www.songshanculturalpark.org/gallery/1797560444_2cf67e2fc50d8d02039a.jpg",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
+   "ig": "",
+   "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。"
   }
  },
  "added": [
