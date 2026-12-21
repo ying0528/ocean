@@ -160,7 +160,8 @@
   "tainex-3a6a39b15ee1": "hidden",
   "w-5ef07a4442": "approved",
   "huashan-db2d3b960e08": "approved",
-  "w-2cac6eff41": "approved"
+  "w-2cac6eff41": "approved",
+  "w-63a9b5d129": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1365,6 +1366,26 @@
    "description": "",
    "startDate": "2026-11-13",
    "endDate": "2026-12-27",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "w-63a9b5d129": {
+   "title": "2026公館聖誕季「誕願與你 奇遇水博」",
+   "type": "耶誕&跨年",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "venue": "臺北自來水園區",
+   "hours": "週二至週四09:00-20:00；週五至週日09:00-21:00（週一休園）",
+   "price": "付費",
+   "image": "https://www.peoplenews.tw/wp-content/uploads/2026/12/WLVwhesO4M79-e1796370361674.webp",
+   "link": "https://www.peoplenews.tw/articles/lifestyle/71438",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-31",
    "ranges": [],
    "frozen": true,
    "manual": true
