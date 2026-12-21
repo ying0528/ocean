@@ -159,7 +159,8 @@
   "w-6d4dd6cedd": "approved",
   "tainex-3a6a39b15ee1": "hidden",
   "w-5ef07a4442": "approved",
-  "huashan-db2d3b960e08": "approved"
+  "huashan-db2d3b960e08": "approved",
+  "w-2cac6eff41": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1347,6 +1348,26 @@
    "link": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
    "ig": "",
    "description": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World しあわせが集まる 幸福不一定是什麼了不起的大事，也可能是一個微笑、一份陪伴，或是許多平凡小事的集合。 迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi），以充滿童趣的線條與招牌微笑小人物，帶領觀…"
+  },
+  "w-2cac6eff41": {
+   "title": "2026新北歡樂耶誕城",
+   "type": "耶誕&跨年",
+   "city": "新北市",
+   "tags": [
+    "其他"
+   ],
+   "venue": "新北市民廣場、板橋車站站前廣場、萬坪公園、府中廣場",
+   "hours": "17:30-23:00",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxwxwezj3fjv.jpg",
+   "link": "https://news.tvbs.com.tw/travel/4039630",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
