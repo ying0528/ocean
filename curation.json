@@ -161,7 +161,8 @@
   "w-5ef07a4442": "approved",
   "huashan-db2d3b960e08": "approved",
   "w-2cac6eff41": "approved",
-  "w-63a9b5d129": "approved"
+  "w-63a9b5d129": "approved",
+  "w-b97f8da1bc": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1389,6 +1390,27 @@
    "ranges": [],
    "frozen": true,
    "manual": true
+  },
+  "w-b97f8da1bc": {
+   "frozen": true,
+   "title": "TAMASHII FEATURE AREA",
+   "type": "展覽",
+   "city": "新北市",
+   "tags": [
+    "動漫",
+    "熱門IP"
+   ],
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-27",
+   "ranges": "",
+   "images": "",
+   "venue": "誠品生活新店三樓黑盒子（新北市新店區中興路三段70號3F）",
+   "hours": "週日至週四 11:00–21:30；週五及週六 11:00–22:00",
+   "price": "",
+   "image": "https://p2.bahamut.com.tw/B/2KU/49/c16e9fd0770c6ffb31e2c7e02f21fxx5.JPG",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316502",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
