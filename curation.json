@@ -157,7 +157,8 @@
   "songshan-2970e250b0aa": "hidden",
   "songshan-779bd92e9bc0": "hidden",
   "w-6d4dd6cedd": "approved",
-  "tainex-3a6a39b15ee1": "hidden"
+  "tainex-3a6a39b15ee1": "hidden",
+  "w-5ef07a4442": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1304,6 +1305,27 @@
    "ranges": [],
    "frozen": true,
    "manual": true
+  },
+  "w-5ef07a4442": {
+   "frozen": true,
+   "title": "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP",
+    "其他"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-13",
+   "ranges": "",
+   "images": "",
+   "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+   "hours": "例假日 11:00-21:30（例假日前一日 11:00-22:00）",
+   "price": "免費",
+   "image": "https://www.qsquare.com.tw/uploadfile/filebook01_list/P261214000386f7/SLI/328_73_081e9e574dc436432f4b05e63ad3e5ba_1797213902.jpg",
+   "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
