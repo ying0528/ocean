@@ -171,7 +171,8 @@
   "w-f25a03009c": "approved",
   "w-181c9e888c": "approved",
   "w-80270898ae": "approved",
-  "w-d2ecbca717": "hidden"
+  "w-d2ecbca717": "hidden",
+  "w-57086f5656": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1537,6 +1538,26 @@
    "link": "https://supertaste.tvbs.com.tw/hot/362651",
    "ig": "",
    "description": ""
+  },
+  "w-57086f5656": {
+   "title": "2026臺北耶誕愛無限",
+   "type": "耶誕&跨年",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "venue": "大安森林公園",
+   "hours": "17:00-22:00",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx0759kgzzh.jpg",
+   "link": "https://supertaste.tvbs.com.tw/hot/362792",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-03",
+   "endDate": "2027-01-01",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
