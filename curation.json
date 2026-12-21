@@ -169,7 +169,8 @@
   "w-b38e457ac2": "hidden",
   "w-53e0376a75": "hidden",
   "w-f25a03009c": "approved",
-  "w-181c9e888c": "approved"
+  "w-181c9e888c": "approved",
+  "w-80270898ae": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1513,6 +1514,26 @@
    "price": "免費",
    "image": "",
    "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+   "ig": "",
+   "description": ""
+  },
+  "w-80270898ae": {
+   "frozen": true,
+   "title": "2026 五股夏綠地耶誕嘉年華",
+   "type": "市集&活動",
+   "city": "新北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-11-13",
+   "endDate": "2026-12-27",
+   "ranges": "",
+   "images": "",
+   "venue": "五股環保藝術公園",
+   "hours": "17:30起",
+   "price": "",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a217448ef873e4994ff40073f60162.jpg",
+   "link": "https://supertaste.tvbs.com.tw/hot/362651",
    "ig": "",
    "description": ""
   }
