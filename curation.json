@@ -168,7 +168,8 @@
   "w-e2d7a2849d": "approved",
   "w-b38e457ac2": "hidden",
   "w-53e0376a75": "hidden",
-  "w-f25a03009c": "approved"
+  "w-f25a03009c": "approved",
+  "w-181c9e888c": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1475,6 +1476,43 @@
    "price": "",
    "image": "",
    "link": "https://www.twmarket.tw/2026-11-1312-27-%E6%96%B0%E5%8C%97%E5%B8%82-%E8%AA%A0%E5%93%81%E6%96%B0%E6%9D%BF%E5%BA%97-restart-%E5%B8%82%E9%9B%86%E5%93%81%E7%89%8C%E6%8B%9B%E5%8B%9F/",
+   "ig": "",
+   "description": ""
+  },
+  "w-181c9e888c": {
+   "frozen": true,
+   "title": "混市集 聖誕週末",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-27",
+   "ranges": [
+    {
+     "s": "2026-12-04",
+     "e": "2026-12-06"
+    },
+    {
+     "s": "2026-12-11",
+     "e": "2026-12-13"
+    },
+    {
+     "s": "2026-12-18",
+     "e": "2026-12-20"
+    },
+    {
+     "s": "2026-12-25",
+     "e": "2026-12-27"
+    }
+   ],
+   "images": "",
+   "venue": "東區頂好廣場一帶（捷運忠孝復興站）",
+   "hours": "每週五、六、日 16:00-22:00",
+   "price": "免費",
+   "image": "",
+   "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
    "ig": "",
    "description": ""
   }
