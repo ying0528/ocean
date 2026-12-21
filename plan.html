@@ -224,6 +224,10 @@ async function load(){
   const [a,b,c,vh]=await Promise.all([fetchJSON("scraped.json"),fetchJSON("manual.json"),fetchJSON("curation.json"),fetchJSON("venue_hours.json")]);
   if(vh)VENUES=vh;
   const cur=Object.assign({status:{},edits:{},added:[]},c||{});
+  // 自訂主分類（在主頁編輯頁新增的）也加進篩選按鈕
+  const tbox=document.getElementById("types");
+  (cur.types||[]).filter(t=>t&&!["展覽","快閃店","市集&活動","聯名"].includes(t)&&!tbox.querySelector(`[data-t="${CSS.escape(t)}"]`))
+    .forEach(t=>{const b=document.createElement("button");b.dataset.t=t;b.textContent=t;tbox.appendChild(b)});
   const map=new Map();
   for(const e of [...((a||{}).events||[]),...((b||{}).events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
   // 已上架的快照：來源不見了也照樣顯示

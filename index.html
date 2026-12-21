@@ -62,6 +62,15 @@
   .multi .th .n{position:absolute;left:3px;bottom:3px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;border-radius:999px;padding:0 6px}
   .multi .add{aspect-ratio:1/1;border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;color:var(--muted);font-size:22px;cursor:pointer;background:#fff}
   #editor.col .nocol{display:none!important}
+  .typemgr-link{font-size:12px;margin-left:6px;color:var(--navy);text-decoration:underline}
+  .typemgr{background:#f6f7fb;border-radius:12px;padding:10px 12px;font-size:13px}
+  .tm-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .tm-list span{background:#fff;border-radius:999px;padding:4px 10px;box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:6px}
+  .tm-list span.fixed{color:var(--muted)}
+  .tm-list button{border:0;background:none;padding:0 2px;color:#c0392b;font-weight:700;cursor:pointer;box-shadow:none}
+  .tm-add{display:flex;gap:6px}.tm-add input{flex:1;min-width:0}
+  .tm-hint{color:var(--muted);font-size:12px;margin-top:6px}
+  .types button.on.custom{background:var(--navy)}
   #editor:not(.col) .onlycol{display:none!important}
   .filters{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);display:grid;gap:10px}
   .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -172,9 +181,6 @@
   </div>
   <div class="types" id="types">
     <button data-t="" class="on">全部</button>
-    <button data-t="展覽">展覽</button>
-    <button data-t="快閃店">快閃店</button>
-    <button data-t="市集&活動">市集&活動</button>
   </div>
   <div class="filters">
     <div class="row">
@@ -221,8 +227,13 @@
   <h2 id="edTitle">編輯活動</h2>
   <div class="form">
     <label class="full">活動名稱<input id="f_title"></label>
-    <label>主分類<select id="f_type"><option>展覽</option><option>快閃店</option><option>市集&amp;活動</option><option>聯名</option></select></label>
+    <label>主分類 <a href="#" id="typeMgrBtn" class="typemgr-link">管理分類</a><select id="f_type"></select></label>
     <label class="nocol">縣市<select id="f_city"><option>臺北市</option><option>新北市</option></select></label>
+    <div class="full typemgr" id="typeMgr" hidden>
+      <div class="tm-list" id="tmList"></div>
+      <div class="tm-add"><input id="tmNew" placeholder="新分類名稱（例：講座）" maxlength="12"><button type="button" id="tmAdd">＋ 新增</button></div>
+      <div class="tm-hint">展覽、快閃店、市集&amp;活動、聯名是固定分類，不能刪除。新增的分類存檔後全站都會看到。</div>
+    </div>
     <div class="full nocol" style="font-size:12.5px;color:var(--muted)">細類<div class="checks" id="f_tags"></div></div>
     <div class="full" id="f_dates"></div>
     <div class="full nocol" style="margin-top:-4px"><button type="button" class="ghost" id="addRange" style="padding:6px 12px;font-size:13px">＋ 新增日期區間</button>
@@ -264,7 +275,7 @@
 const OWNER="ying0528", REPO="ocean", BRANCH="main", WORKFLOW="update-events.yml";
 const RAW=f=>`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${f}?t=${Date.now()}`;
 const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
-const TYPES=["展覽","快閃店","市集&活動","聯名"], TAGS=["動漫","熱門IP","藝文","音樂","遊戲","市集","其他"];
+const BASE_TYPES=["展覽","快閃店","市集&活動","聯名"]; let TYPES=[...BASE_TYPES]; const TAGS=["動漫","熱門IP","藝文","音樂","遊戲","市集","其他"];
 const EMOJI={"展覽":"🖼️","快閃店":"🛍️","市集&活動":"🎪","聯名":"🤝"};
 const PAGE=48;
 const $=s=>document.querySelector(s);
@@ -330,8 +341,8 @@ async function loadAll(){
   const base=Object.assign({status:{},edits:{},added:[]},c||{});
   // 重新讀取時，保留這台裝置還沒存檔的修改
   cur={status:{...base.status,...changes.status},edits:{...base.edits,...changes.edits},
-    added:[...(base.added||[]).filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
-  merge();
+    added:[...(base.added||[]).filter(a=>!changes.added[a.id]),...Object.values(changes.added)],types:changes.types||base.types||[]};
+  refreshTypes();merge();
 }
 // 票價只分「免費／付費／預約制」：舊資料的文字自動換算；快閃店沒寫就當免費入場
 function normPrice(p,type){p=(p||"").trim();
@@ -381,7 +392,7 @@ async function save(retry=0){
     const base=Object.assign({status:{},edits:{},added:[]},latest||cur);
     const edits={...base.edits,...sent.edits};Object.keys(edits).forEach(k=>{if(edits[k]===null)delete edits[k]});
     const merged={status:{...base.status,...sent.status},edits,
-      added:[...(base.added||[]).filter(a=>!sent.added[a.id]),...Object.values(sent.added)]};
+      added:[...(base.added||[]).filter(a=>!sent.added[a.id]),...Object.values(sent.added)],types:sent.types||base.types||[]};
     const body={message:"更新活動審核 "+new Date().toLocaleString("zh-TW"),content:b64(JSON.stringify(merged,null,1)),branch:BRANCH};
     if(curSha)body.sha=curSha;
     const r=await fetch(`${API}/contents/curation.json`,{method:"PUT",headers:hdr(),body:JSON.stringify(body)});
@@ -391,17 +402,36 @@ async function save(retry=0){
     curSha=(await r.json()).content.sha;
     // 送出的修改已存好就從待送清單移除（送出期間又有新修改的保留）
     for(const k of ["status","edits","added"])for(const id in sent[k])if(JSON.stringify(changes[k][id])===JSON.stringify(sent[k][id]))delete changes[k][id];
+    if(JSON.stringify(changes.types)===JSON.stringify(sent.types))changes.types=null;
     // 畫面改用合併後的最新版，再疊上還沒送的修改
     cur={status:{...merged.status,...changes.status},edits:{...merged.edits,...changes.edits},
-      added:[...merged.added.filter(a=>!changes.added[a.id]),...Object.values(changes.added)]};
-    merge();render();
+      added:[...merged.added.filter(a=>!changes.added[a.id]),...Object.values(changes.added)],types:changes.types||merged.types};
+    refreshTypes();merge();render();
     toast("已儲存 ✓");
   }catch(err){toast("⚠︎ "+err.message);dirty=true}
   finally{saving=false}
 }
 window.addEventListener("beforeunload",e=>{if(dirty||saving){e.preventDefault();e.returnValue=""}});
 // 只記錄「這台裝置改了什麼」，存檔時套在 GitHub 最新版上，不會蓋掉別台裝置的修改
-let changes={status:{},edits:{},added:{}};
+let changes={status:{},edits:{},added:{},types:null};
+// ---- 主分類：固定 4 個＋自訂（存在 curation.json 的 types） ----
+function customTypes(){return (changes.types||cur.types||[]).filter(t=>t&&!BASE_TYPES.includes(t))}
+function refreshTypes(){
+  TYPES=[...BASE_TYPES.slice(0,3),...customTypes(),"聯名"];
+  const sel=$("#f_type"),v=sel.value;
+  sel.innerHTML=TYPES.map(t=>`<option>${esc(t)}</option>`).join("");if(TYPES.includes(v))sel.value=v;
+  const box=$("#types");[...box.querySelectorAll("button[data-t]:not([data-t=''])")].forEach(b=>b.remove());
+  TYPES.filter(t=>t!=="聯名").forEach(t=>{const b=document.createElement("button");b.dataset.t=t;b.textContent=t;
+    if(!BASE_TYPES.includes(t))b.classList.add("custom");b.classList.toggle("on",types.has(t));box.appendChild(b)});
+  [...types].forEach(t=>{if(!TYPES.includes(t))types.delete(t)});
+  renderTypeMgr();
+}
+function renderTypeMgr(){
+  const el=$("#tmList");if(!el)return;
+  el.innerHTML=BASE_TYPES.map(t=>`<span class="fixed">🔒 ${esc(t)}</span>`).join("")+
+    customTypes().map(t=>`<span>${esc(t)}<button type="button" data-deltype="${esc(t)}" title="刪除">✕</button></span>`).join("");
+}
+function setCustomTypes(list){changes.types=list;refreshTypes();queueSave()}
 // 上架時把當下顯示的內容存成快照（frozen），之後刷新場館、改規則都不會再動到已上架的活動
 const SNAP=["title","type","city","tags","startDate","endDate","ranges","images","venue","hours","price","image","link","ig","description"];
 function freeze(id){const e=ALL.find(x=>x.id===id);if(!e)return;
@@ -570,7 +600,7 @@ document.addEventListener("click",ev=>{
     [...$("#f_dates").children].forEach((r,i)=>{const ls=r.querySelectorAll("label");ls[0].firstChild.textContent=i?`第 ${i+1} 段 開始`:"開始日期";ls[1].firstChild.textContent=i?"結束":"結束日期"});
     $("#addRange").hidden=$("#f_dates").children.length>=3}
 });
-function openEditor(e){
+function openEditor(e){$("#typeMgr").hidden=true;
   editingId=e?e.id:null;
   $("#edTitle").textContent=e?"編輯活動":"新增活動";
   $("#f_tags").innerHTML=TAGS.map(t=>`<label><input type="checkbox" value="${t}" ${e&&e.tags.includes(t)?"checked":""}> ${t}</label>`).join("");
@@ -665,6 +695,17 @@ $("#clearImg").onclick=()=>{$("#f_image").value="";showPrev("");imgMsg("")};
 $("#f_image").addEventListener("input",()=>showPrev(safeUrl($("#f_image").value.trim())));
 $("#edCancel").onclick=()=>$("#editor").close();
 $("#f_type").addEventListener("change",applyTypeUI);
+$("#typeMgrBtn").onclick=ev=>{ev.preventDefault();const m=$("#typeMgr");m.hidden=!m.hidden;renderTypeMgr()};
+$("#tmAdd").onclick=()=>{const n=$("#tmNew").value.trim().replace(/\s+/g," ");if(!n)return;
+  if(TYPES.includes(n)){toast("已經有「"+n+"」這個分類");return}
+  setCustomTypes([...customTypes(),n]);$("#tmNew").value="";$("#f_type").value=n;applyTypeUI();toast("已新增分類「"+n+"」")};
+$("#tmNew").addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();$("#tmAdd").click()}});
+$("#tmList").onclick=ev=>{const b=ev.target.closest("[data-deltype]");if(!b)return;const t=b.dataset.deltype;
+  if(BASE_TYPES.includes(t))return;
+  const used=ALL.filter(e=>e.type===t).length+(($("#f_type").value===t)?0:0);
+  if(used){toast(`還有 ${used} 筆活動用「${t}」，請先把它們改成別的分類`);return}
+  if($("#f_type").value===t){toast("這筆活動正在用這個分類，請先選別的分類");return}
+  setCustomTypes(customTypes().filter(x=>x!==t));toast("已刪除分類「"+t+"」")};
 $("#edSave").onclick=()=>{
   if(uploading){toast("圖片還在上傳，等一下");return}
   const isCol=$("#f_type").value==="聯名";
@@ -756,7 +797,7 @@ $("#section").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;sect
   document.body.classList.toggle("collab",section==="collab");shown=PAGE;render()};
 $("#types").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;const t=b.dataset.t;
   if(!t)types.clear();else types.has(t)?types.delete(t):types.add(t);
-  if(types.size===TYPES.length)types.clear();
+  if(types.size===TYPES.length-1)types.clear();
   document.querySelectorAll("#types button").forEach(x=>x.classList.toggle("on",x.dataset.t?types.has(x.dataset.t):!types.size));shown=PAGE;render()};
 $("#views").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;view=b.dataset.v;document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("on",x===b));shown=PAGE;render()};
 $("#tagRow").onclick=ev=>{const b=ev.target.closest(".chip");if(!b)return;const t=b.dataset.tag;tags.has(t)?tags.delete(t):tags.add(t);shown=PAGE;render()};
@@ -776,7 +817,7 @@ document.body.addEventListener("click",ev=>{
 });
 $("#list").addEventListener("click",ev=>{if(ev.target.id==="moreBtn"){shown+=PAGE;render()}});
 
-(async()=>{applyAdminUI();await loadAll();render()})();
+(async()=>{applyAdminUI();refreshTypes();await loadAll();render()})();
 // 手機分頁常常一直開著：切回這個分頁、或每 3 分鐘，就重新讀一次資料（有未存檔的修改時不讀，避免蓋掉）
 async function refreshData(force){
   if(!force&&(dirty||saving||document.hidden))return;
