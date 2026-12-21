@@ -174,7 +174,8 @@
   "w-d2ecbca717": "hidden",
   "w-57086f5656": "approved",
   "w-29a7d83366": "approved",
-  "songshan-3ceb4070bdbc": "approved"
+  "songshan-3ceb4070bdbc": "approved",
+  "w-f90113d033": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1600,6 +1601,26 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
    "ig": "",
    "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。"
+  },
+  "w-f90113d033": {
+   "title": "2027 台北國際電玩展 Taipei Game Show",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "遊戲"
+   ],
+   "venue": "南港展覽館1館",
+   "hours": "",
+   "price": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx3niqpjh41.jpg",
+   "link": "https://tgs.tca.org.tw/index_c.php",
+   "ig": "",
+   "description": "",
+   "startDate": "2027-01-21",
+   "endDate": "2027-01-24",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
