@@ -175,7 +175,8 @@
   "w-57086f5656": "approved",
   "w-29a7d83366": "approved",
   "songshan-3ceb4070bdbc": "approved",
-  "w-f90113d033": "approved"
+  "w-f90113d033": "approved",
+  "m-mxyoyj7c": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1682,6 +1683,28 @@
    "description": "",
    "startDate": "2026-12-31",
    "endDate": "2027-03-15",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  {
+   "id": "m-mxyoyj7c",
+   "source": "手動新增",
+   "title": "BEATASANA 聖誕 Techno Yoga",
+   "type": "耶誕&跨年",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "venue": "微風廣場本館 9F",
+   "hours": "13:00／15:00／17:00",
+   "price": "付費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxyoyc2h1hsz.jpg",
+   "link": "https://moondog.kktix.cc/events/beatasana03?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-30",
    "ranges": [],
    "frozen": true,
    "manual": true
