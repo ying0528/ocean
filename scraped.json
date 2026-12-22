@@ -1,15 +1,33 @@
 {
- "updatedAt": "2026-12-21T08:45+08:00",
- "count": 47,
+ "updatedAt": "2026-12-22T10:53+08:00",
+ "count": 57,
  "sources": {
-  "華山文創園區": 26,
+  "華山文創園區": 28,
   "松山文創園區": 15,
-  "南港展覽館": 1,
+  "南港展覽館": 2,
   "台北世貿": 0,
-  "中正紀念堂": "失敗：https://www.cksmh.gov.tw/News_Actives_photo.aspx?n=6067: 405 Client Error: Method Not Allowed for url: https://www.cksmh",
+  "中正紀念堂": 8,
   "科教館": 4
  },
  "events": [
+  {
+   "id": "cksmh-c31808861555",
+   "title": "自由花蕊",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/51331/AD/51331_0_0_597284.jpg",
+   "startDate": "2025-11-24",
+   "endDate": "2030-12-31",
+   "hours": "",
+   "venue": "中正紀念堂 常設展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331",
+   "description": "",
+   "source": "cksmh"
+  },
   {
    "id": "songshan-ea15479296ef",
    "title": "XR 沉浸玩家 XR PLAYHOUSE｜三大 VR 節目",
@@ -209,6 +227,24 @@
    "source": "huashan"
   },
   {
+   "id": "cksmh-c5bdf39cfb33",
+   "title": "她的民主路",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61182/AD/61182_0_0_218110.png",
+   "startDate": "2026-11-05",
+   "endDate": "2030-12-31",
+   "hours": "",
+   "venue": "中正紀念堂 三樓多媒體人權展區",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182",
+   "description": "",
+   "source": "cksmh"
+  },
+  {
    "id": "songshan-4067eda08d6b",
    "title": "松山文創園區藝術窗框計畫一海潮如息：水、土地與我們",
    "type": "展覽",
@@ -261,6 +297,24 @@
    "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6173",
    "description": "",
    "source": "ntsec"
+  },
+  {
+   "id": "cksmh-4c2b9b886464",
+   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
+   "startDate": "2026-11-10",
+   "endDate": "2027-01-31",
+   "hours": "09:00-18:00",
+   "venue": "中正紀念堂 中央通廊",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "songshan-c851c9b8236e",
@@ -369,6 +423,42 @@
    "link": "https://www.huashan1914.com/exhibition/goodolddays",
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。",
    "source": "huashan"
+  },
+  {
+   "id": "cksmh-e85b0a3e10c3",
+   "title": "鳩安居歲月-張克齊藝術回顧展",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61197/AD/61197_0_0_814512.jpg",
+   "startDate": "2026-12-16",
+   "endDate": "2027-01-05",
+   "hours": "",
+   "venue": "中正紀念堂 2展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197",
+   "description": "",
+   "source": "cksmh"
+  },
+  {
+   "id": "cksmh-b3aad695137b",
+   "title": "TOMICA & PLARAIL交通慶典 in TAIPEI",
+   "type": "展覽",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61193/AD/61193_0_0_203126.jpg",
+   "startDate": "2026-12-17",
+   "endDate": "2027-03-01",
+   "hours": "10:00-18:00",
+   "venue": "中正紀念堂 1展廳",
+   "city": "臺北市",
+   "price": "新台幣300元",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "huashan-91f488daad11",
@@ -498,6 +588,24 @@
    "source": "huashan"
   },
   {
+   "id": "cksmh-a00bede41dc7",
+   "title": "金赫獎年度設計展《鼓動未來》",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61195/AD/61195_0_0_461084.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-23",
+   "hours": "",
+   "venue": "中正紀念堂 3展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195",
+   "description": "",
+   "source": "cksmh"
+  },
+  {
    "id": "huashan-eeac731033f7",
    "title": "死亡筆記本【正義的對決】沉浸體驗展",
    "type": "展覽",
@@ -515,6 +623,24 @@
    "link": "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展",
    "description": "《死亡筆記本》20週年來了，同時，《死亡筆記本》動畫代理商「回歸線娛樂」與「優視傳播」於2026年12月19日至2027年4月6日，在華山1914文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》睽違許久的盛大活動，也是全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解…",
    "source": "huashan"
+  },
+  {
+   "id": "cksmh-7a0f9be406f3",
+   "title": "洄瀾情深 蔡美慧畫藝暨陶瓷展",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61194/AD/61194_0_0_423434.png",
+   "startDate": "2026-12-19",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "venue": "中正紀念堂 4展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "huashan-dd0edd7b71bb",
@@ -536,14 +662,14 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-d8a729d6a7f3",
+   "id": "ntsec-d4baea5fea78",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-21",
+   "startDate": "2026-12-22",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -570,6 +696,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/9cd58e0c-1038-49a2-9b23-d188924a9687",
    "description": "有些東西沒有消失，只因為始終有人珍惜。",
    "source": "songshan"
+  },
+  {
+   "id": "huashan-1c4151e28b1d",
+   "title": "2026愛手創聖誕市集-冬日森之集",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA-resize-02.jpg",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-27",
+   "hours": "11:00-19:00",
+   "venue": "華山文創園區 華山劇場 / 金八廣場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集",
+   "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…",
+   "source": "huashan"
   },
   {
    "id": "huashan-74302300da1a",
@@ -643,6 +787,24 @@
    "link": "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR",
    "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…",
    "source": "huashan"
+  },
+  {
+   "id": "cksmh-8e441e3faf31",
+   "title": "第六屆《烙藝于圖-賴士魁烙畫師生雙年展》",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61196/AD/61196_0_0_656106.jpg",
+   "startDate": "2026-12-24",
+   "endDate": "2027-01-14",
+   "hours": "",
+   "venue": "中正紀念堂 三樓藝廊",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61196",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "songshan-f7fe429ec4df",
@@ -807,6 +969,24 @@
    "source": "songshan"
   },
   {
+   "id": "huashan-88e0aeb58982",
+   "title": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》",
+   "type": "展覽",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/960x540px_0109%E8%8F%AF%E5%B1%B1%E6%96%87%E6%97%85%E5%AD%B8_%E5%BE%9E%E7%94%A2%E5%9C%B0%E5%88%B0%E9%A4%90%E6%A1%8C.jpg",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "hours": "14:00-16:00",
+   "venue": "華山文創園區 中3館 2樓拱廳",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東 × 林嘉琪的年菜風土學",
+   "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》",
+   "source": "huashan"
+  },
+  {
    "id": "songshan-779bd92e9bc0",
    "title": "流光藝境",
    "type": "展覽",
@@ -843,22 +1023,22 @@
    "source": "tainex"
   },
   {
-   "id": "cksmh-4c2b9b886464",
-   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
-   "type": "展覽",
+   "id": "tainex-f97dc4b504e3",
+   "title": "2027第46屆新一代設計展",
+   "type": "市集&活動",
    "tags": [
-    "其他"
+    "藝文"
    ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
-   "startDate": "2026-11-10",
-   "endDate": "2027-01-31",
-   "hours": "09:00-18:00",
-   "venue": "中正紀念堂 中央通廊",
+   "image": "https://www.tainex.com.tw/assets/img/legacy/event-default-2.jpg",
+   "startDate": "2027-05-21",
+   "endDate": "2027-05-24",
+   "hours": "",
+   "venue": "南港展覽館2館",
    "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
-   "description": "",
-   "source": "cksmh"
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/740",
+   "description": "2027第46屆新一代設計展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
   }
  ],
  "cacheVersion": 5,
@@ -1098,7 +1278,7 @@
    "description": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World しあわせが集まる 幸福不一定是什麼了不起的大事，也可能是一個微笑、一份陪伴，或是許多平凡小事的集合。 迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi），以充滿童趣的線條與招牌微笑小人物，帶領觀…"
   },
   "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》展覽商店": {
-   "image": "https://files.huashan1914.com/BN-11.jpg",
+   "image": "https://files.huashan1914.com/華山官網-商店首頁BN.jpg",
    "hours": "10:00-21:00",
    "price": "",
    "description": "《與幾米頭碰頭》全境式沉浸互動展聖誕夜開展！展覽商店同步揭幕，月亮與小男孩入口處迎賓 集結展覽獨家與首發新品，推限定拍貼機與27款聯名盲抽卡機，商店持展覽票享95折 《與幾米頭碰頭》全境式沉浸互動展於2026年12月24日在華山正式開展，展覽商店也於同日揭幕！展期橫跨聖誕節、跨年與農曆新年，正值人們交換祝福的歲末年初；…"
@@ -1144,6 +1324,66 @@
    "hours": "",
    "price": "",
    "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "新台幣300元",
+   "description": ""
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集": {
+   "image": "https://files.huashan1914.com/主視覺-resize-02.jpg",
+   "hours": "11:00-19:00",
+   "price": "",
+   "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…"
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61196": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
+  },
+  "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東 × 林嘉琪的年菜風土學": {
+   "image": "https://files.huashan1914.com/960x540px_0109華山文旅學_從產地到餐桌.jpg",
+   "hours": "14:00-16:00",
+   "price": "",
+   "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》"
+  },
+  "https://www.tainex.com.tw/event/740": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "2027第46屆新一代設計展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
   }
  }
 }
