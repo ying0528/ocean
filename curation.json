@@ -193,7 +193,8 @@
   "w-953c8f3eed": "approved",
   "w-3a62b44412": "approved",
   "w-cab6f6dcaf": "approved",
-  "w-2a491c7b8e": "approved"
+  "w-2a491c7b8e": "approved",
+  "w-14c43e3fcc": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1901,6 +1902,26 @@
    "link": "https://www.beauty321.com/post/73796",
    "ig": "",
    "description": ""
+  },
+  "w-14c43e3fcc": {
+   "title": "臺北最High新年城－2027跨年晚會",
+   "type": "耶誕&跨年",
+   "city": "臺北市",
+   "tags": [
+    "音樂"
+   ],
+   "venue": "台北市政府前市民廣場",
+   "hours": "12/31 19:00-1/1 01:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzzyvbcb57z.jpg",
+   "link": "https://news.ebc.net.tw/news/living/584748",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-01",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
