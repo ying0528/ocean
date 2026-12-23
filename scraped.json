@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T10:53+08:00",
- "count": 57,
+ "updatedAt": "2026-12-23T09:46+08:00",
+ "count": 61,
  "sources": {
-  "華山文創園區": 28,
-  "松山文創園區": 15,
+  "華山文創園區": 31,
+  "松山文創園區": 16,
   "南港展覽館": 2,
   "台北世貿": 0,
   "中正紀念堂": 8,
@@ -533,6 +533,24 @@
    "source": "huashan"
   },
   {
+   "id": "huashan-8e06ab997aa2",
+   "title": "動漫主場",
+   "type": "展覽",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%8B%95%E6%BC%AB%E4%B8%BB%E5%A0%B4-1920x1080.jpg",
+   "startDate": "2026-12-18",
+   "endDate": "2027-04-06",
+   "hours": "11:00-19:00（最後入場 18:45）",
+   "venue": "華山文創園區 西2館 第三乾餾場",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/動漫主場",
+   "description": "宅一番「動漫主場」12/18-4/6集結《進擊的巨人》、《鋼之鍊金術師》、《魔法少女小圓》及《JOJO的奇妙冒險》等熱門動漫IP進駐華山1914文創園區！ 進門就有「動漫主場」車站站牌，彷彿準備搭上開往動漫世界的專屬列車！現場以紅磚牆、拱門廊柱和馬賽克磁磚打造復古街區，還有滿滿的懸掛燈籠，彷彿一秒穿越動漫場景，隨手一拍…",
+   "source": "huashan"
+  },
+  {
    "id": "huashan-c692d07cb91e",
    "title": "史努比的英倫漫時光快閃店",
    "type": "快閃店",
@@ -662,14 +680,32 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-d4baea5fea78",
+   "id": "huashan-1d2a076f3724",
+   "title": "2026華山聖誕村 好事在發聲：聖誕夜街頭演出",
+   "type": "市集&活動",
+   "tags": [
+    "音樂"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E5%9C%A8%E7%99%BC%E8%81%B2_%E5%AE%98%E7%B6%B2(%E5%A3%93%E7%B8%AE)_1.png",
+   "startDate": "2026-12-23",
+   "endDate": "2026-12-25",
+   "hours": "19:00-20:30",
+   "venue": "華山文創園區 千層野台",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/2026華山聖誕村好事在發聲",
+   "description": "聖誕村壓軸演出！2026華山聖誕村 好事在發聲 聖誕夜前夕，邀請大家一同來華山聽露天音樂會！ 從Soul Jazz trumpet 的爵士小號、草黎貓樂團的大提琴與琵琶，還有唐安的小提琴優美演出！ 蔡志遠、吳鎮安、陳虹竹、祐祐等街頭藝人也將帶來精采的現場演唱，和大家一起同樂！ 2026華山聖誕村 好事在發聲 活動地點 …",
+   "source": "huashan"
+  },
+  {
+   "id": "ntsec-2ec95b19c1c7",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-22",
+   "startDate": "2026-12-23",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -985,6 +1021,42 @@
    "link": "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東 × 林嘉琪的年菜風土學",
    "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》",
    "source": "huashan"
+  },
+  {
+   "id": "huashan-acbea7d9461d",
+   "title": "樺山町歷史散步──古蹟文學地景台語導覽工作坊",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%A8%BA%E5%B1%B1%E7%94%BA%E6%AD%B7%E5%8F%B2%E6%95%A3%E6%AD%A5_%E5%8F%A4%E8%B9%9F%E6%96%87%E5%AD%B8%E5%9C%B0%E6%99%AF%E5%8F%B0%E8%AA%9E%E5%B0%8E%E8%A6%BD%E5%B7%A5%E4%BD%9C%E5%9D%8A_960x540.png",
+   "startDate": "2027-01-16",
+   "endDate": "2027-01-30",
+   "hours": "09:00-17:00",
+   "venue": "華山文創園區 中3A館 清酒工坊",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/樺山町歷史散步──古蹟文學地景台語導覽工作坊",
+   "description": "樺山町為日治時期臺北重要的行政區域，至今仍保存著豐富的歷史建築與文化地景，見證城市發展與地方文化的演變，區域內的華山文創園區，更是台灣產業發展史的見證者。 華山文創園區持續辦理台語導覽人才培力，本年度串聯附近的文化資產館舍與藝文單位，推出「樺山町歷史散步──古蹟文學地景台語導覽計畫」，邀請董力玄、何文賢、鄭勝吉等專業講…",
+   "source": "huashan"
+  },
+  {
+   "id": "songshan-06b4f52ef0d2",
+   "title": "Pikmin Bloom Journey 2027 in 臺北",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1797929905_b2781b25a6300f3218bb.jpg",
+   "startDate": "2027-01-30",
+   "endDate": "2027-01-31",
+   "hours": "09:00-18:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc",
+   "description": "此活動是Pikmin Bloom在臺北舉辦的實體活動。購票時可以選擇 2027 年 1 月 30 日（六）或 1 月 31 日（日）其中一天參加，並僅能於所選日期前往特殊地點。造訪特殊地點，即可獲得以",
+   "source": "songshan"
   },
   {
    "id": "songshan-779bd92e9bc0",
@@ -1384,6 +1456,30 @@
    "hours": "",
    "price": "",
    "description": "2027第46屆新一代設計展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.huashan1914.com/exhibition/動漫主場": {
+   "image": "https://files.huashan1914.com/動漫主場-1920x1080.jpg",
+   "hours": "11:00-19:00（最後入場 18:45）",
+   "price": "",
+   "description": "宅一番「動漫主場」12/18-4/6集結《進擊的巨人》、《鋼之鍊金術師》、《魔法少女小圓》及《JOJO的奇妙冒險》等熱門動漫IP進駐華山1914文創園區！ 進門就有「動漫主場」車站站牌，彷彿準備搭上開往動漫世界的專屬列車！現場以紅磚牆、拱門廊柱和馬賽克磁磚打造復古街區，還有滿滿的懸掛燈籠，彷彿一秒穿越動漫場景，隨手一拍…"
+  },
+  "https://www.huashan1914.com/exhibition/2026華山聖誕村好事在發聲": {
+   "image": "https://files.huashan1914.com/好事在發聲_官網(壓縮)_1.png",
+   "hours": "19:00-20:30",
+   "price": "",
+   "description": "聖誕村壓軸演出！2026華山聖誕村 好事在發聲 聖誕夜前夕，邀請大家一同來華山聽露天音樂會！ 從Soul Jazz trumpet 的爵士小號、草黎貓樂團的大提琴與琵琶，還有唐安的小提琴優美演出！ 蔡志遠、吳鎮安、陳虹竹、祐祐等街頭藝人也將帶來精采的現場演唱，和大家一起同樂！ 2026華山聖誕村 好事在發聲 活動地點 …"
+  },
+  "https://www.huashan1914.com/exhibition/樺山町歷史散步──古蹟文學地景台語導覽工作坊": {
+   "image": "https://files.huashan1914.com/樺山町歷史散步_古蹟文學地景台語導覽工作坊_1600x700.png",
+   "hours": "09:00-17:00",
+   "price": "",
+   "description": "樺山町為日治時期臺北重要的行政區域，至今仍保存著豐富的歷史建築與文化地景，見證城市發展與地方文化的演變，區域內的華山文創園區，更是台灣產業發展史的見證者。 華山文創園區持續辦理台語導覽人才培力，本年度串聯附近的文化資產館舍與藝文單位，推出「樺山町歷史散步──古蹟文學地景台語導覽計畫」，邀請董力玄、何文賢、鄭勝吉等專業講…"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "09:00-18:00",
+   "price": "",
+   "description": "此活動是Pikmin Bloom在臺北舉辦的實體活動。購票時可以選擇 2027 年 1 月 30 日（六）或 1 月 31 日（日）其中一天參加，並僅能於所選日期前往特殊地點。造訪特殊地點，即可獲得以"
   }
  }
 }
