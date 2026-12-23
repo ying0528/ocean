@@ -1,0 +1,542 @@
+{
+ "weekStart": "2026-12-23",
+ "weekEnd": "2026-12-27",
+ "coverDate": "12/25-12/27",
+ "publishDate": "2026-12-23",
+ "title": "12/25-12/27",
+ "createdAt": "2026-12-23T09:47:52.529Z",
+ "filter": "這段期間有開的",
+ "canvaDesign": "DAHdSk9DbOA",
+ "template": {
+  "cover": {
+   "pageId": "PBMpY1csQNHmHqkF",
+   "name": "週末封面 6 圖（雙北假日活動，一排 6 格）"
+  },
+  "cover12": {
+   "pageId": "PBGBr4htwZYr1xTG",
+   "name": "週末封面 12 圖（雙北假日活動，兩排 12 格）"
+  },
+  "itinerary": {
+   "pageId": "PBm5p9sspqF8QDMH",
+   "name": "行程頁（一頁 2 個活動框）"
+  },
+  "perPage": 2
+ },
+ "stops": [
+  {
+   "no": 1,
+   "place": "華山1914文創園區",
+   "label": "華山文創園區",
+   "time": "",
+   "events": [
+    {
+     "id": "huashan-1d2a076f3724",
+     "title": "2026華山聖誕村 好事在發聲：聖誕夜街頭演出",
+     "type": "市集&活動",
+     "tags": [
+      "音樂"
+     ],
+     "startDate": "2026-12-23",
+     "endDate": "2026-12-25",
+     "period": "即日起-12/25",
+     "hours": "19:00-20:30",
+     "price": "",
+     "venue": "華山文創園區 千層野台",
+     "venueLabel": "華山文創園區 千層野台",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E5%9C%A8%E7%99%BC%E8%81%B2_%E5%AE%98%E7%B6%B2(%E5%A3%93%E7%B8%AE)_1.png",
+     "link": "https://www.huashan1914.com/exhibition/2026華山聖誕村好事在發聲",
+     "ig": ""
+    },
+    {
+     "id": "huashan-1c4151e28b1d",
+     "title": "2026愛手創聖誕市集-冬日森之集",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-24",
+     "endDate": "2026-12-27",
+     "period": "12/24-12/27",
+     "hours": "11:00-19:00",
+     "price": "",
+     "venue": "華山文創園區 華山劇場 / 金八廣場",
+     "venueLabel": "華山文創園區 華山劇場",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA-resize-02.jpg",
+     "link": "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74302300da1a",
+     "title": "《與幾米頭碰頭》全境式沉浸互動展",
+     "type": "展覽",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-24",
+     "endDate": "2027-02-14",
+     "period": "12/24-2/14",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東3A館",
+     "venueLabel": "華山文創園區 東3A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%B9%BE%E7%B1%B3%E6%B2%89%E6%B5%B8%E5%B1%95_%E5%AE%98%E7%B6%B2banner%20%E8%88%87%E6%B4%BB%E5%8B%95%E5%85%A7%E9%A0%81%E4%B8%BB%E5%9C%96_1600%20x%20700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
+     "ig": ""
+    },
+    {
+     "id": "huashan-c45ad8fbffae",
+     "title": "膽大黨 Animation Works展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-04-06",
+     "period": "12/25-4/6",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東2A館 / 東2B館",
+     "venueLabel": "華山文創園區 東2A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
+     "link": "https://uevent.udnfunlife.com/dandadan_taipei",
+     "ig": "https://www.instagram.com/p/Deq4-e_AQlM/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-a341af2c67d2",
+     "title": "貓樂園市集 | 2026第三屆冬日祈福市集",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-26",
+     "endDate": "2026-12-27",
+     "period": "12/26-12/27",
+     "hours": "11:00-19:00",
+     "price": "",
+     "venue": "華山文創園區 中三前廣場 / 忠孝三角",
+     "venueLabel": "華山文創園區 中三前廣場",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA_%E8%8F%AF%E5%B1%B1%E5%AE%98%E7%B6%B2_1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "place": "中山北車一帶",
+   "label": "中山北車一帶",
+   "time": "",
+   "events": [
+    {
+     "id": "w-355922910e",
+     "title": "16號市集「走歐！過聖誕」",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-01-03",
+     "period": "12/24-12/27、12/31-1/3",
+     "hours": "每週五、六、日 13:00-20:00（12/24、12/31 加開）",
+     "price": "免費",
+     "venue": "心中山線形公園（捷運中山站至雙連站）",
+     "venueLabel": "心中山線形公園（捷運中山站至雙連站）",
+     "image": "https://ia.marieclaire.com.tw/assets/mc/202611/6B0D479225D321796032402.jpeg",
+     "link": "https://www.marieclaire.com.tw/lifestyle/travel/97373",
+     "ig": ""
+    },
+    {
+     "id": "w-96b6220b5f",
+     "title": "台北車站「星願奇蹟之森」限時耶誕市集",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-24",
+     "endDate": "2026-12-27",
+     "period": "12/24-12/27",
+     "hours": "10:00-21:00",
+     "price": "免費",
+     "venue": "臺北車站 一樓多功能展演區",
+     "venueLabel": "臺北車站 一樓多功能展演區",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvt6vypk0g.jpg",
+     "link": "https://www.marieclaire.com.tw/lifestyle/travel/97200",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "place": "板橋府中一帶",
+   "label": "板橋府中一帶",
+   "time": "",
+   "events": [
+    {
+     "id": "w-2cac6eff41",
+     "title": "2026新北歡樂耶誕城",
+     "type": "耶誕&跨年",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-11-13",
+     "endDate": "2026-12-27",
+     "period": "即日起-12/27",
+     "hours": "17:30-23:00",
+     "price": "",
+     "venue": "新北市民廣場、板橋車站站前廣場、萬坪公園、府中廣場",
+     "venueLabel": "新北市民廣場、板橋車站站前廣場、萬坪公園、府中廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxwxwezj3fjv.jpg",
+     "link": "https://news.tvbs.com.tw/travel/4039630",
+     "ig": ""
+    },
+    {
+     "id": "w-f25a03009c",
+     "title": "RE:START 新板誠品耶誕市集",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2026-12-27",
+     "period": "即日起-12/27",
+     "hours": "平日15:00-22:00；假日14:00-22:00",
+     "price": "",
+     "venue": "誠品生活新板店 1F 大門口半戶外廣場",
+     "venueLabel": "誠品生活新板店 1F 大門口半戶外廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvmnrjdtwx.jpg",
+     "link": "https://www.twmarket.tw/2026-11-1312-27-%E6%96%B0%E5%8C%97%E5%B8%82-%E8%AA%A0%E5%93%81%E6%96%B0%E6%9D%BF%E5%BA%97-restart-%E5%B8%82%E9%9B%86%E5%93%81%E7%89%8C%E6%8B%9B%E5%8B%9F/",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "place": "松山文創園區",
+   "label": "松山文創園區",
+   "time": "",
+   "events": [
+    {
+     "id": "songshan-ba29b228113e",
+     "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-03-28",
+     "period": "12/25-3/28",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區 多功能展演廳",
+     "venueLabel": "松山文創園區 多功能展演廳",
+     "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+     "ig": "https://www.instagram.com/p/Dg9cZBKtCEE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "songshan-3ceb4070bdbc",
+     "title": "散步遊者市集 冬青日隅・聖誕小市",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2026-12-27",
+     "period": "12/25-12/27",
+     "hours": "13:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1797560444_2cf67e2fc50d8d02039a.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "place": "西門",
+   "label": "西門",
+   "time": "",
+   "events": [
+    {
+     "id": "w-3f7766c525",
+     "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-01-08",
+     "period": "12/25-1/8",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "西門地下市 6號店",
+     "venueLabel": "西門地下市 6號店",
+     "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
+     "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
+     "ig": ""
+    },
+    {
+     "id": "w-e2d7a2849d",
+     "title": "攤玩聖誕市集（聖誕連假）",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2026-12-27",
+     "period": "12/25-12/27",
+     "hours": "14:00-20:00",
+     "price": "免費",
+     "venue": "西門町電影公園",
+     "venueLabel": "西門町電影公園",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx020m05gef.jpg",
+     "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+     "ig": ""
+    },
+    {
+     "id": "m-mxoi07qz",
+     "title": "《死亡筆記本》快閃活動",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "11:00 – 21:00 (12/17 13:00入場)",
+     "price": "免費",
+     "venue": "西門地下市 第三廣場",
+     "venueLabel": "西門地下市 第三廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxohz6ft5vqd.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgwPtNaBeve/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ=="
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "place": "大安",
+   "label": "大安",
+   "time": "",
+   "events": [
+    {
+     "id": "w-57086f5656",
+     "title": "2026臺北耶誕愛無限",
+     "type": "耶誕&跨年",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-03",
+     "endDate": "2027-01-01",
+     "period": "即日起-1/1",
+     "hours": "17:00-22:00",
+     "price": "",
+     "venue": "大安森林公園",
+     "venueLabel": "大安森林公園",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx0759kgzzh.jpg",
+     "link": "https://supertaste.tvbs.com.tw/hot/362792",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "place": "五股環保藝術公園",
+   "label": "五股環保藝術公園",
+   "time": "",
+   "events": [
+    {
+     "id": "w-80270898ae",
+     "title": "2026 五股夏綠地耶誕嘉年華",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-11-13",
+     "endDate": "2026-12-27",
+     "period": "即日起-12/27",
+     "hours": "17:30起",
+     "price": "",
+     "venue": "五股環保藝術公園",
+     "venueLabel": "五股環保藝術公園",
+     "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a217448ef873e4994ff40073f60162.jpg",
+     "link": "https://supertaste.tvbs.com.tw/hot/362651",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "place": "東區",
+   "label": "東區",
+   "time": "",
+   "events": [
+    {
+     "id": "w-181c9e888c",
+     "title": "混市集 聖誕週末",
+     "type": "市集&活動",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2026-12-27",
+     "period": "12/25-12/27",
+     "hours": "每週五、六、日 16:00-22:00",
+     "price": "免費",
+     "venue": "東區頂好廣場一帶（捷運忠孝復興站）",
+     "venueLabel": "東區頂好廣場一帶（捷運忠孝復興站）",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvobnbnn2r.jpg",
+     "link": "https://blog.pinkoi.com/tw/news/expo/2611-taipei-craft-markets/",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "place": "圓山花博",
+   "label": "圓山花博",
+   "time": "",
+   "events": [
+    {
+     "id": "w-7c29d872bf",
+     "title": "好享聖誕夜未眠市集",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2026-12-27",
+     "period": "12/25-12/27",
+     "hours": "12:00–19:00",
+     "price": "免費",
+     "venue": "圓山花博環形廣場",
+     "venueLabel": "圓山花博環形廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvwqeob19z.jpg",
+     "link": "https://www.facebook.com/groups/3234744010161624/permalink/4271141649855183/",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "place": "臺北自來水園區",
+   "label": "臺北自來水園區",
+   "time": "",
+   "events": [
+    {
+     "id": "w-63a9b5d129",
+     "title": "2026公館聖誕季「誕願與你 奇遇水博」",
+     "type": "耶誕&跨年",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-05",
+     "endDate": "2026-12-31",
+     "period": "即日起-12/31",
+     "hours": "週二至週四09:00-20:00；週五至週日09:00-21:00（週一休園）",
+     "price": "付費",
+     "venue": "臺北自來水園區",
+     "venueLabel": "臺北自來水園區",
+     "image": "https://www.peoplenews.tw/wp-content/uploads/2026/12/WLVwhesO4M79-e1796370361674.webp",
+     "link": "https://www.peoplenews.tw/articles/lifestyle/71438",
+     "ig": ""
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "type": "cover"
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-1d2a076f3724",
+    "huashan-1c4151e28b1d"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-74302300da1a",
+    "huashan-c45ad8fbffae"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-a341af2c67d2",
+    "w-355922910e"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-96b6220b5f",
+    "w-2cac6eff41"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-f25a03009c",
+    "songshan-ba29b228113e"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "songshan-3ceb4070bdbc",
+    "w-3f7766c525"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-e2d7a2849d",
+    "m-mxoi07qz"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-57086f5656",
+    "w-80270898ae"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-181c9e888c",
+    "w-7c29d872bf"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-63a9b5d129"
+   ]
+  }
+ ],
+ "coverTemplate": {
+  "pageId": "PBGBr4htwZYr1xTG",
+  "name": "週末封面 12 圖（雙北假日活動，兩排 12 格）"
+ },
+ "coverSlots": 12,
+ "coverImages": [
+  "huashan-1d2a076f3724",
+  "huashan-1c4151e28b1d",
+  "huashan-74302300da1a",
+  "huashan-c45ad8fbffae",
+  "huashan-a341af2c67d2",
+  "w-355922910e",
+  "w-96b6220b5f",
+  "w-2cac6eff41",
+  "w-f25a03009c",
+  "songshan-ba29b228113e",
+  "songshan-3ceb4070bdbc",
+  "w-3f7766c525"
+ ]
+}
