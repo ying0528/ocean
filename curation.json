@@ -1467,24 +1467,24 @@
    "manual": true
   },
   "w-f25a03009c": {
-   "frozen": true,
    "title": "RE:START 新板誠品耶誕市集",
    "type": "市集&活動",
    "city": "新北市",
    "tags": [
     "其他"
    ],
-   "startDate": "2026-11-13",
-   "endDate": "2026-12-27",
-   "ranges": "",
-   "images": "",
    "venue": "誠品生活新板店 1F 大門口半戶外廣場",
    "hours": "平日15:00-22:00；假日14:00-22:00",
    "price": "",
-   "image": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvmnrjdtwx.jpg",
    "link": "https://www.twmarket.tw/2026-11-1312-27-%E6%96%B0%E5%8C%97%E5%B8%82-%E8%AA%A0%E5%93%81%E6%96%B0%E6%9D%BF%E5%BA%97-restart-%E5%B8%82%E9%9B%86%E5%93%81%E7%89%8C%E6%8B%9B%E5%8B%9F/",
    "ig": "",
-   "description": ""
+   "description": "",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-27",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   },
   "w-181c9e888c": {
    "frozen": true,
