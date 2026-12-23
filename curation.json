@@ -188,7 +188,8 @@
   "w-790961a74c": "hidden",
   "huashan-acbea7d9461d": "hidden",
   "songshan-9f3fff714331": "hidden",
-  "w-8eb21e9b08": "hidden"
+  "w-8eb21e9b08": "hidden",
+  "w-7c29d872bf": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1737,6 +1738,26 @@
    "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
    "ig": "",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
+  },
+  "w-7c29d872bf": {
+   "title": "好享聖誕夜未眠市集",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "市集"
+   ],
+   "venue": "圓山花博環形廣場",
+   "hours": "12:00–19:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvwqeob19z.jpg",
+   "link": "https://www.facebook.com/groups/3234744010161624/permalink/4271141649855183/",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
