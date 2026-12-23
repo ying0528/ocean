@@ -181,7 +181,8 @@
   "w-9ae1c792e1": "approved",
   "huashan-1c4151e28b1d": "approved",
   "w-47e6e637ed": "approved",
-  "huashan-8e06ab997aa2": "hidden"
+  "huashan-8e06ab997aa2": "hidden",
+  "w-96b6220b5f": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1687,6 +1688,26 @@
    "description": "",
    "startDate": "2027-01-28",
    "endDate": "2027-02-01",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "w-96b6220b5f": {
+   "title": "台北車站「星願奇蹟之森」限時耶誕市集",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "其他"
+   ],
+   "venue": "臺北車站 一樓多功能展演區",
+   "hours": "10:00-21:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzvt6vypk0g.jpg",
+   "link": "https://www.marieclaire.com.tw/lifestyle/travel/97200",
+   "ig": "",
+   "description": "",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-27",
    "ranges": [],
    "frozen": true,
    "manual": true
