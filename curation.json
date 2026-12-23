@@ -194,7 +194,8 @@
   "w-3a62b44412": "approved",
   "w-cab6f6dcaf": "approved",
   "w-2a491c7b8e": "approved",
-  "w-14c43e3fcc": "approved"
+  "w-14c43e3fcc": "approved",
+  "songshan-06b4f52ef0d2": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1919,6 +1920,27 @@
    "description": "",
    "startDate": "2026-12-31",
    "endDate": "2027-01-01",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "songshan-06b4f52ef0d2": {
+   "title": "Pikmin Bloom Journey 2027 in 臺北",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP",
+    "遊戲"
+   ],
+   "venue": "松山文創園區",
+   "hours": "09:00-18:00",
+   "price": "付費",
+   "image": "https://www.songshanculturalpark.org/gallery/1797929905_b2781b25a6300f3218bb.jpg",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc",
+   "ig": "",
+   "description": "此活動是Pikmin Bloom在臺北舉辦的實體活動。購票時可以選擇 2027 年 1 月 30 日（六）或 1 月 31 日（日）其中一天參加，並僅能於所選日期前往特殊地點。造訪特殊地點，即可獲得以",
+   "startDate": "2027-01-30",
+   "endDate": "2027-01-31",
    "ranges": [],
    "frozen": true,
    "manual": true
