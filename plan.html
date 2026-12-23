@@ -187,6 +187,19 @@ function venueLabel(v){v=v||"";
     if(!m){const rest=v.replace(/^.*?園區\s*/,"").split(/[ \/／（(，,]/)[0];return "華山文創園區"+(rest?" "+rest:"")}
     return "華山文創園區"+(m?" "+m[0].replace(/\s/g,"").replace(/^(.)([一二三四五六七八九十])館$/,(x,a,b)=>a+("一二三四五六七八九十".indexOf(b)+1)+"館"):"")}
   return v}
+// 區域：同一區的場館併成一站（華山、松菸、世貿、南港展覽館等大型場館仍各自一站）
+const AREAS=[
+  [/頂好|忠孝復興|忠孝敦化|忠孝東路四段|SOGO|微風廣場|東區/i,"東區"],
+  [/南西|R79|中山地下書街|心中山|中山站|雙連|中山門市|PLATBUM|臺北車站|台北車站|北車|京站|台北地下街|買動漫/i,"中山北車一帶"],
+  [/西門|Gratte|漢中街|峨眉街|武昌街|萬華/i,"西門"],
+  [/A11|A13|A4\b|A8|A9|信義|香堤|大巨蛋|Garden City|台北101|臺北101|微風南山|ATT 4 FUN|統一時代|BELLAVITA|Neo19/i,"信義區"],
+  [/大安森林|大安區/,"大安"],
+  [/LaLaport|南港車站|CITYLINK.*南港|南港.*CITYLINK/i,"南港"],
+  [/花博|圓山/,"圓山花博"],
+  [/板橋|府中|新北市民廣場|新北市政府|萬坪|新板|Mega City/i,"板橋府中一帶"],
+];
+const BIG=/華山|松山文創|松菸|世貿|世界貿易|南港展覽館|中正紀念堂|科教館|科學教育館|三創/;
+function areaOf(v){v=v||"";if(BIG.test(v))return "";for(const [re,name] of AREAS) if(re.test(v)) return name;return ""}
 function placeOf(v){
   v=v||"";
   for(const [re,name] of PLACES) if(re.test(v)) return name;
@@ -232,7 +245,7 @@ async function load(){
   for(const e of [...((a||{}).events||[]),...((b||{}).events||[]),...(cur.added||[])]) if(e&&e.id) map.set(e.id,{...e});
   // 已上架的快照：來源不見了也照樣顯示
   for(const [id,ed] of Object.entries(cur.edits||{})) if(ed&&ed.frozen&&cur.status[id]==="approved"&&!map.has(id)) map.set(id,{id});
-  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);if(!(cur.status[e.id]==="approved"&&(cur.edits[e.id]||{}).frozen))venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.place=placeOf(x.venue);return x})
+  EVENTS=[...map.values()].map(e=>{const x={...e,...(cur.edits[e.id]||{})};x.price=normPrice(x.price,x.type);splitLinks(x);if(!(cur.status[e.id]==="approved"&&(cur.edits[e.id]||{}).frozen))venueHours(x);x.status=cur.status[e.id]||e.status||"pending";x.sub=placeOf(x.venue);x.place=areaOf(x.venue)||x.sub;return x})
     .filter(e=>e.status==="approved"&&e.type!=="聯名"&&(!e.city||e.city==="臺北市"||e.city==="新北市"));   // 貼文不放聯名
 }
 
@@ -263,6 +276,7 @@ function evRow(e,checkbox,checked,grip){
 function renderPlaces(){
   const groups=new Map();
   for(const e of visible()){if(!groups.has(e.place))groups.set(e.place,[]);groups.get(e.place).push(e)}
+  for(const g of groups.values())g.sort((a,b)=>a.sub.localeCompare(b.sub,"zh-Hant")); // 同區內同場館的排在一起
   const arr=[...groups.entries()].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
   $("#pcount").textContent=`${arr.length} 個地點／${arr.reduce((n,g)=>n+g[1].length,0)} 個已上架活動`;
   const used=new Set(stops.map(s=>s.place));
@@ -275,7 +289,7 @@ function renderPlaces(){
 
 // 同一站的活動照拖曳後的順序排（沒排過的照原本順序接在後面）
 function stopEvents(s){
-  const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)), ord=s.order||[];
+  const evs=EVENTS.filter(e=>e.place===s.place&&inWindow(e)).sort((a,b)=>a.sub.localeCompare(b.sub,"zh-Hant")), ord=s.order||[];
   const pos=id=>{const i=ord.indexOf(id);return i<0?1e6:i};
   return evs.map((e,i)=>[e,i]).sort((a,b)=>pos(a[0].id)-pos(b[0].id)||a[1]-b[1]).map(x=>x[0]);
 }
