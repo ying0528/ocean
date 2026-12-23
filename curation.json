@@ -189,7 +189,8 @@
   "huashan-acbea7d9461d": "hidden",
   "songshan-9f3fff714331": "hidden",
   "w-8eb21e9b08": "hidden",
-  "w-7c29d872bf": "approved"
+  "w-7c29d872bf": "approved",
+  "w-953c8f3eed": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1776,6 +1777,32 @@
    "price": "免費",
    "image": "https://cdn2.ettoday.net/images/9033/e9033337.jpg",
    "link": "https://travel.ettoday.net/article/3278394.htm",
+   "ig": "",
+   "description": ""
+  },
+  "w-953c8f3eed": {
+   "frozen": true,
+   "title": "7-ELEVEN 2026 聖誕福袋（9大IP）",
+   "type": "聯名",
+   "city": "",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-01",
+   "endDate": "",
+   "ranges": "",
+   "images": [
+    "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bd666257065ab3d18f258dd5378.jpg",
+    "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bddc7a070ad9c43be156548f28f.jpg?w=1440&q=75",
+    "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bddc7da730ba82de2ccaf6450d2.jpg?w=1440&q=75",
+    "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bddc7c37161a336a0c30accfb5e.jpg?w=1440&q=75",
+    "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bddc790708f898dcc2f94bc328f.jpg?w=1440&q=75"
+   ],
+   "venue": "",
+   "hours": "依各門市營業時間",
+   "price": "",
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bd666257065ab3d18f258dd5378.jpg",
+   "link": "https://supertaste.tvbs.com.tw/hot/362582",
    "ig": "",
    "description": ""
   }
