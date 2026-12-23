@@ -190,7 +190,8 @@
   "songshan-9f3fff714331": "hidden",
   "w-8eb21e9b08": "hidden",
   "w-7c29d872bf": "approved",
-  "w-953c8f3eed": "approved"
+  "w-953c8f3eed": "approved",
+  "w-3a62b44412": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1803,6 +1804,31 @@
    "price": "",
    "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20bd666257065ab3d18f258dd5378.jpg",
    "link": "https://supertaste.tvbs.com.tw/hot/362582",
+   "ig": "",
+   "description": ""
+  },
+  "w-3a62b44412": {
+   "frozen": true,
+   "title": "星巴克 × DINOTAENG 呆萌町（短尾矮袋鼠）聯名",
+   "type": "聯名",
+   "city": "",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2026-12-11",
+   "endDate": "",
+   "ranges": "",
+   "images": [
+    "https://media.nownews.com/nn_media/thumbnail/2026/12/1796204243735-feac9679094e4ce2b4f13f04ff9da159-1200x675.webp?unShow=false",
+    "https://media.nownews.com/nn_media/thumbnail/2026/12/1796201939030-bf52ac389b9c42d4b7e34a62e79c0839-500x281.webp?unShow=false&waterMark=true",
+    "https://media.nownews.com/nn_media/thumbnail/2026/12/1796201938265-d6cbdd8a43024a00b287822085410092-500x375.webp?unShow=false&waterMark=true",
+    "https://media.nownews.com/nn_media/thumbnail/2026/12/1796201939341-bfedbced974744d48818cb770017b6b2-500x375.webp?unShow=false&waterMark=true"
+   ],
+   "venue": "",
+   "hours": "依各門市營業時間",
+   "price": "",
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796204243735-feac9679094e4ce2b4f13f04ff9da159-1200x675.webp?unShow=false",
+   "link": "https://www.nownews.com/news/6897672",
    "ig": "",
    "description": ""
   }
