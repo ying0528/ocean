@@ -179,7 +179,8 @@
   "m-mxyoyj7c": "approved",
   "huashan-1d2a076f3724": "approved",
   "w-9ae1c792e1": "approved",
-  "huashan-1c4151e28b1d": "approved"
+  "huashan-1c4151e28b1d": "approved",
+  "w-47e6e637ed": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1668,6 +1669,26 @@
    "link": "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集",
    "ig": "",
    "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…"
+  },
+  "w-47e6e637ed": {
+   "title": "2027 第15屆台北國際動漫節",
+   "type": "市集&活動",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "venue": "台北世貿一館",
+   "hours": "10:00-18:00",
+   "price": "付費",
+   "image": "https://www.ccpa.org.tw/kica/images/2026/100.png",
+   "link": "https://www.ccpa.org.tw/tica/data.php?id=429762&tpl=11",
+   "ig": "",
+   "description": "",
+   "startDate": "2027-01-28",
+   "endDate": "2027-02-01",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
