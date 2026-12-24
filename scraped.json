@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:46+08:00",
+ "updatedAt": "2026-12-24T09:56+08:00",
  "count": 61,
  "sources": {
   "華山文創園區": 31,
@@ -606,24 +606,6 @@
    "source": "huashan"
   },
   {
-   "id": "cksmh-a00bede41dc7",
-   "title": "金赫獎年度設計展《鼓動未來》",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61195/AD/61195_0_0_461084.jpg",
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-23",
-   "hours": "",
-   "venue": "中正紀念堂 3展廳",
-   "city": "臺北市",
-   "price": "免費",
-   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195",
-   "description": "",
-   "source": "cksmh"
-  },
-  {
    "id": "huashan-eeac731033f7",
    "title": "死亡筆記本【正義的對決】沉浸體驗展",
    "type": "展覽",
@@ -698,24 +680,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-2ec95b19c1c7",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-23",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "songshan-2970e250b0aa",
    "title": "神様眼球所 第二站｜台北．松菸檢查所",
    "type": "展覽",
@@ -750,6 +714,24 @@
    "link": "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集",
    "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-e69b17899f58",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-24",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-74302300da1a",
@@ -795,7 +777,7 @@
    "tags": [
     "藝文"
    ],
-   "image": "https://www.songshanculturalpark.org/gallery/1797495828_aaa6d7194c1aa47d9eab.jpg",
+   "image": "https://www.songshanculturalpark.org/gallery/1797995609_8e8cd2969f6ff7b52bcc.jpg",
    "startDate": "2026-12-24",
    "endDate": "2027-02-21",
    "hours": "10:00-18:00",
@@ -1003,6 +985,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
    "description": "免費入場 ! 年末強檔來襲 『進撃的巨人The Final Season』快閃店盛大登場，將於 2026 年 12 月 30 日至 2027 年 3 月 1 日於松山文創園區南向製菸工廠東側盛大開幕，",
    "source": "songshan"
+  },
+  {
+   "id": "cksmh-5d807c58bbdd",
+   "title": "粘景承書法春聯展",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61200/AD/61200_0_0_370548.jpg",
+   "startDate": "2027-01-06",
+   "endDate": "2027-01-17",
+   "hours": "",
+   "venue": "中正紀念堂 4展廳",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61200",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "huashan-88e0aeb58982",
@@ -1421,12 +1421,6 @@
    "price": "新台幣300元",
    "description": ""
   },
-  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195": {
-   "image": "",
-   "hours": "",
-   "price": "免費入場",
-   "description": ""
-  },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194": {
    "image": "",
    "hours": "",
@@ -1480,6 +1474,12 @@
    "hours": "09:00-18:00",
    "price": "",
    "description": "此活動是Pikmin Bloom在臺北舉辦的實體活動。購票時可以選擇 2027 年 1 月 30 日（六）或 1 月 31 日（日）其中一天參加，並僅能於所選日期前往特殊地點。造訪特殊地點，即可獲得以"
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61200": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
   }
  }
 }
