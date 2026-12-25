@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T09:56+08:00",
- "count": 61,
+ "updatedAt": "2026-12-25T09:52+08:00",
+ "count": 63,
  "sources": {
   "華山文創園區": 31,
-  "松山文創園區": 16,
-  "南港展覽館": 2,
+  "松山文創園區": 17,
+  "南港展覽館": 3,
   "台北世貿": 0,
   "中正紀念堂": 8,
   "科教館": 4
@@ -492,7 +492,7 @@
    "venue": "華山文創園區 中7A館 維修工場",
    "city": "臺北市",
    "price": "免費入場",
-   "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+   "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH%20CAFÉ%20放空所",
    "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…",
    "source": "huashan"
   },
@@ -510,7 +510,7 @@
    "venue": "華山文創園區 中7B館 維修工場",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+   "link": "https://www.huashan1914.com/exhibition/San-X%20Universe%20Happiness%20to%20You",
    "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…",
    "source": "huashan"
   },
@@ -528,7 +528,7 @@
    "venue": "華山文創園區 中2館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
+   "link": "https://www.huashan1914.com/exhibition/「Chiikawa%20Clinic」華山快閃店",
    "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…",
    "source": "huashan"
   },
@@ -583,7 +583,7 @@
    "venue": "華山文創園區 中1A館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/未來市 X  FILTER017",
+   "link": "https://www.huashan1914.com/exhibition/未來市%20X%20%20FILTER017",
    "description": "FILTER017® 於 2004 年創立於台灣，透過跨領域設計與創意策略，將藝術、次文化、復古流行與機能元素融入服飾、戶外及家居生活。2011 年於台中成立 CREALIVE DEPT. 複合概念店。2023 年啟動旗下文化藝術企劃單位 Culture Supply™，與各領域創意品牌及藝術家合作，讓文化藝術延伸至日…",
    "source": "huashan"
   },
@@ -716,24 +716,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-e69b17899f58",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-24",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-74302300da1a",
    "title": "《與幾米頭碰頭》全境式沉浸互動展",
    "type": "展覽",
@@ -802,7 +784,7 @@
    "venue": "華山文創園區 西5-1館 壓縮兼包裝工場 / 西5-2館 壓縮兼包裝工場",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR",
+   "link": "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅%20%20Finding%20Vincent%20SVR",
    "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…",
    "source": "huashan"
   },
@@ -859,6 +841,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
    "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產",
    "source": "songshan"
+  },
+  {
+   "id": "ntsec-df36b28710d9",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-25",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-55c9076f072d",
@@ -928,7 +928,7 @@
    "venue": "華山文創園區 東2A館 / 東2B館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/DAN DA DAN",
+   "link": "https://www.huashan1914.com/exhibition/DAN%20DA%20DAN",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…",
    "source": "huashan"
   },
@@ -946,7 +946,7 @@
    "venue": "華山文創園區 中三前廣場 / 忠孝三角",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/ 貓樂園市集",
+   "link": "https://www.huashan1914.com/exhibition/%20貓樂園市集",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
    "source": "huashan"
   },
@@ -987,6 +987,24 @@
    "source": "songshan"
   },
   {
+   "id": "songshan-c0227d64b22a",
+   "title": "《今天，我在非洲上學》沉浸式教育體驗展",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798078426_f6ba99302b4a7ff8a91e.jpg",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-10",
+   "hours": "10:00-18:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28",
+   "description": "如果今天，你在非洲上學？ 舊鞋救命攜手全家便利商店，將非洲偏鄉孩子的上學日常帶進松菸！透過角色扮演、取水體驗、雨聲中的教室、席地書寫及真實物件展示，邀請大人與孩子一起走進不同的學習環境，探索從「能夠",
+   "source": "songshan"
+  },
+  {
    "id": "cksmh-5d807c58bbdd",
    "title": "粘景承書法春聯展",
    "type": "展覽",
@@ -1018,7 +1036,7 @@
    "venue": "華山文創園區 中3館 2樓拱廳",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東 × 林嘉琪的年菜風土學",
+   "link": "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東%20×%20林嘉琪的年菜風土學",
    "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》",
    "source": "huashan"
   },
@@ -1033,7 +1051,7 @@
    "startDate": "2027-01-16",
    "endDate": "2027-01-30",
    "hours": "09:00-17:00",
-   "venue": "華山文創園區 中3A館 清酒工坊",
+   "venue": "華山文創園區 中3館 2樓拱廳",
    "city": "臺北市",
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/樺山町歷史散步──古蹟文學地景台語導覽工作坊",
@@ -1092,6 +1110,24 @@
    "price": "",
    "link": "https://www.tainex.com.tw/event/744",
    "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-c2f99f8ad013",
+   "title": "2027 ATLife 臺灣輔具暨長期照護大展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/0513-0516_2027%20ATLife%E8%BC%94%E5%85%B7%E5%B1%95_thumb.jpg",
+   "startDate": "2027-05-13",
+   "endDate": "2027-05-16",
+   "hours": "",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/746",
+   "description": "2027 ATLife 臺灣輔具暨長期照護大展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
   },
   {
@@ -1247,18 +1283,6 @@
    "price": "",
    "description": "這次，我們把喜歡的生活選物和聯名好物帶進華山的中4E配電室。年底想找一份送朋友的禮物，或想替自己挑個每天看到都會開心的小東西，來華山走走，順道進來逛逛吧。"
   },
-  "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所": {
-   "image": "https://files.huashan1914.com/館宣_1600-700_1.jpg",
-   "hours": "11:00-19:00",
-   "price": "免費入場",
-   "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
-  },
-  "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You": {
-   "image": "https://files.huashan1914.com/華山廣宣_1600x700.jpg",
-   "hours": "11:00-18:00",
-   "price": "",
-   "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
-  },
   "https://www.huashan1914.com/exhibition/死亡筆記本【正義的對決】沉浸體驗展": {
    "image": "https://files.huashan1914.com/【P01】官網Banner與活動內頁主圖_1600x700.jpg",
    "hours": "11:00-19:00",
@@ -1301,18 +1325,6 @@
    "price": "",
    "description": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（"
   },
-  "https://www.huashan1914.com/exhibition/DAN DA DAN": {
-   "image": "https://files.huashan1914.com/DANDADAN_1080X1080.jpg",
-   "hours": "10:00-18:00",
-   "price": "",
-   "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
-  },
-  "https://www.huashan1914.com/exhibition/ 貓樂園市集": {
-   "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
-   "hours": "11:00-19:00",
-   "price": "",
-   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
@@ -1325,23 +1337,11 @@
    "price": "",
    "description": "全台三麗鷗粉絲看過來！席捲全台的粉紅復古旋風即將迎來最盛大的壓軸場——「三麗鷗甜心復古快閃店 (Sanrio Sweetheart Retro Pop-up Store)」最終站將於 2026 年 12 月 17 日（四）14:00 至 2027 年 3 月 1 日（一）20:00 盛大進駐台北華山 1914 文化創意…"
   },
-  "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店": {
-   "image": "https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
-   "hours": "11:00-21:00",
-   "price": "",
-   "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…"
-  },
   "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店": {
    "image": "https://files.huashan1914.com/行銷-活動主視覺-1125更新_1920x1080.jpg",
    "hours": "10:30-19:00",
    "price": "",
    "description": "史努比今年冬天換上滿滿英倫風情！ 《史努比的英倫漫時光》期間限定快閃店將於 2026年12月18日至2027年4月6日，在華山1914文化創意產業園區（中4A館1F）盛大開幕。 本次快閃店集結3座超過2公尺高的巨型充氣偶與濃濃英式風情主題打卡牆，邀請粉絲一同走進倫敦街頭，享受悠閒浪漫的英倫漫時光。 必拍亮點：超過2米的…"
-  },
-  "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅  Finding Vincent SVR": {
-   "image": "https://files.huashan1914.com/FV_1920_1080.jpg",
-   "hours": "10:00-18:00",
-   "price": "",
-   "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…"
   },
   "https://www.huashan1914.com/exhibition/多納-《好事成群》": {
    "image": "https://files.huashan1914.com/好事成群__華山官網活動_1920x1080.jpg",
@@ -1354,12 +1354,6 @@
    "hours": "10:00-21:00",
    "price": "",
    "description": "《與幾米頭碰頭》全境式沉浸互動展聖誕夜開展！展覽商店同步揭幕，月亮與小男孩入口處迎賓 集結展覽獨家與首發新品，推限定拍貼機與27款聯名盲抽卡機，商店持展覽票享95折 《與幾米頭碰頭》全境式沉浸互動展於2026年12月24日在華山正式開展，展覽商店也於同日揭幕！展期橫跨聖誕節、跨年與農曆新年，正值人們交換祝福的歲末年初；…"
-  },
-  "https://www.huashan1914.com/exhibition/未來市 X  FILTER017": {
-   "image": "https://files.huashan1914.com/未來市 X  FILTER017.jpg",
-   "hours": "11:00-21:00",
-   "price": "",
-   "description": "FILTER017® 於 2004 年創立於台灣，透過跨領域設計與創意策略，將藝術、次文化、復古流行與機能元素融入服飾、戶外及家居生活。2011 年於台中成立 CREALIVE DEPT. 複合概念店。2023 年啟動旗下文化藝術企劃單位 Culture Supply™，與各領域創意品牌及藝術家合作，讓文化藝術延伸至日…"
   },
   "https://www.huashan1914.com/exhibition/真珠美人魚POP-UPSHOP": {
    "image": "https://files.huashan1914.com/【P01】華山宣傳圖_官網Banner-活動內頁主圖-1600x700.jpg",
@@ -1439,12 +1433,6 @@
    "price": "免費入場",
    "description": ""
   },
-  "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東 × 林嘉琪的年菜風土學": {
-   "image": "https://files.huashan1914.com/960x540px_0109華山文旅學_從產地到餐桌.jpg",
-   "hours": "14:00-16:00",
-   "price": "",
-   "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》"
-  },
   "https://www.tainex.com.tw/event/740": {
    "image": "",
    "hours": "",
@@ -1480,6 +1468,66 @@
    "hours": "",
    "price": "免費入場",
    "description": ""
+  },
+  "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH%20CAFÉ%20放空所": {
+   "image": "https://files.huashan1914.com/館宣_1600-700_1.jpg",
+   "hours": "11:00-19:00",
+   "price": "免費入場",
+   "description": "「BRUNCH CAFE 放空所」12/17華山暖心登場 韓國超人氣文創品牌《BRUNCH BROTHER 早午餐兄弟》正式登陸台北！「BRUNCH CAFE 放空所」將於2026年12月17日至2027年1月31日，在華山1914文化創意產業園區中7A館舉辦期間限定快閃店。本次活動全區免費入場，邀請忙碌的現代人暫時放…"
+  },
+  "https://www.huashan1914.com/exhibition/San-X%20Universe%20Happiness%20to%20You": {
+   "image": "https://files.huashan1914.com/華山廣宣_1600x700.jpg",
+   "hours": "11:00-18:00",
+   "price": "",
+   "description": "經典人氣角色跨世代登場，海外7大城市巡迴特展接力展開！ 「San-X 的角色不僅僅是可愛。」自1932年至2026年，San-X創造了無數膾炙人口的經典角色，陪伴不同世代走過無數歲月，成為許多人生活中不可或缺的療癒夥伴。 以「幸福・陪伴」為主題的海外限定巡迴展，將自2026年11月起於海外7大城市陸續登場，並於年末來到…"
+  },
+  "https://www.huashan1914.com/exhibition/「Chiikawa%20Clinic」華山快閃店": {
+   "image": "https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+   "hours": "11:00-21:00",
+   "price": "",
+   "description": "「Chiikawa Clinic」華山快閃店即將登場！ 吉伊卡哇與夥伴們化身為可愛的醫護人員 將於12/18(五)起在華山與大家見面啦✨ 專屬於這個冬天的療癒處方箋已準備就緒 想為日常注入滿滿的可愛能量嗎？ 快來華山吉診報到吧♡ ｜活動日期｜2026/12/18(五) - 2027/1/10(日) ｜營業時間｜11:0…"
+  },
+  "https://www.huashan1914.com/exhibition/未來市%20X%20%20FILTER017": {
+   "image": "https://files.huashan1914.com/未來市 X  FILTER017.jpg",
+   "hours": "11:00-21:00",
+   "price": "",
+   "description": "FILTER017® 於 2004 年創立於台灣，透過跨領域設計與創意策略，將藝術、次文化、復古流行與機能元素融入服飾、戶外及家居生活。2011 年於台中成立 CREALIVE DEPT. 複合概念店。2023 年啟動旗下文化藝術企劃單位 Culture Supply™，與各領域創意品牌及藝術家合作，讓文化藝術延伸至日…"
+  },
+  "https://www.huashan1914.com/exhibition/尋找梵谷：SVR實境探索之旅%20%20Finding%20Vincent%20SVR": {
+   "image": "https://files.huashan1914.com/FV_1920_1080.jpg",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": "🌻亞洲首展！以VR開啟全新視角 🌻親身走入印象派大師的心靈地圖 🌻彷彿墜入梵谷記憶碎片的夢幻旅程 《尋找梵谷：SVR實境探索之旅》亞洲首展，帶觀眾闖入一場時空交疊錯置的破碎夢境，以嶄新的視角感受這位印象派大師用殘缺靈魂與璀璨藝術成就構築的綺麗國度，以藝術、歷史與科技編織的「共用虛擬實境」SVR（Shared Vi…"
+  },
+  "https://www.huashan1914.com/exhibition/DAN%20DA%20DAN": {
+   "image": "https://files.huashan1914.com/DANDADAN_1080X1080.jpg",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
+  },
+  "https://www.huashan1914.com/exhibition/%20貓樂園市集": {
+   "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
+   "hours": "11:00-19:00",
+   "price": "",
+   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "10:00-18:00",
+   "price": "免費入場",
+   "description": "如果今天，你在非洲上學？ 舊鞋救命攜手全家便利商店，將非洲偏鄉孩子的上學日常帶進松菸！透過角色扮演、取水體驗、雨聲中的教室、席地書寫及真實物件展示，邀請大人與孩子一起走進不同的學習環境，探索從「能夠"
+  },
+  "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東%20×%20林嘉琪的年菜風土學": {
+   "image": "https://files.huashan1914.com/960x540px_0109華山文旅學_從產地到餐桌.jpg",
+   "hours": "14:00-16:00",
+   "price": "",
+   "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》"
+  },
+  "https://www.tainex.com.tw/event/746": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "2027 ATLife 臺灣輔具暨長期照護大展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
   }
  }
 }
