@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T09:52+08:00",
- "count": 63,
+ "updatedAt": "2026-12-26T09:48+08:00",
+ "count": 62,
  "sources": {
-  "華山文創園區": 31,
+  "華山文創園區": 30,
   "松山文創園區": 17,
   "南港展覽館": 3,
   "台北世貿": 0,
@@ -662,24 +662,6 @@
    "source": "huashan"
   },
   {
-   "id": "huashan-1d2a076f3724",
-   "title": "2026華山聖誕村 好事在發聲：聖誕夜街頭演出",
-   "type": "市集&活動",
-   "tags": [
-    "音樂"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E5%9C%A8%E7%99%BC%E8%81%B2_%E5%AE%98%E7%B6%B2(%E5%A3%93%E7%B8%AE)_1.png",
-   "startDate": "2026-12-23",
-   "endDate": "2026-12-25",
-   "hours": "19:00-20:30",
-   "venue": "華山文創園區 千層野台",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/2026華山聖誕村好事在發聲",
-   "description": "聖誕村壓軸演出！2026華山聖誕村 好事在發聲 聖誕夜前夕，邀請大家一同來華山聽露天音樂會！ 從Soul Jazz trumpet 的爵士小號、草黎貓樂團的大提琴與琵琶，還有唐安的小提琴優美演出！ 蔡志遠、吳鎮安、陳虹竹、祐祐等街頭藝人也將帶來精采的現場演唱，和大家一起同樂！ 2026華山聖誕村 好事在發聲 活動地點 …",
-   "source": "huashan"
-  },
-  {
    "id": "songshan-2970e250b0aa",
    "title": "神様眼球所 第二站｜台北．松菸檢查所",
    "type": "展覽",
@@ -843,24 +825,6 @@
    "source": "songshan"
   },
   {
-   "id": "ntsec-df36b28710d9",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-25",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-55c9076f072d",
    "title": "國家地理影像方舟20週年特展",
    "type": "展覽",
@@ -931,6 +895,24 @@
    "link": "https://www.huashan1914.com/exhibition/DAN%20DA%20DAN",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-44bad9b9cd9f",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-26",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-a341af2c67d2",
@@ -1444,12 +1426,6 @@
    "hours": "11:00-19:00（最後入場 18:45）",
    "price": "",
    "description": "宅一番「動漫主場」12/18-4/6集結《進擊的巨人》、《鋼之鍊金術師》、《魔法少女小圓》及《JOJO的奇妙冒險》等熱門動漫IP進駐華山1914文創園區！ 進門就有「動漫主場」車站站牌，彷彿準備搭上開往動漫世界的專屬列車！現場以紅磚牆、拱門廊柱和馬賽克磁磚打造復古街區，還有滿滿的懸掛燈籠，彷彿一秒穿越動漫場景，隨手一拍…"
-  },
-  "https://www.huashan1914.com/exhibition/2026華山聖誕村好事在發聲": {
-   "image": "https://files.huashan1914.com/好事在發聲_官網(壓縮)_1.png",
-   "hours": "19:00-20:30",
-   "price": "",
-   "description": "聖誕村壓軸演出！2026華山聖誕村 好事在發聲 聖誕夜前夕，邀請大家一同來華山聽露天音樂會！ 從Soul Jazz trumpet 的爵士小號、草黎貓樂團的大提琴與琵琶，還有唐安的小提琴優美演出！ 蔡志遠、吳鎮安、陳虹竹、祐祐等街頭藝人也將帶來精采的現場演唱，和大家一起同樂！ 2026華山聖誕村 好事在發聲 活動地點 …"
   },
   "https://www.huashan1914.com/exhibition/樺山町歷史散步──古蹟文學地景台語導覽工作坊": {
    "image": "https://files.huashan1914.com/樺山町歷史散步_古蹟文學地景台語導覽工作坊_1600x700.png",
