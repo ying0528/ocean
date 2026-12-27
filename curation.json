@@ -196,7 +196,8 @@
   "w-2a491c7b8e": "approved",
   "w-14c43e3fcc": "approved",
   "songshan-06b4f52ef0d2": "approved",
-  "w-3a0c0a0c45": "approved"
+  "w-3a0c0a0c45": "approved",
+  "w-60c27ce749": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1965,6 +1966,26 @@
    "ranges": [],
    "frozen": true,
    "manual": true
+  },
+  "w-60c27ce749": {
+   "frozen": true,
+   "title": "NIJISANJI EN「Welcome home, boys!」POP UP STORE in 台北",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-10",
+   "ranges": "",
+   "images": "",
+   "venue": "松山文創園區 藝異空間",
+   "hours": "1/1 12:00-19:00；平日 11:00-18:30；假日 10:00-19:00",
+   "price": "免費",
+   "image": "https://image.gamebase.com.tw/gb_img/9/004/524/4524789.jpg?og=y",
+   "link": "https://news.gamebase.com.tw/news/detail/99442268",
+   "ig": "",
+   "description": ""
   }
  },
  "added": [
