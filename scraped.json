@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:48+08:00",
+ "updatedAt": "2026-12-27T09:02+08:00",
  "count": 62,
  "sources": {
   "華山文創園區": 30,
@@ -897,24 +897,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-44bad9b9cd9f",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-26",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-a341af2c67d2",
    "title": "貓樂園市集 | 2026第三屆冬日祈福市集",
    "type": "市集&活動",
@@ -931,6 +913,24 @@
    "link": "https://www.huashan1914.com/exhibition/%20貓樂園市集",
    "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
    "source": "huashan"
+  },
+  {
+   "id": "ntsec-34c8c599cc46",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-27",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "huashan-db2d3b960e08",
