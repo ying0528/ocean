@@ -2510,6 +2510,30 @@
    "images": [],
    "description": "",
    "ig": ""
+  },
+  {
+   "id": "w-ecbe3db2a8",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-27",
+   "title": "Ani-One POP 玩轉動漫遊",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-03-16",
+   "hours": "",
+   "price": "",
+   "venue": "松山文創園區 北向製菸工廠一樓",
+   "city": "臺北市",
+   "link": "",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/anione-pop-2026.jpg",
+   "images": [
+    "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/anione-pop-2026.jpg"
+   ],
+   "description": "",
+   "ig": "https://www.instagram.com/anionetw"
   }
  ]
 }
