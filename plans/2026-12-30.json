@@ -1,0 +1,290 @@
+{
+ "weekStart": "2026-12-30",
+ "weekEnd": "2027-01-03",
+ "coverDate": "跨年週",
+ "publishDate": "2026-12-27",
+ "title": "跨年週",
+ "createdAt": "2026-12-27T07:23:51.541Z",
+ "filter": "這段期間有開的",
+ "canvaDesign": "DAHdSk9DbOA",
+ "template": {
+  "cover": {
+   "pageId": "PBMpY1csQNHmHqkF",
+   "name": "週末封面 6 圖（雙北假日活動，一排 6 格）"
+  },
+  "cover12": {
+   "pageId": "PBGBr4htwZYr1xTG",
+   "name": "週末封面 12 圖（雙北假日活動，兩排 12 格）"
+  },
+  "itinerary": {
+   "pageId": "PBm5p9sspqF8QDMH",
+   "name": "行程頁（一頁 2 個活動框）"
+  },
+  "perPage": 2
+ },
+ "stops": [
+  {
+   "no": 1,
+   "place": "台北市政府前市民廣場",
+   "label": "台北市政府前市民廣場",
+   "time": "",
+   "events": [
+    {
+     "id": "w-14c43e3fcc",
+     "title": "臺北最High新年城－2027跨年晚會",
+     "type": "耶誕&跨年",
+     "tags": [
+      "音樂"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-01-01",
+     "period": "12/31-1/1",
+     "hours": "12/31 19:00-1/1 01:00",
+     "price": "免費",
+     "venue": "台北市政府前市民廣場",
+     "venueLabel": "台北市政府前市民廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxzzyvbcb57z.jpg",
+     "link": "https://news.ebc.net.tw/news/living/584748",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "place": "淡水、八里兩岸",
+   "label": "淡水、八里兩岸",
+   "time": "",
+   "events": [
+    {
+     "id": "w-29a7d83366",
+     "title": "2027閃耀新北1314跨河煙火",
+     "type": "市集&活動",
+     "tags": [
+      "音樂"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2026-12-31",
+     "period": "12/31",
+     "hours": "17:00 起活動（煙火 20:27）",
+     "price": "免費",
+     "venue": "淡水、八里兩岸（淡水金色水岸廣場）",
+     "venueLabel": "淡水、八里兩岸（淡水金色水岸廣場）",
+     "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a234fcd7c972609cde8aee5a1d3cd6.jpg",
+     "link": "https://supertaste.tvbs.com.tw/travel/362735",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "place": "中山北車一帶",
+   "label": "中山北車一帶",
+   "time": "",
+   "events": [
+    {
+     "id": "w-355922910e",
+     "title": "16號市集「走歐！過聖誕」",
+     "type": "市集&活動",
+     "tags": [
+      "市集"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-01-03",
+     "period": "即日起-12/27、12/31-1/3",
+     "hours": "每週五、六、日 13:00-20:00（12/24、12/31 加開）",
+     "price": "免費",
+     "venue": "心中山線形公園（捷運中山站至雙連站）",
+     "venueLabel": "心中山線形公園（捷運中山站至雙連站）",
+     "image": "https://ia.marieclaire.com.tw/assets/mc/202611/6B0D479225D321796032402.jpeg",
+     "link": "https://www.marieclaire.com.tw/lifestyle/travel/97373",
+     "ig": ""
+    },
+    {
+     "id": "w-5ef07a4442",
+     "title": "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-01-13",
+     "period": "12/31-1/13",
+     "hours": "例假日 11:00-21:30（例假日前一日 11:00-22:00）",
+     "price": "免費",
+     "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "venueLabel": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "image": "https://www.qsquare.com.tw/uploadfile/filebook01_list/P261214000386f7/SLI/328_73_081e9e574dc436432f4b05e63ad3e5ba_1797213902.jpg",
+     "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "place": "東區",
+   "label": "東區",
+   "time": "",
+   "events": [
+    {
+     "id": "m-mxyoyj7c",
+     "title": "BEATASANA 聖誕 Techno Yoga",
+     "type": "耶誕&跨年",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2026-12-30",
+     "period": "12/30",
+     "hours": "13:00／15:00／17:00",
+     "price": "付費",
+     "venue": "微風廣場本館 9F",
+     "venueLabel": "微風廣場本館 9F",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxyoyc2h1hsz.jpg",
+     "link": "https://moondog.kktix.cc/events/beatasana03?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "place": "信義區",
+   "label": "信義區",
+   "time": "",
+   "events": [
+    {
+     "id": "w-49ac64263a",
+     "title": "《Where's Wally？威利在哪裡？》臺北跨年獨家快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-17",
+     "period": "即日起-1/17",
+     "hours": "12:30–21:30",
+     "price": "免費",
+     "venue": "信義區香堤大道",
+     "venueLabel": "信義區香堤大道",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxwy1wch8pje.jpg",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5675354",
+     "ig": ""
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "place": "松山文創園區",
+   "label": "松山文創園區",
+   "time": "",
+   "events": [
+    {
+     "id": "songshan-ba29b228113e",
+     "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-03-28",
+     "period": "即日起-3/28",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區 多功能展演廳",
+     "venueLabel": "松山文創園區 多功能展演廳",
+     "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+     "ig": "https://www.instagram.com/p/Dg9cZBKtCEE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "songshan-276eefc51446",
+     "title": "《進擊的巨人 The Final Season》快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-03-01",
+     "period": "12/30-3/1",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1796980412_4f4694a903eacb48051b.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+     "ig": "https://www.instagram.com/visiontoys.in/?tapeID=ss01H2uIb-"
+    },
+    {
+     "id": "m-mxr5c24p",
+     "title": "小魔女DoReMi  MAHO堂 魔法雜貨店 POP-UP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-03-15",
+     "period": "12/31-3/15",
+     "hours": "10:00-18:00",
+     "price": "免費",
+     "venue": "松山文創園區北向製菸工廠",
+     "venueLabel": "松山文創園區北向製菸工廠",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5bq6enzue.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DhAci22CLVQ/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "type": "cover"
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-14c43e3fcc",
+    "w-29a7d83366"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-355922910e",
+    "w-5ef07a4442"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "m-mxyoyj7c",
+    "w-49ac64263a"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "songshan-ba29b228113e",
+    "songshan-276eefc51446"
+   ]
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "m-mxr5c24p"
+   ]
+  }
+ ],
+ "coverTemplate": {
+  "pageId": "PBMpY1csQNHmHqkF",
+  "name": "週末封面 6 圖（雙北假日活動，一排 6 格）"
+ },
+ "coverSlots": 6,
+ "coverImages": [
+  "w-14c43e3fcc",
+  "w-5ef07a4442",
+  "w-49ac64263a",
+  "songshan-ba29b228113e",
+  "songshan-276eefc51446",
+  "m-mxr5c24p"
+ ]
+}
