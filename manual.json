@@ -2422,6 +2422,94 @@
    "ig": "",
    "imageTried": true,
    "hoursTried": true
+  },
+  {
+   "id": "w-be0668c3ad",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-27",
+   "title": "跨年連假 x 168幸福市集",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "price": "",
+   "venue": "美麗華百樂園",
+   "city": "臺北市",
+   "link": "https://www.168market.tw/",
+   "image": "",
+   "images": [],
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-07c562e0b1",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-27",
+   "title": "新年開運市集",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "price": "",
+   "venue": "中山21號廣場",
+   "city": "臺北市",
+   "link": "https://www.twmarket.tw/vendor/market-category-query/",
+   "image": "",
+   "images": [],
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-99eafb0321",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-27",
+   "title": "歡樂市集｜十二月跨年市集",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "price": "",
+   "venue": "圓山花博 MAJI貨櫃村前方區域",
+   "city": "臺北市",
+   "link": "https://wekengo.tw/countdown/2027/",
+   "image": "",
+   "images": [],
+   "description": "",
+   "ig": ""
+  },
+  {
+   "id": "w-ee19c8da2e",
+   "source": "手動新增",
+   "status": "pending",
+   "foundAt": "2026-12-27",
+   "title": "2027好事發生市集 元旦新年場",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "hours": "",
+   "price": "",
+   "venue": "淡水海關碼頭",
+   "city": "新北市",
+   "link": "https://www.twmarket.tw/2027-01-0201-17-%E6%96%B0%E5%8C%97%E5%B8%82-%E6%B7%A1%E6%B0%B4%E6%B5%B7%E9%97%9C%E7%A2%BC%E9%A0%AD-2027%E5%A5%BD%E4%BA%8B%E7%99%BC%E7%94%9F%E5%B8%82%E9%9B%86/",
+   "image": "",
+   "images": [],
+   "description": "",
+   "ig": ""
   }
  ]
 }
