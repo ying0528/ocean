@@ -199,7 +199,8 @@
   "w-3a0c0a0c45": "approved",
   "w-60c27ce749": "approved",
   "huashan-cc2e541cb192": "hidden",
-  "w-be0668c3ad": "hidden"
+  "w-be0668c3ad": "hidden",
+  "ntsec-ab81c2998fb5": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -1988,6 +1989,26 @@
    "link": "https://news.gamebase.com.tw/news/detail/99442268",
    "ig": "",
    "description": ""
+  },
+  "ntsec-ab81c2998fb5": {
+   "frozen": true,
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "city": "臺北市",
+   "tags": [
+    "藝文"
+   ],
+   "startDate": "2026-12-28",
+   "endDate": "2027-04-30",
+   "ranges": "",
+   "images": "",
+   "venue": "國立臺灣科學教育館",
+   "hours": "",
+   "price": "",
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "ig": "",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
   }
  },
  "added": [
