@@ -129,7 +129,7 @@
   </div>
 
   <section class="step">
-    <h2>4. 貼文分頁預覽 <small class="wk">封面只改日期，背景 4 張圖自己點選；行程頁一頁 1 個活動（橫圖用橫版、直圖用直版）</small><small class="mo">封面只改月份；行程頁一頁 1 個活動（橫圖用橫版、直圖用直版）</small></h2>
+    <h2>4. 貼文分頁預覽 <small class="wk">封面只改日期，背景 4 張圖自己點選；行程頁一頁 1 個活動（橫圖用橫版、直圖用直版；超過 19 個活動改用原本行程頁，一頁 2 個）</small><small class="mo">封面只改月份；行程頁一頁 1 個活動（橫圖用橫版、直圖用直版；超過 19 個活動改用原本行程頁，一頁 2 個）</small></h2>
     <div id="coverPick" class="wk"></div>
     <div class="pages" id="pages"></div>
     <div id="checks"></div>
@@ -356,7 +356,8 @@ function buildMonthly(){
     canvaDesign:"DAHdSk9DbOA",template:{cover:TPL.monthlyCover,itineraryH:TPL.itineraryH,itineraryV:TPL.itineraryV,perPage:1},
     groups:[{name:"現在就能逛",events:pon.map(ev)},{name:"即將開幕",events:pup.map(ev)}],pages:[{type:"cover"}]};
   plan.stops=plan.groups.map((g,i)=>({no:i+1,label:g.name,events:g.events}));   // 讓預覽、檢查共用
-  [...pon,...pup].forEach(e=>plan.pages.push(itinPage(e)));
+  plan.pages.push(...itinPages([...pon,...pup]));
+  plan.template.itinerary=TPL.itinerary;plan.template.perPage=pon.length+pup.length>OLD_ITIN_OVER?2:1;
   plan.coverImages=[];plan.coverSlots=0;
   return plan;
 }
@@ -365,6 +366,7 @@ const TPL={
   monthlyCover:{pageId:"PBjz0Tj2PYqgmlh3",name:"每月封面（「12月雙北」那頁）"},
   cover6:{pageId:"PBMpY1csQNHmHqkF",name:"週末封面 6 圖（雙北假日活動，一排 6 格）"},
   cover12:{pageId:"PBGBr4htwZYr1xTG",name:"週末封面 12 圖（雙北假日活動，兩排 12 格）"},
+  itinerary:{pageId:"PBm5p9sspqF8QDMH",name:"原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"},
   weeklyCover:{pageId:"PBhPrFRP7QHBy6bd",name:"每週封面（4 張背景圖，只改日期那行）"},
   itineraryH:{pageId:"PBCd5QWYTK56Km2L",name:"單頁範本橫（橫的圖片）"},
   itineraryV:{pageId:"PBBC8KRyLxk3s8R3",name:"單頁範本直（直的、方形圖片）"}};
@@ -375,6 +377,11 @@ function oriOf(url){url=safeUrl(url);if(!url)return "h";
     im.onload=()=>{ORI.set(url,im.naturalWidth>im.naturalHeight*1.1?"h":"v");renderPages()};
     im.onerror=()=>{ORI.set(url,"h")};im.src=url}
   const o=ORI.get(url);return o==="v"?"v":"h"}
+// 活動超過 19 個：改用原本的行程頁，一頁 2 個活動
+const OLD_ITIN_OVER=19;
+function itinPages(evs){
+  if(evs.length>OLD_ITIN_OVER){const out=[];for(let k=0;k<evs.length;k+=2)out.push({type:"itinerary",eventIds:evs.slice(k,k+2).map(e=>e.id),orientation:"原本2格",template:TPL.itinerary});return out}
+  return evs.map(itinPage)}
 function itinPage(e){const o=oriOf(e.image);return {type:"itinerary",eventIds:[e.id],orientation:o==="v"?"直":"橫",template:o==="v"?TPL.itineraryV:TPL.itineraryH}}
 function buildPlan(){
   if(kind==="monthly")return buildMonthly();
@@ -396,7 +403,8 @@ function buildPlan(){
   coverSel=coverSel.filter(id=>picked.has(id));
   plan.coverSlots=4;
   plan.coverImages=coverSel.slice(0,4);   // 照點選順序：左上、右上、左下、右下
-  allEv.forEach(e=>plan.pages.push(itinPage(e)));
+  plan.pages.push(...itinPages(allEv));
+  plan.template.itinerary=TPL.itinerary;plan.template.perPage=allEv.length>OLD_ITIN_OVER?2:1;
   return plan;
 }
 
@@ -406,7 +414,7 @@ function renderPages(){
   $("#pages").innerHTML=plan.pages.map((p,i)=>{
     if(p.type==="cover"&&plan.kind==="monthly")return `<div class="pg cover"><b>封面（每月封面範本）</b><span style="font-size:26px;font-weight:800">${esc(plan.coverText||"?月")}</span>雙北<br><small>發布：${esc(plan.publishDate||"?")}</small><span class="pno">P${i+1}</span></div>`;
     if(p.type==="cover")return `<div class="pg cover"><b>封面（${plan.coverImages.length}/${plan.coverSlots} 張圖）</b>${esc(plan.coverDate||"（封面時間）")}<br><small>發布：${esc(plan.publishDate||"?")}</small><br><br>${plan.stops.map(s=>`${s.no}. ${esc(s.label)}`).join("<br>")}<span class="pno">P${i+1}</span></div>`;
-    return `<div class="pg"><b>行程（${esc(p.orientation)}版）</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
+    return `<div class="pg"><b>行程（${p.orientation==="原本2格"?"原本行程頁":esc(p.orientation)+"版"}）</b><ol>${p.eventIds.map(id=>{const e=byId.get(id);return `<li>${esc(e.title)}<br><small>${esc(e.period)}｜${esc(e.venueLabel)}</small></li>`}).join("")}</ol><span class="pno">P${i+1}</span></div>`;
   }).join("");
   const evs=plan.stops.flatMap(s=>s.events), probs=[];
   const M=plan.kind==="monthly";
@@ -461,8 +469,8 @@ function renderCaption(){ if(!capEdited)$("#caption").value=caption(buildPlan())
 function renderAll(){if(kind==="monthly")renderMonthly();else{renderPlaces();renderStops()}renderPages()}
 
 function instruction(path){
-  if(kind==="monthly")return `請幫我把每月活動做成 Canva 貼文：${path?`repo 的 ${path}`:"以下 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），封面用「每月封面」範本（只改月份數字），行程頁一頁 1 個活動，照 JSON 每頁的 template（橫圖用「單頁範本橫」、直圖用「單頁範本直」），文字置中（範本以 JSON 裡的頁面 ID 為準，不看頁碼），先給我看預覽再存檔。`;
-  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），封面用「每週封面」範本（只改日期那行，背景 4 張換成 coverImages、透明度不變），行程頁一頁 1 個活動，照 JSON 每頁的 template（橫圖用「單頁範本橫」、直圖用「單頁範本直」），文字置中（範本以 JSON 裡的頁面 ID 為準，不看頁碼），先給我看預覽再存檔。`;
+  if(kind==="monthly")return `請幫我把每月活動做成 Canva 貼文：${path?`repo 的 ${path}`:"以下 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），封面用「每月封面」範本（只改月份數字），行程頁照 JSON 每頁的 template（一頁 1 個活動：橫圖用「單頁範本橫」、直圖用「單頁範本直」；活動超過 19 個時用原本的「行程頁」，一頁 2 個），文字置中（範本以 JSON 裡的頁面 ID 為準，不看頁碼），先給我看預覽再存檔。`;
+  return `請幫我把週末半日行程做成 Canva 貼文：${path?`repo 的 ${path}`:"以下行程 JSON"}，做在 Canva 設計 DAHdSk9DbOA（只能動這個檔案），封面用「每週封面」範本（只改日期那行，背景 4 張換成 coverImages、透明度不變），行程頁照 JSON 每頁的 template（一頁 1 個活動：橫圖用「單頁範本橫」、直圖用「單頁範本直」；活動超過 19 個時用原本的「行程頁」，一頁 2 個），文字置中（範本以 JSON 裡的頁面 ID 為準，不看頁碼），先給我看預覽再存檔。`;
 }
 async function save(){
   const plan=buildPlan(), path=plan.kind==="monthly"?`plans/monthly-${plan.coverMonth}.json`:`plans/${plan.weekStart||"plan"}.json`;
