@@ -203,7 +203,8 @@
   "ntsec-ab81c2998fb5": "approved",
   "cksmh-4b5faf8583f0": "hidden",
   "w-19b5284af1": "hidden",
-  "songshan-c0227d64b22a": "hidden"
+  "songshan-c0227d64b22a": "hidden",
+  "w-ecbe3db2a8": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -2012,6 +2013,26 @@
    "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
    "ig": "",
    "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。"
+  },
+  "w-ecbe3db2a8": {
+   "title": "Ani-One POP 玩轉動漫遊",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "venue": "松山文創園區 北向製菸工廠一樓",
+   "hours": "(平日)11:00~19:00 / (例假日) 11:00~20:00",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/anione-pop-2026.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/anionetw",
+   "description": "",
+   "startDate": "2026-12-31",
+   "endDate": "2027-03-16",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   }
  },
  "added": [
