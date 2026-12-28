@@ -2435,7 +2435,7 @@
    ],
    "startDate": "2026-12-31",
    "endDate": "2027-01-03",
-   "hours": "",
+   "hours": "11:00-22:00",
    "price": "",
    "venue": "美麗華百樂園",
    "city": "臺北市",
@@ -2443,7 +2443,9 @@
    "image": "",
    "images": [],
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-07c562e0b1",
@@ -2465,7 +2467,9 @@
    "image": "",
    "images": [],
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-99eafb0321",
@@ -2509,7 +2513,9 @@
    "image": "",
    "images": [],
    "description": "",
-   "ig": ""
+   "ig": "",
+   "imageTried": true,
+   "hoursTried": true
   },
   {
    "id": "w-ecbe3db2a8",

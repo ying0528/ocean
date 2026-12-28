@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-27T09:02+08:00",
- "count": 62,
+ "updatedAt": "2026-12-28T09:44+08:00",
+ "count": 56,
  "sources": {
-  "華山文創園區": 30,
-  "松山文創園區": 17,
+  "華山文創園區": 27,
+  "松山文創園區": 14,
   "南港展覽館": 3,
   "台北世貿": 0,
-  "中正紀念堂": 8,
-  "科教館": 4
+  "中正紀念堂": 9,
+  "科教館": 3
  },
  "events": [
   {
@@ -135,42 +135,6 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消",
    "source": "songshan"
-  },
-  {
-   "id": "huashan-10033f973c79",
-   "title": "《風景正在發生 Landscapes in the Making 》 台灣藝術家五人聯展A Group Exhibition of Five Taiwanese Artists",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A2%A8%E6%99%AF%E6%AD%A3%E5%9C%A8%E7%99%BC%E7%94%9F_%E8%8F%AF%E5%B1%B1_1080x800%20(3).jpg",
-   "startDate": "2026-10-21",
-   "endDate": "2026-12-27",
-   "hours": "11:00-19:00",
-   "venue": "華山文創園區 西7-2館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/多納藝術",
-   "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…",
-   "source": "huashan"
-  },
-  {
-   "id": "ntsec-1a80fc8ff1bf",
-   "title": "無中生有料理站",
-   "type": "展覽",
-   "tags": [
-    "其他"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6164_2.jpg",
-   "startDate": "2026-10-29",
-   "endDate": "2026-12-27",
-   "hours": "13:00-17:00",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.ntsec.gov.tw/article/detail.aspx?a=6164",
-   "description": "",
-   "source": "ntsec"
   },
   {
    "id": "huashan-9e463e0ddd5f",
@@ -680,24 +644,6 @@
    "source": "songshan"
   },
   {
-   "id": "huashan-1c4151e28b1d",
-   "title": "2026愛手創聖誕市集-冬日森之集",
-   "type": "市集&活動",
-   "tags": [
-    "市集"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA-resize-02.jpg",
-   "startDate": "2026-12-24",
-   "endDate": "2026-12-27",
-   "hours": "11:00-19:00",
-   "venue": "華山文創園區 華山劇場 / 金八廣場",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集",
-   "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…",
-   "source": "huashan"
-  },
-  {
    "id": "huashan-74302300da1a",
    "title": "《與幾米頭碰頭》全境式沉浸互動展",
    "type": "展覽",
@@ -789,42 +735,6 @@
    "source": "cksmh"
   },
   {
-   "id": "songshan-f7fe429ec4df",
-   "title": "SNOOPY PICKLEBALL TOUR 台北松菸站",
-   "type": "聯名",
-   "tags": [
-    "熱門IP"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1796873934_13d052e490ba509bf1d8.jpg",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
-   "hours": "08:00-21:15",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603",
-   "description": "今年聖誕節，來松菸和史努比一起打匹克球！新手可以跟著教練從發球練起，球友則能挑戰 60 秒九項球技關卡。現場還有史努比主題打卡區與聯名快閃店，邀你揪親友一起打球、拍照、逛店。",
-   "source": "songshan"
-  },
-  {
-   "id": "songshan-3416f56b92d5",
-   "title": "TPAF 台灣耳機文化節 2026 台北展",
-   "type": "市集&活動",
-   "tags": [
-    "音樂"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1796615456_66aef47121183fcb08f4.jpg",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
-   "hours": "10:00-18:00",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
-   "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產",
-   "source": "songshan"
-  },
-  {
    "id": "huashan-55c9076f072d",
    "title": "國家地理影像方舟20週年特展",
    "type": "展覽",
@@ -861,24 +771,6 @@
    "source": "songshan"
   },
   {
-   "id": "songshan-3ceb4070bdbc",
-   "title": "散步遊者市集 冬青日隅・聖誕小市",
-   "type": "市集&活動",
-   "tags": [
-    "市集"
-   ],
-   "image": "https://www.songshanculturalpark.org/gallery/1797560444_2cf67e2fc50d8d02039a.jpg",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
-   "hours": "13:00-19:00",
-   "venue": "松山文創園區",
-   "city": "臺北市",
-   "price": "免費入場",
-   "link": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
-   "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。",
-   "source": "songshan"
-  },
-  {
    "id": "huashan-c45ad8fbffae",
    "title": "膽大黨 Animation Works展",
    "type": "展覽",
@@ -897,32 +789,14 @@
    "source": "huashan"
   },
   {
-   "id": "huashan-a341af2c67d2",
-   "title": "貓樂園市集 | 2026第三屆冬日祈福市集",
-   "type": "市集&活動",
-   "tags": [
-    "市集"
-   ],
-   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA_%E8%8F%AF%E5%B1%B1%E5%AE%98%E7%B6%B2_1920x1080.jpg",
-   "startDate": "2026-12-26",
-   "endDate": "2026-12-27",
-   "hours": "11:00-19:00",
-   "venue": "華山文創園區 中三前廣場 / 忠孝三角",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://www.huashan1914.com/exhibition/%20貓樂園市集",
-   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…",
-   "source": "huashan"
-  },
-  {
-   "id": "ntsec-34c8c599cc46",
+   "id": "ntsec-ab81c2998fb5",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-27",
+   "startDate": "2026-12-28",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -985,6 +859,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28",
    "description": "如果今天，你在非洲上學？ 舊鞋救命攜手全家便利商店，將非洲偏鄉孩子的上學日常帶進松菸！透過角色扮演、取水體驗、雨聲中的教室、席地書寫及真實物件展示，邀請大人與孩子一起走進不同的學習環境，探索從「能夠",
    "source": "songshan"
+  },
+  {
+   "id": "cksmh-4b5faf8583f0",
+   "title": "2027台灣國際文化藝術大聯盟國際聯展-拾得禪心-心葉十得",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61201/AD/61201_0_0_915163.jpg",
+   "startDate": "2027-01-06",
+   "endDate": "2027-01-17",
+   "hours": "",
+   "venue": "中正紀念堂 一樓藝廊",
+   "city": "臺北市",
+   "price": "免費",
+   "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61201",
+   "description": "",
+   "source": "cksmh"
   },
   {
    "id": "cksmh-5d807c58bbdd",
@@ -1169,18 +1061,6 @@
    "price": "免費入場",
    "description": "High Street Italia (HSI) 是由義大利貿易辦事處 (ITA) 主導的「Made in Italy 常設展示暨零售空間」，以策展方式呈現時尚、美食、設計、美妝等多元品類。全年開放消"
   },
-  "https://www.huashan1914.com/exhibition/多納藝術": {
-   "image": "https://files.huashan1914.com/風景正在發生_華山_1080x800 (2).jpg",
-   "hours": "11:00-19:00",
-   "price": "",
-   "description": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在…"
-  },
-  "https://www.ntsec.gov.tw/article/detail.aspx?a=6164": {
-   "image": "",
-   "hours": "13:00-17:00",
-   "price": "",
-   "description": ""
-  },
   "https://www.huashan1914.com/exhibition/MrDonothingin華山1914": {
    "image": "https://files.huashan1914.com/mrdonothing_huashan_list-card_1920x1080_1.jpg",
    "hours": "11:00-21:00",
@@ -1283,18 +1163,6 @@
    "price": "",
    "description": "幾米作品首度全境式沉浸呈現｜16 × 16 × 4公尺沉浸空間，結合五面投影、三面互動與聲光設計，走進完整包覆的幾米繪本世界 三部作品交織的全新敘事｜以《頭碰頭說說話》為核心，重新串聯經典作品《向左走．向右走》與《月亮忘記了》 觀眾成為故事參與者｜隨著情節推進穿梭不同場景，看著熟悉的繪本人物在眼前動起來，並透過互動親自…"
   },
-  "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "08:00-21:15",
-   "price": "",
-   "description": "今年聖誕節，來松菸和史努比一起打匹克球！新手可以跟著教練從發球練起，球友則能挑戰 60 秒九項球技關卡。現場還有史努比主題打卡區與聯名快閃店，邀你揪親友一起打球、拍照、逛店。"
-  },
-  "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "10:00-18:00",
-   "price": "免費入場",
-   "description": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產"
-  },
   "https://www.huashan1914.com/exhibition/國家地理影像方舟20週年特展": {
    "image": "https://files.huashan1914.com/PhotoArk_華山_1600x700.jpg",
    "hours": "10:00-20:00",
@@ -1355,12 +1223,6 @@
    "price": "",
    "description": "六名身分迥異的參賽者、一間密室、 五道莊子思想謎題、五千萬元獎金。 誰是這裡最快樂的人？ 什麼樣的人最有用？ 誰能解開謎題，活著逃出去？ 這一次，你不只是觀眾，而是第七位參賽者！ 戴上VR"
   },
-  "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5": {
-   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
-   "hours": "13:00-19:00",
-   "price": "免費入場",
-   "description": "鮮紅的冬青果，細細的小白花 鈴鐺輕輕響著，帶來清爽又明亮的聲音 冬天已經很近，也到了準備慶祝耶誕的時候。"
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "10:00-21:00",
@@ -1402,12 +1264,6 @@
    "hours": "",
    "price": "免費入場",
    "description": ""
-  },
-  "https://www.huashan1914.com/exhibition/2026愛手創聖誕市集-冬日森之集": {
-   "image": "https://files.huashan1914.com/主視覺-resize-02.jpg",
-   "hours": "11:00-19:00",
-   "price": "",
-   "description": "叮噹叮噹～聖誕節來啦！🎄✨ 12 月底，華山劇場將化身夢幻冬日森林，聖誕樹、聖誕小屋與滿滿的節慶氛圍， 陪你一起迎接最浪漫的聖誕時光！ 現場集結手作好物、生活風格選品與特色品牌， 邀請大家走進充滿儀式感的聖誕市集🎁 一起逛逛市集、挑選禮物，帶走屬於你的冬日小驚喜吧！❄️ ◍ 活動資訊 ◍ 華山愛手創聖誕市集－冬日森…"
   },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61196": {
    "image": "",
@@ -1481,12 +1337,6 @@
    "price": "",
    "description": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf （另開新視窗） ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景…"
   },
-  "https://www.huashan1914.com/exhibition/%20貓樂園市集": {
-   "image": "https://files.huashan1914.com/活動主視覺_華山官網_1920x1080.jpg",
-   "hours": "11:00-19:00",
-   "price": "",
-   "description": "貓奴們，12月底這市集真的不逛不行呀❗❗ 12/26(六)、12/27(日)，貓樂園市集在台北華山文創園區等你❤️ 🎁滿滿貓味的創意市集與活動 近80攤貓樂園主題文創品牌，從貓IP周邊到可愛貓文創周邊、手作小物到創意美食甜點，光是挑要帶哪隻貓回家就能逛上一下午😍 看攤位名單→ https://parkcat.tw/…"
-  },
   "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28": {
    "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
    "hours": "10:00-18:00",
@@ -1504,6 +1354,12 @@
    "hours": "",
    "price": "",
    "description": "2027 ATLife 臺灣輔具暨長期照護大展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61201": {
+   "image": "",
+   "hours": "",
+   "price": "免費入場",
+   "description": ""
   }
  }
 }
