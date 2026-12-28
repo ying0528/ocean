@@ -1,0 +1,1545 @@
+{
+ "kind": "monthly",
+ "coverMonth": "2027-01",
+ "coverText": "1月",
+ "publishDate": "2026-12-30",
+ "createdAt": "2026-12-28T10:02:05.248Z",
+ "canvaDesign": "DAHdSk9DbOA",
+ "template": {
+  "cover": {
+   "pageId": "PBjz0Tj2PYqgmlh3",
+   "name": "每月封面（「12月雙北」那頁）"
+  },
+  "itineraryH": {
+   "pageId": "PBCd5QWYTK56Km2L",
+   "name": "單頁範本橫（橫的圖片）"
+  },
+  "itineraryV": {
+   "pageId": "PBBC8KRyLxk3s8R3",
+   "name": "單頁範本直（直的、方形圖片）"
+  },
+  "perPage": 2,
+  "itinerary": {
+   "pageId": "PBm5p9sspqF8QDMH",
+   "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+  }
+ },
+ "groups": [
+  {
+   "name": "現在就能逛",
+   "events": [
+    {
+     "id": "w-3f7766c525",
+     "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-01-08",
+     "period": "即日起-1/8",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "西門地下市 6號店",
+     "venueLabel": "西門地下市 6號店",
+     "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
+     "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
+     "ig": ""
+    },
+    {
+     "id": "w-8778879d28",
+     "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-05",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "12/5-12/15 平日13:00-22:00、假日11:00-22:00；12/16起 平日11:00-22:00、假日10:30-22:00",
+     "price": "免費",
+     "venue": "大巨蛋秀泰影城 2F",
+     "venueLabel": "大巨蛋秀泰影城 2F",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0hxacsuys.jpg",
+     "link": "https://zeekmagazine.com/archives/269076",
+     "ig": ""
+    },
+    {
+     "id": "w-fc09089361",
+     "title": "《甄嬛傳》快閃店：熹妃回宮",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-15",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "依百貨營業時間",
+     "price": "免費",
+     "venue": "新光三越 A8 館 3 樓",
+     "venueLabel": "新光三越 A8 館 3 樓",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxofhpk688ym.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/h3plus.studio/"
+    },
+    {
+     "id": "huashan-eb26ed297f34",
+     "title": "「Chiikawa Clinic」華山快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "華山文創園區 中2館",
+     "venueLabel": "華山文創園區 中2館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+     "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
+     "ig": "https://www.instagram.com/p/DggzCyGkzT_/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "m-mxof9zn3",
+     "title": "路遙圓創 期間限定快閃店",
+     "type": "快閃店",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-16",
+     "endDate": "2027-01-14",
+     "period": "即日起-1/14",
+     "hours": "11:00-21:30",
+     "price": "免費",
+     "venue": "南港 LaLaport 1F中央廣場",
+     "venueLabel": "南港 LaLaport 1F中央廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxof9n86msws.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-49ac64263a",
+     "title": "《Where's Wally？威利在哪裡？》臺北跨年獨家快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-17",
+     "period": "即日起-1/17",
+     "hours": "12:30–21:30",
+     "price": "免費",
+     "venue": "信義區香堤大道",
+     "venueLabel": "信義區香堤大道",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxwy1wch8pje.jpg",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5675354",
+     "ig": ""
+    },
+    {
+     "id": "m-mxoi07qz",
+     "title": "《死亡筆記本》快閃活動",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "11:00 – 21:00 (12/17 13:00入場)",
+     "price": "免費",
+     "venue": "西門地下市 第三廣場",
+     "venueLabel": "西門地下市 第三廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxohz6ft5vqd.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgwPtNaBeve/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "w-3f6443f471",
+     "title": "「宅一番」動漫快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-11-05",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "11:00-21:30",
+     "price": "免費",
+     "venue": "誠品R79 中山地下書街",
+     "venueLabel": "誠品R79 中山地下書街",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh4awvtznq.jpg",
+     "link": "https://www.techbang.com/posts/134586-eslite-r79-zhai-yi-fan-anime-pop-up",
+     "ig": ""
+    },
+    {
+     "id": "w-343104b222",
+     "title": "ufotableWEBSHOP POP-UP 展 2026",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-11",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "依百貨營業時間",
+     "price": "預約制",
+     "venue": "新光三越台北信義新天地 A11",
+     "venueLabel": "新光三越台北信義新天地 A11",
+     "image": "https://cdn.sounova.com/upload/rOi-NPN-kayv4BiXwDiGF.webp",
+     "link": "https://manyougravity.com/events/ufotable-webshop-popup-2026",
+     "ig": "https://www.instagram.com/p/DgZLaw6y63N/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "cksmh-4c2b9b886464",
+     "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+     "type": "展覽",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-11-10",
+     "endDate": "2027-01-31",
+     "period": "即日起-1/31",
+     "hours": "09:00-18:00",
+     "price": "免費",
+     "venue": "中正紀念堂 中央通廊",
+     "venueLabel": "中正紀念堂 中央通廊",
+     "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
+     "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74fc4baa336f",
+     "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-31",
+     "period": "即日起-1/31",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7A館 維修工場",
+     "venueLabel": "華山文創園區 中7A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74302300da1a",
+     "title": "《與幾米頭碰頭》全境式沉浸互動展",
+     "type": "展覽",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-24",
+     "endDate": "2027-02-14",
+     "period": "即日起-2/14",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東3A館",
+     "venueLabel": "華山文創園區 東3A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%B9%BE%E7%B1%B3%E6%B2%89%E6%B5%B8%E5%B1%95_%E5%AE%98%E7%B6%B2banner%20%E8%88%87%E6%B4%BB%E5%8B%95%E5%85%A7%E9%A0%81%E4%B8%BB%E5%9C%96_1600%20x%20700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
+     "ig": ""
+    },
+    {
+     "id": "huashan-e1d3325d1b5a",
+     "title": "GOOD OLD DAYS 生活選物 聯名好物 快閃",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2026-12-16",
+     "endDate": "2027-02-15",
+     "period": "即日起-2/15",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "華山文創園區 中4E館 配電室",
+     "venueLabel": "華山文創園區 中4E館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GODS_1600x700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/goodolddays",
+     "ig": ""
+    },
+    {
+     "id": "huashan-db2d3b960e08",
+     "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+     "type": "展覽",
+     "tags": [
+      "藝文"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-02-21",
+     "period": "即日起-2/21",
+     "hours": "11:00-19:00",
+     "price": "",
+     "venue": "華山文創園區 西7-2館",
+     "venueLabel": "華山文創園區 西7-2館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E6%88%90%E7%BE%A4__%E7%A4%BE%E7%BE%A4%E9%80%9A%E7%94%A8%E7%B4%A0%E6%9D%90A_1200X1200.jpg",
+     "link": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
+     "ig": ""
+    },
+    {
+     "id": "songshan-276eefc51446",
+     "title": "《進擊的巨人 The Final Season》快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1796980412_4f4694a903eacb48051b.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+     "ig": "https://www.instagram.com/visiontoys.in/?tapeID=ss01H2uIb-"
+    },
+    {
+     "id": "huashan-91f488daad11",
+     "title": "三麗鷗閨蜜好時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "11:00-20:00",
+     "price": "免費",
+     "venue": "華山文創園區 西4館 包裝工場",
+     "venueLabel": "華山文創園區 西4館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
+     "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+     "ig": ""
+    },
+    {
+     "id": "songshan-ba29b228113e",
+     "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-03-28",
+     "period": "即日起-3/28",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區 多功能展演廳",
+     "venueLabel": "松山文創園區 多功能展演廳",
+     "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+     "ig": "https://www.instagram.com/p/Dg9cZBKtCEE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-ade2753c82",
+     "title": "《宅一番》動漫主場 快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山1914文創園區 西二館",
+     "venueLabel": "華山文創園區 西2館",
+     "image": "https://ytimg.yam.com/img/blob/20261210/1200x630/10281567.jpg",
+     "link": "https://travel.yam.com/article/141902",
+     "ig": "https://www.instagram.com/p/Dgyu3PCE5eB/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-c692d07cb91e",
+     "title": "史努比的英倫漫時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "10:30-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中4A館",
+     "venueLabel": "華山文創園區 中4A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%A1%8C%E9%8A%B7-%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA-1125%E6%9B%B4%E6%96%B0_1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店",
+     "ig": "https://www.instagram.com/p/Dgy0f1OB-Rh/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-eeac731033f7",
+     "title": "死亡筆記本【正義的對決】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 西1館 第二乾餾場",
+     "venueLabel": "華山文創園區 西1館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
+     "link": "https://deathnote.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfZiTy6vuvT/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-280eee820f8c",
+     "title": "真珠美人魚 POP-UP SHOP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中5B館 鍋爐室",
+     "venueLabel": "華山文創園區 中5B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
+     "ig": "https://www.instagram.com/p/Df1X2yrPb-n/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-c45ad8fbffae",
+     "title": "膽大黨 Animation Works展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東2A館 / 東2B館",
+     "venueLabel": "華山文創園區 東2A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
+     "link": "https://uevent.udnfunlife.com/dandadan_taipei",
+     "ig": "https://www.instagram.com/p/Deq4-e_AQlM/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-dd0edd7b71bb",
+     "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 中4B館 米酒作業場",
+     "venueLabel": "華山文創園區 中4B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96-1920x1080.jpg",
+     "link": "https://kusuriya.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfoeiKdvnDs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-fc24896207b4",
+     "title": "San-X Universe Happiness to You",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-18:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7B館 維修工場",
+     "venueLabel": "華山文創園區 中7B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
+     "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+     "ig": "https://www.instagram.com/p/Df6LCN6k7EU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    }
+   ]
+  },
+  {
+   "name": "即將開幕",
+   "events": [
+    {
+     "id": "w-5ef07a4442",
+     "title": "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-01-13",
+     "period": "12/31-1/13",
+     "hours": "例假日 11:00-21:30（例假日前一日 11:00-22:00）",
+     "price": "免費",
+     "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "venueLabel": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/my6wia0srt04.jpg",
+     "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
+     "ig": ""
+    },
+    {
+     "id": "m-mxr5c24p",
+     "title": "小魔女DoReMi  MAHO堂 魔法雜貨店 POP-UP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-03-15",
+     "period": "12/31-3/15",
+     "hours": "10:00-18:00",
+     "price": "免費",
+     "venue": "松山文創園區北向製菸工廠",
+     "venueLabel": "松山文創園區北向製菸工廠",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5bq6enzue.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DhAci22CLVQ/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "w-ecbe3db2a8",
+     "title": "Ani-One POP 玩轉動漫遊",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-03-16",
+     "period": "12/31-3/16",
+     "hours": "(平日)11:00~19:00 / (例假日) 11:00~20:00",
+     "price": "免費",
+     "venue": "松山文創園區 北向製菸工廠一樓",
+     "venueLabel": "松山文創園區 北向製菸工廠一樓",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/anione-pop-2026.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/anionetw"
+    },
+    {
+     "id": "w-60c27ce749",
+     "title": "NIJISANJI EN「Welcome home, boys!」POP UP STORE in 台北",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2027-01-01",
+     "endDate": "2027-01-10",
+     "period": "1/1-1/10",
+     "hours": "1/1 12:00-19:00；平日 11:00-18:30；假日 10:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區 藝異空間",
+     "venueLabel": "松山文創園區 藝異空間",
+     "image": "https://image.gamebase.com.tw/gb_img/9/004/524/4524789.jpg?og=y",
+     "link": "https://news.gamebase.com.tw/news/detail/99442268",
+     "ig": ""
+    },
+    {
+     "id": "w-6eaba7ac86",
+     "title": "假面騎士空我 25 週年紀念：超 Kuuga 展",
+     "type": "展覽",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2027-01-12",
+     "endDate": "2027-04-11",
+     "period": "1/12-4/11",
+     "hours": "週日至週四｜11:00 – 21:30（最後入場時間 21:00）",
+     "price": "付費",
+     "venue": "三創生活園區 6F",
+     "venueLabel": "三創生活園區 6F",
+     "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523141.jpg?og=y",
+     "link": "https://www.facebook.com/superhero.taiwan",
+     "ig": ""
+    },
+    {
+     "id": "w-a1a17dd098",
+     "title": "THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行",
+     "type": "快閃店",
+     "tags": [
+      "動漫",
+      "遊戲"
+     ],
+     "startDate": "2027-01-20",
+     "endDate": "2027-01-26",
+     "period": "1/20-1/26",
+     "hours": "",
+     "price": "免費",
+     "venue": "松山文創園區 三號倉庫",
+     "venueLabel": "松山文創園區 三號倉庫",
+     "image": "https://img.4gamers.com.tw/news-image/1a96f45d-4500-45ba-a6bc-9078bca312cd.jpg",
+     "link": "https://www.4gamers.com.tw/news/detail/83522/gakuen-idolmaster-steampunk-merch-preorder-justdan",
+     "ig": ""
+    },
+    {
+     "id": "w-f90113d033",
+     "title": "2027 台北國際電玩展 Taipei Game Show",
+     "type": "市集&活動",
+     "tags": [
+      "遊戲"
+     ],
+     "startDate": "2027-01-21",
+     "endDate": "2027-01-24",
+     "period": "1/21-1/24",
+     "hours": "9:00-17:00",
+     "price": "付費",
+     "venue": "南港展覽館1館",
+     "venueLabel": "南港展覽館1館",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx3niqpjh41.jpg",
+     "link": "https://tgs.tca.org.tw/index_c.php",
+     "ig": ""
+    },
+    {
+     "id": "w-6d4dd6cedd",
+     "title": "2027台北設計玩創意文具展 × 2027台北國際玩具設計展",
+     "type": "市集&活動",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2027-01-22",
+     "endDate": "2027-01-25",
+     "period": "1/22-1/25",
+     "hours": "10:0-18:00",
+     "price": "預約制",
+     "venue": "台北世界貿易中心展覽大樓一館（臺北市信義區信義路五段5號）",
+     "venueLabel": "台北世界貿易中心展覽大樓一館（臺北市信義區信義路五段5號）",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxw0a2jl9343.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgFAhnCh1pz/"
+    },
+    {
+     "id": "w-0163414a83",
+     "title": "9090 × 吉伊卡哇 POP UP STORE",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-22",
+     "endDate": "2027-01-31",
+     "period": "1/22-1/31",
+     "hours": "依百貨營業時間",
+     "price": "預約制",
+     "venue": "南港LaLaport 6F",
+     "venueLabel": "南港LaLaport 6F",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh0h0hn35f.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/Dgpf8XJkVeF/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-47e6e637ed",
+     "title": "2027 第15屆台北國際動漫節",
+     "type": "市集&活動",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-28",
+     "endDate": "2027-02-01",
+     "period": "1/28-2/1",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "台北世貿一館",
+     "venueLabel": "台北世貿一館",
+     "image": "https://www.ccpa.org.tw/kica/images/2026/100.png",
+     "link": "https://www.ccpa.org.tw/tica/data.php?id=429762&tpl=11",
+     "ig": ""
+    },
+    {
+     "id": "songshan-06b4f52ef0d2",
+     "title": "Pikmin Bloom Journey 2027 in 臺北",
+     "type": "市集&活動",
+     "tags": [
+      "熱門IP",
+      "遊戲"
+     ],
+     "startDate": "2027-01-30",
+     "endDate": "2027-01-31",
+     "period": "1/30-1/31",
+     "hours": "09:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1797929905_b2781b25a6300f3218bb.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc",
+     "ig": ""
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "type": "cover"
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-3f7766c525",
+    "w-8778879d28"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-fc09089361",
+    "huashan-eb26ed297f34"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "m-mxof9zn3",
+    "w-49ac64263a"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "m-mxoi07qz",
+    "w-3f6443f471"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-343104b222",
+    "cksmh-4c2b9b886464"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-74fc4baa336f",
+    "huashan-74302300da1a"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-e1d3325d1b5a",
+    "huashan-db2d3b960e08"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "songshan-276eefc51446",
+    "huashan-91f488daad11"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "songshan-ba29b228113e",
+    "w-ade2753c82"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-c692d07cb91e",
+    "huashan-eeac731033f7"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-280eee820f8c",
+    "huashan-c45ad8fbffae"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "huashan-dd0edd7b71bb",
+    "huashan-fc24896207b4"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-5ef07a4442",
+    "m-mxr5c24p"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-ecbe3db2a8",
+    "w-60c27ce749"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-6eaba7ac86",
+    "w-a1a17dd098"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-f90113d033",
+    "w-6d4dd6cedd"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "w-0163414a83",
+    "w-47e6e637ed"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  },
+  {
+   "type": "itinerary",
+   "eventIds": [
+    "songshan-06b4f52ef0d2"
+   ],
+   "orientation": "原本2格",
+   "template": {
+    "pageId": "PBm5p9sspqF8QDMH",
+    "name": "原本的行程頁（一頁 2 個活動框，活動超過 19 個時用）"
+   }
+  }
+ ],
+ "stops": [
+  {
+   "no": 1,
+   "label": "現在就能逛",
+   "events": [
+    {
+     "id": "w-3f7766c525",
+     "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-01-08",
+     "period": "即日起-1/8",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "西門地下市 6號店",
+     "venueLabel": "西門地下市 6號店",
+     "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
+     "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
+     "ig": ""
+    },
+    {
+     "id": "w-8778879d28",
+     "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-05",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "12/5-12/15 平日13:00-22:00、假日11:00-22:00；12/16起 平日11:00-22:00、假日10:30-22:00",
+     "price": "免費",
+     "venue": "大巨蛋秀泰影城 2F",
+     "venueLabel": "大巨蛋秀泰影城 2F",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0hxacsuys.jpg",
+     "link": "https://zeekmagazine.com/archives/269076",
+     "ig": ""
+    },
+    {
+     "id": "w-fc09089361",
+     "title": "《甄嬛傳》快閃店：熹妃回宮",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-15",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "依百貨營業時間",
+     "price": "免費",
+     "venue": "新光三越 A8 館 3 樓",
+     "venueLabel": "新光三越 A8 館 3 樓",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxofhpk688ym.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/h3plus.studio/"
+    },
+    {
+     "id": "huashan-eb26ed297f34",
+     "title": "「Chiikawa Clinic」華山快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-01-10",
+     "period": "即日起-1/10",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "華山文創園區 中2館",
+     "venueLabel": "華山文創園區 中2館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/261112_chiikawaclinic_kazan_W1725H656re.jpg",
+     "link": "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店",
+     "ig": "https://www.instagram.com/p/DggzCyGkzT_/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "m-mxof9zn3",
+     "title": "路遙圓創 期間限定快閃店",
+     "type": "快閃店",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-12-16",
+     "endDate": "2027-01-14",
+     "period": "即日起-1/14",
+     "hours": "11:00-21:30",
+     "price": "免費",
+     "venue": "南港 LaLaport 1F中央廣場",
+     "venueLabel": "南港 LaLaport 1F中央廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxof9n86msws.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgXP0fIBYnv/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-49ac64263a",
+     "title": "《Where's Wally？威利在哪裡？》臺北跨年獨家快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-17",
+     "period": "即日起-1/17",
+     "hours": "12:30–21:30",
+     "price": "免費",
+     "venue": "信義區香堤大道",
+     "venueLabel": "信義區香堤大道",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxwy1wch8pje.jpg",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5675354",
+     "ig": ""
+    },
+    {
+     "id": "m-mxoi07qz",
+     "title": "《死亡筆記本》快閃活動",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "11:00 – 21:00 (12/17 13:00入場)",
+     "price": "免費",
+     "venue": "西門地下市 第三廣場",
+     "venueLabel": "西門地下市 第三廣場",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxohz6ft5vqd.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgwPtNaBeve/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "w-3f6443f471",
+     "title": "「宅一番」動漫快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-11-05",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "11:00-21:30",
+     "price": "免費",
+     "venue": "誠品R79 中山地下書街",
+     "venueLabel": "誠品R79 中山地下書街",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh4awvtznq.jpg",
+     "link": "https://www.techbang.com/posts/134586-eslite-r79-zhai-yi-fan-anime-pop-up",
+     "ig": ""
+    },
+    {
+     "id": "w-343104b222",
+     "title": "ufotableWEBSHOP POP-UP 展 2026",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-11",
+     "endDate": "2027-01-24",
+     "period": "即日起-1/24",
+     "hours": "依百貨營業時間",
+     "price": "預約制",
+     "venue": "新光三越台北信義新天地 A11",
+     "venueLabel": "新光三越台北信義新天地 A11",
+     "image": "https://cdn.sounova.com/upload/rOi-NPN-kayv4BiXwDiGF.webp",
+     "link": "https://manyougravity.com/events/ufotable-webshop-popup-2026",
+     "ig": "https://www.instagram.com/p/DgZLaw6y63N/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "cksmh-4c2b9b886464",
+     "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+     "type": "展覽",
+     "tags": [
+      "其他"
+     ],
+     "startDate": "2026-11-10",
+     "endDate": "2027-01-31",
+     "period": "即日起-1/31",
+     "hours": "09:00-18:00",
+     "price": "免費",
+     "venue": "中正紀念堂 中央通廊",
+     "venueLabel": "中正紀念堂 中央通廊",
+     "image": "https://event.culture.tw/mocweb/reg/userFiles/CKSMH/JpgFile/01/61180/AD/61180_0_0_311332.jpg",
+     "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74fc4baa336f",
+     "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-01-31",
+     "period": "即日起-1/31",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7A館 維修工場",
+     "venueLabel": "華山文創園區 中7A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E9%A4%A8%E5%AE%A3_1080-1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/早午餐兄弟BRUNCH CAFÉ 放空所",
+     "ig": ""
+    },
+    {
+     "id": "huashan-74302300da1a",
+     "title": "《與幾米頭碰頭》全境式沉浸互動展",
+     "type": "展覽",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-24",
+     "endDate": "2027-02-14",
+     "period": "即日起-2/14",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東3A館",
+     "venueLabel": "華山文創園區 東3A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%B9%BE%E7%B1%B3%E6%B2%89%E6%B5%B8%E5%B1%95_%E5%AE%98%E7%B6%B2banner%20%E8%88%87%E6%B4%BB%E5%8B%95%E5%85%A7%E9%A0%81%E4%B8%BB%E5%9C%96_1600%20x%20700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
+     "ig": ""
+    },
+    {
+     "id": "huashan-e1d3325d1b5a",
+     "title": "GOOD OLD DAYS 生活選物 聯名好物 快閃",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2026-12-16",
+     "endDate": "2027-02-15",
+     "period": "即日起-2/15",
+     "hours": "11:00-21:00",
+     "price": "免費",
+     "venue": "華山文創園區 中4E館 配電室",
+     "venueLabel": "華山文創園區 中4E館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/GODS_1600x700.jpg",
+     "link": "https://www.huashan1914.com/exhibition/goodolddays",
+     "ig": ""
+    },
+    {
+     "id": "huashan-db2d3b960e08",
+     "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+     "type": "展覽",
+     "tags": [
+      "藝文"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-02-21",
+     "period": "即日起-2/21",
+     "hours": "11:00-19:00",
+     "price": "",
+     "venue": "華山文創園區 西7-2館",
+     "venueLabel": "華山文創園區 西7-2館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E5%A5%BD%E4%BA%8B%E6%88%90%E7%BE%A4__%E7%A4%BE%E7%BE%A4%E9%80%9A%E7%94%A8%E7%B4%A0%E6%9D%90A_1200X1200.jpg",
+     "link": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
+     "ig": ""
+    },
+    {
+     "id": "songshan-276eefc51446",
+     "title": "《進擊的巨人 The Final Season》快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1796980412_4f4694a903eacb48051b.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+     "ig": "https://www.instagram.com/visiontoys.in/?tapeID=ss01H2uIb-"
+    },
+    {
+     "id": "huashan-91f488daad11",
+     "title": "三麗鷗閨蜜好時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-17",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "11:00-20:00",
+     "price": "免費",
+     "venue": "華山文創園區 西4館 包裝工場",
+     "venueLabel": "華山文創園區 西4館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
+     "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+     "ig": ""
+    },
+    {
+     "id": "songshan-ba29b228113e",
+     "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-03-28",
+     "period": "即日起-3/28",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區 多功能展演廳",
+     "venueLabel": "松山文創園區 多功能展演廳",
+     "image": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+     "ig": "https://www.instagram.com/p/Dg9cZBKtCEE/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-ade2753c82",
+     "title": "《宅一番》動漫主場 快閃店",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山1914文創園區 西二館",
+     "venueLabel": "華山文創園區 西2館",
+     "image": "https://ytimg.yam.com/img/blob/20261210/1200x630/10281567.jpg",
+     "link": "https://travel.yam.com/article/141902",
+     "ig": "https://www.instagram.com/p/Dgyu3PCE5eB/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-c692d07cb91e",
+     "title": "史努比的英倫漫時光快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "10:30-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中4A館",
+     "venueLabel": "華山文創園區 中4A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%A1%8C%E9%8A%B7-%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA-1125%E6%9B%B4%E6%96%B0_1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/史努比的英倫漫時光快閃店",
+     "ig": "https://www.instagram.com/p/Dgy0f1OB-Rh/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-eeac731033f7",
+     "title": "死亡筆記本【正義的對決】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 西1館 第二乾餾場",
+     "venueLabel": "華山文創園區 西1館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P05%E3%80%91%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90_1920x1080.jpg",
+     "link": "https://deathnote.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfZiTy6vuvT/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-280eee820f8c",
+     "title": "真珠美人魚 POP-UP SHOP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "免費",
+     "venue": "華山文創園區 中5B館 鍋爐室",
+     "venueLabel": "華山文創園區 中5B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96%E3%80%81%E7%A4%BE%E7%BE%A4%E5%AE%A3%E5%82%B3%E7%B4%A0%E6%9D%90%EF%BC%88%E6%A9%AB%E5%BC%8F%EF%BC%89-1920x1080.jpg",
+     "link": "https://www.huashan1914.com/exhibition/真珠美人魚 POP-UP SHOP",
+     "ig": "https://www.instagram.com/p/Df1X2yrPb-n/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-c45ad8fbffae",
+     "title": "膽大黨 Animation Works展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-25",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "華山文創園區 東2A館 / 東2B館",
+     "venueLabel": "華山文創園區 東2A館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/DANDADAN_1080X1080_1.jpg",
+     "link": "https://uevent.udnfunlife.com/dandadan_taipei",
+     "ig": "https://www.instagram.com/p/Deq4-e_AQlM/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-dd0edd7b71bb",
+     "title": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "type": "展覽",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-19",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-19:00",
+     "price": "付費",
+     "venue": "華山文創園區 中4B館 米酒作業場",
+     "venueLabel": "華山文創園區 中4B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E3%80%90P02%E3%80%91%E8%8F%AF%E5%B1%B1%E5%AE%A3%E5%82%B3%E5%9C%96_%E5%AE%98%E7%B6%B2%E6%B4%BB%E5%8B%95%E5%88%97%E8%A1%A8%E9%A0%81%E5%8D%A1%E5%9C%96-1920x1080.jpg",
+     "link": "https://kusuriya.tropicse.com/",
+     "ig": "https://www.instagram.com/p/DfoeiKdvnDs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "huashan-fc24896207b4",
+     "title": "San-X Universe Happiness to You",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-18",
+     "endDate": "2027-04-06",
+     "period": "即日起-4/6",
+     "hours": "11:00-18:00",
+     "price": "免費",
+     "venue": "華山文創園區 中7B館 維修工場",
+     "venueLabel": "華山文創園區 中7B館",
+     "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%8F%AF%E5%B1%B1%E5%BB%A3%E5%AE%A3_1080x1080-09.jpg",
+     "link": "https://www.huashan1914.com/exhibition/San-X Universe Happiness to You",
+     "ig": "https://www.instagram.com/p/Df6LCN6k7EU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "label": "即將開幕",
+   "events": [
+    {
+     "id": "w-5ef07a4442",
+     "title": "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-01-13",
+     "period": "12/31-1/13",
+     "hours": "例假日 11:00-21:30（例假日前一日 11:00-22:00）",
+     "price": "免費",
+     "venue": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "venueLabel": "Q square 京站時尚廣場 1F 經典大道／大門口（臺北市大同區承德路一段1號）",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/my6wia0srt04.jpg",
+     "link": "https://www.qsquare.com.tw/event-detail.php?lv01_type=A05&lv01_id=P261214000386f7",
+     "ig": ""
+    },
+    {
+     "id": "m-mxr5c24p",
+     "title": "小魔女DoReMi  MAHO堂 魔法雜貨店 POP-UP",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-03-15",
+     "period": "12/31-3/15",
+     "hours": "10:00-18:00",
+     "price": "免費",
+     "venue": "松山文創園區北向製菸工廠",
+     "venueLabel": "松山文創園區北向製菸工廠",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5bq6enzue.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DhAci22CLVQ/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "id": "w-ecbe3db2a8",
+     "title": "Ani-One POP 玩轉動漫遊",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2026-12-31",
+     "endDate": "2027-03-16",
+     "period": "12/31-3/16",
+     "hours": "(平日)11:00~19:00 / (例假日) 11:00~20:00",
+     "price": "免費",
+     "venue": "松山文創園區 北向製菸工廠一樓",
+     "venueLabel": "松山文創園區 北向製菸工廠一樓",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/anione-pop-2026.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/anionetw"
+    },
+    {
+     "id": "w-60c27ce749",
+     "title": "NIJISANJI EN「Welcome home, boys!」POP UP STORE in 台北",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2027-01-01",
+     "endDate": "2027-01-10",
+     "period": "1/1-1/10",
+     "hours": "1/1 12:00-19:00；平日 11:00-18:30；假日 10:00-19:00",
+     "price": "免費",
+     "venue": "松山文創園區 藝異空間",
+     "venueLabel": "松山文創園區 藝異空間",
+     "image": "https://image.gamebase.com.tw/gb_img/9/004/524/4524789.jpg?og=y",
+     "link": "https://news.gamebase.com.tw/news/detail/99442268",
+     "ig": ""
+    },
+    {
+     "id": "w-6eaba7ac86",
+     "title": "假面騎士空我 25 週年紀念：超 Kuuga 展",
+     "type": "展覽",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2027-01-12",
+     "endDate": "2027-04-11",
+     "period": "1/12-4/11",
+     "hours": "週日至週四｜11:00 – 21:30（最後入場時間 21:00）",
+     "price": "付費",
+     "venue": "三創生活園區 6F",
+     "venueLabel": "三創生活園區 6F",
+     "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523141.jpg?og=y",
+     "link": "https://www.facebook.com/superhero.taiwan",
+     "ig": ""
+    },
+    {
+     "id": "w-a1a17dd098",
+     "title": "THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行",
+     "type": "快閃店",
+     "tags": [
+      "動漫",
+      "遊戲"
+     ],
+     "startDate": "2027-01-20",
+     "endDate": "2027-01-26",
+     "period": "1/20-1/26",
+     "hours": "",
+     "price": "免費",
+     "venue": "松山文創園區 三號倉庫",
+     "venueLabel": "松山文創園區 三號倉庫",
+     "image": "https://img.4gamers.com.tw/news-image/1a96f45d-4500-45ba-a6bc-9078bca312cd.jpg",
+     "link": "https://www.4gamers.com.tw/news/detail/83522/gakuen-idolmaster-steampunk-merch-preorder-justdan",
+     "ig": ""
+    },
+    {
+     "id": "w-f90113d033",
+     "title": "2027 台北國際電玩展 Taipei Game Show",
+     "type": "市集&活動",
+     "tags": [
+      "遊戲"
+     ],
+     "startDate": "2027-01-21",
+     "endDate": "2027-01-24",
+     "period": "1/21-1/24",
+     "hours": "9:00-17:00",
+     "price": "付費",
+     "venue": "南港展覽館1館",
+     "venueLabel": "南港展覽館1館",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxx3niqpjh41.jpg",
+     "link": "https://tgs.tca.org.tw/index_c.php",
+     "ig": ""
+    },
+    {
+     "id": "w-6d4dd6cedd",
+     "title": "2027台北設計玩創意文具展 × 2027台北國際玩具設計展",
+     "type": "市集&活動",
+     "tags": [
+      "熱門IP",
+      "其他"
+     ],
+     "startDate": "2027-01-22",
+     "endDate": "2027-01-25",
+     "period": "1/22-1/25",
+     "hours": "10:0-18:00",
+     "price": "預約制",
+     "venue": "台北世界貿易中心展覽大樓一館（臺北市信義區信義路五段5號）",
+     "venueLabel": "台北世界貿易中心展覽大樓一館（臺北市信義區信義路五段5號）",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxw0a2jl9343.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DgFAhnCh1pz/"
+    },
+    {
+     "id": "w-0163414a83",
+     "title": "9090 × 吉伊卡哇 POP UP STORE",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-22",
+     "endDate": "2027-01-31",
+     "period": "1/22-1/31",
+     "hours": "依百貨營業時間",
+     "price": "預約制",
+     "venue": "南港LaLaport 6F",
+     "venueLabel": "南港LaLaport 6F",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxoh0h0hn35f.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/Dgpf8XJkVeF/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+     "id": "w-47e6e637ed",
+     "title": "2027 第15屆台北國際動漫節",
+     "type": "市集&活動",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-28",
+     "endDate": "2027-02-01",
+     "period": "1/28-2/1",
+     "hours": "10:00-18:00",
+     "price": "付費",
+     "venue": "台北世貿一館",
+     "venueLabel": "台北世貿一館",
+     "image": "https://www.ccpa.org.tw/kica/images/2026/100.png",
+     "link": "https://www.ccpa.org.tw/tica/data.php?id=429762&tpl=11",
+     "ig": ""
+    },
+    {
+     "id": "songshan-06b4f52ef0d2",
+     "title": "Pikmin Bloom Journey 2027 in 臺北",
+     "type": "市集&活動",
+     "tags": [
+      "熱門IP",
+      "遊戲"
+     ],
+     "startDate": "2027-01-30",
+     "endDate": "2027-01-31",
+     "period": "1/30-1/31",
+     "hours": "09:00-18:00",
+     "price": "付費",
+     "venue": "松山文創園區",
+     "venueLabel": "松山文創園區",
+     "image": "https://www.songshanculturalpark.org/gallery/1797929905_b2781b25a6300f3218bb.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc",
+     "ig": ""
+    }
+   ]
+  }
+ ],
+ "coverImages": [],
+ "coverSlots": 0
+}
