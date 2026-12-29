@@ -3,7 +3,7 @@
  "coverMonth": "2027-01",
  "coverText": "1月",
  "publishDate": "2026-12-30",
- "createdAt": "2026-12-28T10:02:05.248Z",
+ "createdAt": "2026-12-29T08:30:08.630Z",
  "canvaDesign": "DAHdSk9DbOA",
  "template": {
   "cover": {
@@ -44,24 +44,6 @@
      "venueLabel": "西門地下市 6號店",
      "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
      "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
-     "ig": ""
-    },
-    {
-     "id": "w-8778879d28",
-     "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
-     "type": "快閃店",
-     "tags": [
-      "熱門IP"
-     ],
-     "startDate": "2026-12-05",
-     "endDate": "2027-01-10",
-     "period": "即日起-1/10",
-     "hours": "12/5-12/15 平日13:00-22:00、假日11:00-22:00；12/16起 平日11:00-22:00、假日10:30-22:00",
-     "price": "免費",
-     "venue": "大巨蛋秀泰影城 2F",
-     "venueLabel": "大巨蛋秀泰影城 2F",
-     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0hxacsuys.jpg",
-     "link": "https://zeekmagazine.com/archives/269076",
      "ig": ""
     },
     {
@@ -315,6 +297,24 @@
      "venueLabel": "華山文創園區 西4館",
      "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
      "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+     "ig": ""
+    },
+    {
+     "id": "songshan-d1d8f5551e63",
+     "title": "布丁狗 30 周年快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+     "price": "免費",
+     "venue": "松山文創園區 南向製菸工廠西側",
+     "venueLabel": "松山文創園區 南向製菸工廠西側",
+     "image": "https://www.songshanculturalpark.org/gallery/1798426740_2a7c5e8dbd393aa827de.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
      "ig": ""
     },
     {
@@ -499,7 +499,7 @@
      "price": "免費",
      "venue": "松山文創園區北向製菸工廠",
      "venueLabel": "松山文創園區北向製菸工廠",
-     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5bq6enzue.jpg",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/my8a8fzcoofo.jpg",
      "link": "",
      "ig": "https://www.instagram.com/p/DhAci22CLVQ/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
     },
@@ -556,6 +556,24 @@
      "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523141.jpg?og=y",
      "link": "https://www.facebook.com/superhero.taiwan",
      "ig": ""
+    },
+    {
+     "id": "w-47021849e9",
+     "title": "超好吃!!Chiikawa壽司 POP UP STORE",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-15",
+     "endDate": "2027-02-14",
+     "period": "1/15-2/14",
+     "hours": "11:00-21:00（2/5公休）",
+     "price": "免費",
+     "venue": "華山文創園區 中2館",
+     "venueLabel": "華山文創園區 中2館",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/chiikawa-sushi-huashan.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DhfZhvMD68A/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
     },
     {
      "id": "w-a1a17dd098",
@@ -679,7 +697,7 @@
    "type": "itinerary",
    "eventIds": [
     "w-3f7766c525",
-    "w-8778879d28"
+    "w-fc09089361"
    ],
    "orientation": "原本2格",
    "template": {
@@ -690,8 +708,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "w-fc09089361",
-    "huashan-eb26ed297f34"
+    "huashan-eb26ed297f34",
+    "m-mxof9zn3"
    ],
    "orientation": "原本2格",
    "template": {
@@ -702,8 +720,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "m-mxof9zn3",
-    "w-49ac64263a"
+    "w-49ac64263a",
+    "m-mxoi07qz"
    ],
    "orientation": "原本2格",
    "template": {
@@ -714,8 +732,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "m-mxoi07qz",
-    "w-3f6443f471"
+    "w-3f6443f471",
+    "w-343104b222"
    ],
    "orientation": "原本2格",
    "template": {
@@ -726,8 +744,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "w-343104b222",
-    "cksmh-4c2b9b886464"
+    "cksmh-4c2b9b886464",
+    "huashan-74fc4baa336f"
    ],
    "orientation": "原本2格",
    "template": {
@@ -738,8 +756,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "huashan-74fc4baa336f",
-    "huashan-74302300da1a"
+    "huashan-74302300da1a",
+    "huashan-e1d3325d1b5a"
    ],
    "orientation": "原本2格",
    "template": {
@@ -750,8 +768,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "huashan-e1d3325d1b5a",
-    "huashan-db2d3b960e08"
+    "huashan-db2d3b960e08",
+    "songshan-276eefc51446"
    ],
    "orientation": "原本2格",
    "template": {
@@ -762,8 +780,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "songshan-276eefc51446",
-    "huashan-91f488daad11"
+    "huashan-91f488daad11",
+    "songshan-d1d8f5551e63"
    ],
    "orientation": "原本2格",
    "template": {
@@ -847,7 +865,7 @@
    "type": "itinerary",
    "eventIds": [
     "w-6eaba7ac86",
-    "w-a1a17dd098"
+    "w-47021849e9"
    ],
    "orientation": "原本2格",
    "template": {
@@ -858,8 +876,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "w-f90113d033",
-    "w-6d4dd6cedd"
+    "w-a1a17dd098",
+    "w-f90113d033"
    ],
    "orientation": "原本2格",
    "template": {
@@ -870,8 +888,8 @@
   {
    "type": "itinerary",
    "eventIds": [
-    "w-0163414a83",
-    "w-47e6e637ed"
+    "w-6d4dd6cedd",
+    "w-0163414a83"
    ],
    "orientation": "原本2格",
    "template": {
@@ -882,6 +900,7 @@
   {
    "type": "itinerary",
    "eventIds": [
+    "w-47e6e637ed",
     "songshan-06b4f52ef0d2"
    ],
    "orientation": "原本2格",
@@ -912,24 +931,6 @@
      "venueLabel": "西門地下市 6號店",
      "image": "https://nxsnjqfqtwiaoedulnpr.supabase.co/storage/v1/object/public/partner-media/69afbb02de5061b2c1ba922b4557f68c40879003786639a75e815770c506abd8.webp",
      "link": "https://anihk.com/news/chainsaw-man-reze-taipei-ximen-plaza-popup",
-     "ig": ""
-    },
-    {
-     "id": "w-8778879d28",
-     "title": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
-     "type": "快閃店",
-     "tags": [
-      "熱門IP"
-     ],
-     "startDate": "2026-12-05",
-     "endDate": "2027-01-10",
-     "period": "即日起-1/10",
-     "hours": "12/5-12/15 平日13:00-22:00、假日11:00-22:00；12/16起 平日11:00-22:00、假日10:30-22:00",
-     "price": "免費",
-     "venue": "大巨蛋秀泰影城 2F",
-     "venueLabel": "大巨蛋秀泰影城 2F",
-     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr0hxacsuys.jpg",
-     "link": "https://zeekmagazine.com/archives/269076",
      "ig": ""
     },
     {
@@ -1183,6 +1184,24 @@
      "venueLabel": "華山文創園區 西4館",
      "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%B8%BB%E8%A6%96%E8%A6%BA2-01.jpg",
      "link": "https://www.huashan1914.com/exhibition/三麗鷗閨蜜好時光快閃店",
+     "ig": ""
+    },
+    {
+     "id": "songshan-d1d8f5551e63",
+     "title": "布丁狗 30 周年快閃店",
+     "type": "快閃店",
+     "tags": [
+      "熱門IP"
+     ],
+     "startDate": "2026-12-30",
+     "endDate": "2027-03-01",
+     "period": "即日起-3/1",
+     "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+     "price": "免費",
+     "venue": "松山文創園區 南向製菸工廠西側",
+     "venueLabel": "松山文創園區 南向製菸工廠西側",
+     "image": "https://www.songshanculturalpark.org/gallery/1798426740_2a7c5e8dbd393aa827de.jpg",
+     "link": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
      "ig": ""
     },
     {
@@ -1368,7 +1387,7 @@
      "price": "免費",
      "venue": "松山文創園區北向製菸工廠",
      "venueLabel": "松山文創園區北向製菸工廠",
-     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/mxr5bq6enzue.jpg",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/my8a8fzcoofo.jpg",
      "link": "",
      "ig": "https://www.instagram.com/p/DhAci22CLVQ/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
     },
@@ -1425,6 +1444,24 @@
      "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523141.jpg?og=y",
      "link": "https://www.facebook.com/superhero.taiwan",
      "ig": ""
+    },
+    {
+     "id": "w-47021849e9",
+     "title": "超好吃!!Chiikawa壽司 POP UP STORE",
+     "type": "快閃店",
+     "tags": [
+      "動漫"
+     ],
+     "startDate": "2027-01-15",
+     "endDate": "2027-02-14",
+     "period": "1/15-2/14",
+     "hours": "11:00-21:00（2/5公休）",
+     "price": "免費",
+     "venue": "華山文創園區 中2館",
+     "venueLabel": "華山文創園區 中2館",
+     "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/chiikawa-sushi-huashan.jpg",
+     "link": "",
+     "ig": "https://www.instagram.com/p/DhfZhvMD68A/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
     },
     {
      "id": "w-a1a17dd098",
