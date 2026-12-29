@@ -1,0 +1,701 @@
+{
+ "items": [
+  {
+   "id": "hf54a555f97",
+   "savedAt": "2026-12-29T08:30:10.000Z",
+   "kind": "monthly",
+   "ws": "",
+   "we": "",
+   "mode": "open",
+   "title": "",
+   "pub": "2026-12-30",
+   "month": "2027-01",
+   "stops": [],
+   "mpicked": [
+    "w-3f7766c525",
+    "w-fc09089361",
+    "huashan-eb26ed297f34",
+    "m-mxof9zn3",
+    "w-49ac64263a",
+    "m-mxoi07qz",
+    "w-3f6443f471",
+    "w-343104b222",
+    "cksmh-4c2b9b886464",
+    "huashan-74fc4baa336f",
+    "huashan-74302300da1a",
+    "huashan-e1d3325d1b5a",
+    "huashan-db2d3b960e08",
+    "songshan-276eefc51446",
+    "huashan-91f488daad11",
+    "songshan-d1d8f5551e63",
+    "songshan-ba29b228113e",
+    "w-ade2753c82",
+    "huashan-c692d07cb91e",
+    "huashan-eeac731033f7",
+    "huashan-280eee820f8c",
+    "huashan-c45ad8fbffae",
+    "huashan-dd0edd7b71bb",
+    "huashan-fc24896207b4",
+    "w-5ef07a4442",
+    "m-mxr5c24p",
+    "w-ecbe3db2a8",
+    "w-60c27ce749",
+    "w-6eaba7ac86",
+    "w-47021849e9",
+    "w-a1a17dd098",
+    "w-f90113d033",
+    "w-6d4dd6cedd",
+    "w-0163414a83",
+    "w-47e6e637ed",
+    "songshan-06b4f52ef0d2"
+   ],
+   "coverSel": [],
+   "caption": "",
+   "summary": {
+    "label": "1月雙北",
+    "count": 36,
+    "stops": [],
+    "events": [
+     "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+     "《甄嬛傳》快閃店：熹妃回宮",
+     "「Chiikawa Clinic」華山快閃店",
+     "路遙圓創 期間限定快閃店",
+     "《Where's Wally？威利在哪裡？》臺北跨年獨家快閃店",
+     "《死亡筆記本》快閃活動",
+     "「宅一番」動漫快閃店",
+     "ufotableWEBSHOP POP-UP 展 2026",
+     "「有這樣的宿舍，你幾點回家？」新宿舍運動展",
+     "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "《與幾米頭碰頭》全境式沉浸互動展",
+     "GOOD OLD DAYS 生活選物 聯名好物 快閃",
+     "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+     "《進擊的巨人 The Final Season》快閃店",
+     "三麗鷗閨蜜好時光快閃店",
+     "布丁狗 30 周年快閃店",
+     "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "《宅一番》動漫主場 快閃店",
+     "史努比的英倫漫時光快閃店",
+     "死亡筆記本【正義的對決】沉浸體驗展",
+     "真珠美人魚 POP-UP SHOP",
+     "膽大黨 Animation Works展",
+     "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "San-X Universe Happiness to You",
+     "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+     "小魔女DoReMi  MAHO堂 魔法雜貨店 POP-UP",
+     "Ani-One POP 玩轉動漫遊",
+     "NIJISANJI EN「Welcome home, boys!」POP UP STORE in 台北",
+     "假面騎士空我 25 週年紀念：超 Kuuga 展",
+     "超好吃!!Chiikawa壽司 POP UP STORE",
+     "THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行",
+     "2027 台北國際電玩展 Taipei Game Show",
+     "2027台北設計玩創意文具展 × 2027台北國際玩具設計展",
+     "9090 × 吉伊卡哇 POP UP STORE",
+     "2027 第15屆台北國際動漫節",
+     "Pikmin Bloom Journey 2027 in 臺北"
+    ]
+   }
+  },
+  {
+   "id": "hd75a5c4938",
+   "savedAt": "2026-12-27T07:24:26.000Z",
+   "kind": "weekend",
+   "ws": "2026-12-30",
+   "we": "2027-01-03",
+   "mode": "open",
+   "title": "跨年週",
+   "pub": "2026-12-27",
+   "month": "",
+   "stops": [
+    {
+     "place": "台北市政府前市民廣場",
+     "label": "台北市政府前市民廣場",
+     "time": "",
+     "picked": [
+      "w-14c43e3fcc"
+     ],
+     "order": [
+      "w-14c43e3fcc"
+     ]
+    },
+    {
+     "place": "淡水、八里兩岸",
+     "label": "淡水、八里兩岸",
+     "time": "",
+     "picked": [
+      "w-29a7d83366"
+     ],
+     "order": [
+      "w-29a7d83366"
+     ]
+    },
+    {
+     "place": "中山北車一帶",
+     "label": "中山北車一帶",
+     "time": "",
+     "picked": [
+      "w-355922910e",
+      "w-5ef07a4442"
+     ],
+     "order": [
+      "w-355922910e",
+      "w-5ef07a4442"
+     ]
+    },
+    {
+     "place": "東區",
+     "label": "東區",
+     "time": "",
+     "picked": [
+      "m-mxyoyj7c"
+     ],
+     "order": [
+      "m-mxyoyj7c"
+     ]
+    },
+    {
+     "place": "信義區",
+     "label": "信義區",
+     "time": "",
+     "picked": [
+      "w-49ac64263a"
+     ],
+     "order": [
+      "w-49ac64263a"
+     ]
+    },
+    {
+     "place": "松山文創園區",
+     "label": "松山文創園區",
+     "time": "",
+     "picked": [
+      "songshan-ba29b228113e",
+      "songshan-276eefc51446",
+      "m-mxr5c24p"
+     ],
+     "order": [
+      "songshan-ba29b228113e",
+      "songshan-276eefc51446",
+      "m-mxr5c24p"
+     ]
+    }
+   ],
+   "mpicked": [],
+   "coverSel": [
+    "w-14c43e3fcc",
+    "w-5ef07a4442",
+    "w-49ac64263a",
+    "songshan-ba29b228113e",
+    "songshan-276eefc51446",
+    "m-mxr5c24p"
+   ],
+   "caption": "",
+   "summary": {
+    "label": "跨年週",
+    "count": 9,
+    "stops": [
+     "台北市政府前市民廣場",
+     "淡水、八里兩岸",
+     "中山北車一帶",
+     "東區",
+     "信義區",
+     "松山文創園區"
+    ],
+    "events": [
+     "臺北最High新年城－2027跨年晚會",
+     "2027閃耀新北1314跨河煙火",
+     "16號市集「走歐！過聖誕」",
+     "《Sanmin》小黃雞錢湯開業啦！（京站快閃）",
+     "BEATASANA 聖誕 Techno Yoga",
+     "《Where's Wally？威利在哪裡？》臺北跨年獨家快閃店",
+     "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "《進擊的巨人 The Final Season》快閃店",
+     "小魔女DoReMi  MAHO堂 魔法雜貨店 POP-UP"
+    ]
+   }
+  },
+  {
+   "id": "hb3d6d5325e",
+   "savedAt": "2026-12-23T09:47:53.000Z",
+   "kind": "weekend",
+   "ws": "2026-12-23",
+   "we": "2026-12-27",
+   "mode": "open",
+   "title": "12/25-12/27",
+   "pub": "2026-12-23",
+   "month": "",
+   "stops": [
+    {
+     "place": "華山1914文創園區",
+     "label": "華山文創園區",
+     "time": "",
+     "picked": [
+      "huashan-1d2a076f3724",
+      "huashan-1c4151e28b1d",
+      "huashan-74302300da1a",
+      "huashan-c45ad8fbffae",
+      "huashan-a341af2c67d2"
+     ],
+     "order": [
+      "huashan-1d2a076f3724",
+      "huashan-1c4151e28b1d",
+      "huashan-74302300da1a",
+      "huashan-c45ad8fbffae",
+      "huashan-a341af2c67d2"
+     ]
+    },
+    {
+     "place": "中山北車一帶",
+     "label": "中山北車一帶",
+     "time": "",
+     "picked": [
+      "w-355922910e",
+      "w-96b6220b5f"
+     ],
+     "order": [
+      "w-355922910e",
+      "w-96b6220b5f"
+     ]
+    },
+    {
+     "place": "板橋府中一帶",
+     "label": "板橋府中一帶",
+     "time": "",
+     "picked": [
+      "w-2cac6eff41",
+      "w-f25a03009c"
+     ],
+     "order": [
+      "w-2cac6eff41",
+      "w-f25a03009c"
+     ]
+    },
+    {
+     "place": "松山文創園區",
+     "label": "松山文創園區",
+     "time": "",
+     "picked": [
+      "songshan-ba29b228113e",
+      "songshan-3ceb4070bdbc"
+     ],
+     "order": [
+      "songshan-ba29b228113e",
+      "songshan-3ceb4070bdbc"
+     ]
+    },
+    {
+     "place": "西門",
+     "label": "西門",
+     "time": "",
+     "picked": [
+      "w-3f7766c525",
+      "w-e2d7a2849d",
+      "m-mxoi07qz"
+     ],
+     "order": [
+      "w-3f7766c525",
+      "w-e2d7a2849d",
+      "m-mxoi07qz"
+     ]
+    },
+    {
+     "place": "大安",
+     "label": "大安",
+     "time": "",
+     "picked": [
+      "w-57086f5656"
+     ],
+     "order": [
+      "w-57086f5656"
+     ]
+    },
+    {
+     "place": "五股環保藝術公園",
+     "label": "五股環保藝術公園",
+     "time": "",
+     "picked": [
+      "w-80270898ae"
+     ],
+     "order": [
+      "w-80270898ae"
+     ]
+    },
+    {
+     "place": "東區",
+     "label": "東區",
+     "time": "",
+     "picked": [
+      "w-181c9e888c"
+     ],
+     "order": [
+      "w-181c9e888c"
+     ]
+    },
+    {
+     "place": "圓山花博",
+     "label": "圓山花博",
+     "time": "",
+     "picked": [
+      "w-7c29d872bf"
+     ],
+     "order": [
+      "w-7c29d872bf"
+     ]
+    },
+    {
+     "place": "臺北自來水園區",
+     "label": "臺北自來水園區",
+     "time": "",
+     "picked": [
+      "w-63a9b5d129"
+     ],
+     "order": [
+      "w-63a9b5d129"
+     ]
+    }
+   ],
+   "mpicked": [],
+   "coverSel": [
+    "huashan-1d2a076f3724",
+    "huashan-1c4151e28b1d",
+    "huashan-74302300da1a",
+    "huashan-c45ad8fbffae",
+    "huashan-a341af2c67d2",
+    "w-355922910e",
+    "w-96b6220b5f",
+    "w-2cac6eff41",
+    "w-f25a03009c",
+    "songshan-ba29b228113e",
+    "songshan-3ceb4070bdbc",
+    "w-3f7766c525"
+   ],
+   "caption": "",
+   "summary": {
+    "label": "12/25-12/27",
+    "count": 19,
+    "stops": [
+     "華山文創園區",
+     "中山北車一帶",
+     "板橋府中一帶",
+     "松山文創園區",
+     "西門",
+     "大安",
+     "五股環保藝術公園",
+     "東區",
+     "圓山花博",
+     "臺北自來水園區"
+    ],
+    "events": [
+     "2026華山聖誕村 好事在發聲：聖誕夜街頭演出",
+     "2026愛手創聖誕市集-冬日森之集",
+     "《與幾米頭碰頭》全境式沉浸互動展",
+     "膽大黨 Animation Works展",
+     "貓樂園市集 | 2026第三屆冬日祈福市集",
+     "16號市集「走歐！過聖誕」",
+     "台北車站「星願奇蹟之森」限時耶誕市集",
+     "2026新北歡樂耶誕城",
+     "RE:START 新板誠品耶誕市集",
+     "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+     "散步遊者市集 冬青日隅・聖誕小市",
+     "劇場版《鏈鋸人 蕾潔篇》PLAZA",
+     "攤玩聖誕市集（聖誕連假）",
+     "《死亡筆記本》快閃活動",
+     "2026臺北耶誕愛無限",
+     "2026 五股夏綠地耶誕嘉年華",
+     "混市集 聖誕週末",
+     "好享聖誕夜未眠市集",
+     "2026公館聖誕季「誕願與你 奇遇水博」"
+    ]
+   }
+  },
+  {
+   "id": "hd2161e6e59",
+   "savedAt": "2026-12-16T10:37:02.000Z",
+   "kind": "weekend",
+   "ws": "2026-12-16",
+   "we": "2026-12-20",
+   "mode": "open",
+   "title": "12/18-12/20",
+   "pub": "2026-12-16",
+   "month": "",
+   "stops": [
+    {
+     "place": "華山1914文創園區",
+     "label": "華山文創園區",
+     "time": "",
+     "picked": [
+      "huashan-91f488daad11",
+      "huashan-74fc4baa336f",
+      "huashan-fc24896207b4",
+      "huashan-eb26ed297f34",
+      "huashan-c692d07cb91e",
+      "huashan-280eee820f8c",
+      "huashan-44204796b4c1",
+      "huashan-1115a873666f",
+      "huashan-fff3528d9b81",
+      "huashan-eeac731033f7",
+      "huashan-dd0edd7b71bb",
+      "w-ade2753c82"
+     ],
+     "order": [
+      "huashan-91f488daad11",
+      "huashan-74fc4baa336f",
+      "huashan-fc24896207b4",
+      "huashan-eb26ed297f34",
+      "huashan-c692d07cb91e",
+      "huashan-280eee820f8c",
+      "huashan-44204796b4c1",
+      "huashan-1115a873666f",
+      "huashan-fff3528d9b81",
+      "huashan-eeac731033f7",
+      "huashan-dd0edd7b71bb",
+      "w-ade2753c82"
+     ]
+    },
+    {
+     "place": "松山文創園區",
+     "label": "松山文創園區",
+     "time": "",
+     "picked": [
+      "w-c113c9cfef"
+     ],
+     "order": [
+      "w-c113c9cfef"
+     ]
+    },
+    {
+     "place": "台北世貿",
+     "label": "台北世貿",
+     "time": "",
+     "picked": [
+      "twtc-e1ca111e2b39"
+     ],
+     "order": [
+      "twtc-e1ca111e2b39"
+     ]
+    },
+    {
+     "place": "西門町",
+     "label": "西門",
+     "time": "",
+     "picked": [
+      "w-bed6ff1784",
+      "m-mxoi07qz"
+     ],
+     "order": [
+      "w-bed6ff1784",
+      "m-mxoi07qz"
+     ]
+    },
+    {
+     "place": "南港 LaLaport",
+     "label": "南港 LaLaport",
+     "time": "",
+     "picked": [
+      "m-mxof9zn3"
+     ],
+     "order": [
+      "m-mxof9zn3"
+     ]
+    },
+    {
+     "place": "新光三越 A8",
+     "label": "新光三越 A8",
+     "time": "",
+     "picked": [
+      "w-fc09089361"
+     ],
+     "order": [
+      "w-fc09089361"
+     ]
+    },
+    {
+     "place": "買動漫台北旗艦店",
+     "label": "買動漫台北旗艦店",
+     "time": "",
+     "picked": [
+      "w-ffa049c383"
+     ],
+     "order": [
+      "w-ffa049c383"
+     ]
+    },
+    {
+     "place": "美麗華",
+     "label": "美麗華",
+     "time": "",
+     "picked": [
+      "w-f69aa61b90"
+     ],
+     "order": [
+      "w-f69aa61b90"
+     ]
+    },
+    {
+     "place": "圓山花博",
+     "label": "圓山花博",
+     "time": "",
+     "picked": [
+      "w-c641cb3e82"
+     ],
+     "order": [
+      "w-c641cb3e82"
+     ]
+    },
+    {
+     "place": "臺北流行音樂中心",
+     "label": "臺北流行音樂中心",
+     "time": "",
+     "picked": [
+      "w-316aef61c3"
+     ],
+     "order": [
+      "w-316aef61c3"
+     ]
+    }
+   ],
+   "mpicked": [],
+   "coverSel": [
+    "huashan-91f488daad11",
+    "huashan-74fc4baa336f",
+    "huashan-fc24896207b4",
+    "huashan-eb26ed297f34",
+    "huashan-c692d07cb91e",
+    "huashan-280eee820f8c",
+    "huashan-eeac731033f7",
+    "twtc-e1ca111e2b39",
+    "w-fc09089361",
+    "w-ffa049c383",
+    "huashan-fff3528d9b81",
+    "huashan-dd0edd7b71bb"
+   ],
+   "caption": "",
+   "summary": {
+    "label": "12/18-12/20",
+    "count": 22,
+    "stops": [
+     "華山文創園區",
+     "松山文創園區",
+     "台北世貿",
+     "西門",
+     "南港 LaLaport",
+     "新光三越 A8",
+     "買動漫台北旗艦店",
+     "美麗華",
+     "圓山花博",
+     "臺北流行音樂中心"
+    ],
+    "events": [
+     "三麗鷗閨蜜好時光快閃店",
+     "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "San-X Universe Happiness to You",
+     "「Chiikawa Clinic」華山快閃店",
+     "史努比的英倫漫時光快閃店",
+     "真珠美人魚 POP-UP SHOP",
+     "Jo Malone London Gift man 聖誕快閃",
+     "LINE Rangers 銀河特派任務－多慧應援作戰",
+     "散步遊者市集 新歲與歡慶",
+     "死亡筆記本【正義的對決】沉浸體驗展",
+     "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "《宅一番》動漫主場 快閃店",
+     "好日市集「聖誕節的形狀」",
+     "2026萬代卡牌嘉年華",
+     "攤玩聖誕市集",
+     "《死亡筆記本》快閃活動",
+     "路遙圓創 期間限定快閃店",
+     "《甄嬛傳》快閃店：熹妃回宮",
+     "《棕色塵埃2》3.5週年冬季快閃店",
+     "斜槓職人市集：聖誕童話·冬日好時光",
+     "台北風情聖誕嘉年華 飛行船市集",
+     "2026 北流耶誕小鎮"
+    ]
+   }
+  },
+  {
+   "id": "hea843574f0",
+   "savedAt": "2026-12-15T09:29:56.000Z",
+   "kind": "weekend",
+   "ws": "2026-12-15",
+   "we": "2026-12-20",
+   "mode": "open",
+   "title": "",
+   "pub": "",
+   "month": "",
+   "stops": [
+    {
+     "place": "華山1914文創園區",
+     "label": "華山1914文創園區",
+     "time": "",
+     "picked": [
+      "huashan-91f488daad11",
+      "huashan-74fc4baa336f",
+      "huashan-fc24896207b4",
+      "huashan-eb26ed297f34",
+      "huashan-c692d07cb91e",
+      "huashan-280eee820f8c",
+      "huashan-eeac731033f7",
+      "huashan-dd0edd7b71bb",
+      "w-ade2753c82"
+     ],
+     "order": [
+      "huashan-91f488daad11",
+      "huashan-74fc4baa336f",
+      "huashan-fc24896207b4",
+      "huashan-eb26ed297f34",
+      "huashan-c692d07cb91e",
+      "huashan-280eee820f8c",
+      "huashan-eeac731033f7",
+      "huashan-dd0edd7b71bb",
+      "w-ade2753c82"
+     ]
+    },
+    {
+     "place": "西門町",
+     "label": "西門町",
+     "time": "",
+     "picked": [
+      "m-mxoi07qz"
+     ],
+     "order": [
+      "m-mxoi07qz"
+     ]
+    },
+    {
+     "place": "新光三越 A8",
+     "label": "新光三越 A8",
+     "time": "",
+     "picked": [
+      "w-fc09089361"
+     ],
+     "order": [
+      "w-fc09089361"
+     ]
+    }
+   ],
+   "mpicked": [],
+   "coverSel": [],
+   "caption": "",
+   "summary": {
+    "label": "",
+    "count": 11,
+    "stops": [
+     "華山1914文創園區",
+     "西門町",
+     "新光三越 A8"
+    ],
+    "events": [
+     "三麗鷗閨蜜好時光快閃店",
+     "早午餐兄弟BRUNCH CAFÉ 放空所",
+     "San-X Universe Happiness to You",
+     "「Chiikawa Clinic」華山快閃店",
+     "史努比的英倫漫時光快閃店",
+     "真珠美人魚 POP-UP SHOP",
+     "死亡筆記本【正義的對決】沉浸體驗展",
+     "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+     "《宅一番》動漫主場 快閃店",
+     "《死亡筆記本》快閃活動",
+     "《甄嬛傳》快閃店：熹妃回宮"
+    ]
+   }
+  }
+ ]
+}

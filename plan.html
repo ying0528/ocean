@@ -76,6 +76,17 @@
   .grp h3 small{color:var(--muted);font-weight:400}
   .grp h3 .ghost{margin-left:auto;font-size:12.5px;padding:4px 10px}
   .kind{display:flex;gap:8px;align-items:center;margin:0 0 10px}
+  .hist summary{cursor:pointer;font-weight:700;font-size:16px;color:var(--navy)}
+  .hist summary small{color:var(--muted);font-weight:400;font-size:13px}
+  .hlist{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .hitem{display:block;width:100%;text-align:left;font:inherit;background:#fbfbfd;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;color:inherit;white-space:normal;overflow-wrap:anywhere}
+  .hitem:hover{border-color:var(--navy);background:#eef3fb}
+  .hitem .hh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-weight:700}
+  .hitem .hk{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;color:#fff;background:var(--navy)}
+  .hitem .hk.hmo{background:var(--t-pop)}
+  .hitem .ht{margin-left:auto;color:var(--muted);font-size:12.5px;font-weight:400}
+  .hitem .hm{color:var(--muted);font-size:12.5px;margin-top:3px}
+  .hitem .hs{font-size:13px;margin-top:4px;line-height:1.5}
   .kind select{font:inherit;font-weight:700;border:1.5px solid var(--navy);border-radius:10px;padding:6px 10px;color:var(--navy);background:#fff}
   textarea{width:100%;font:13px/1.5 ui-monospace,Menlo,monospace;border:1.5px solid var(--line);border-radius:10px;padding:8px}
 </style>
@@ -87,6 +98,11 @@
 </div></header>
 
 <div class="wrap">
+  <section class="step hist">
+    <details id="histBox"><summary>🕘 歷史紀錄 <small>最近 10 筆儲存／複製過的行程，按一下就會匯入</small></summary>
+      <div class="hlist" id="hlist"><div class="empty">還沒有紀錄。按「儲存行程」或「只複製指令」後會記在這裡。</div></div>
+    </details>
+  </section>
   <section class="step">
     <h2><span class="wk">1. 行程日期 <small>例：12/10–12/15</small></span><span class="mo">1. 篩選 <small>進行中／即將開始以「發布時間」分界</small></span></h2>
     <div class="row">
@@ -481,6 +497,7 @@ async function save(){
     const r=await fetch(`${API}/contents/${path}`,{method:"PUT",headers:{...hdr(),"Content-Type":"application/json"},
       body:JSON.stringify({message:plan.kind==="monthly"?`每月活動 ${plan.coverMonth}`:`週末行程 ${plan.weekStart}～${plan.weekEnd}`,content:b64(JSON.stringify(plan,null,1)),branch:BRANCH,...(sha?{sha}:{})})});
     if(!r.ok)throw new Error(r.status);
+    recordHistory();
     await navigator.clipboard.writeText(instruction(path)).catch(()=>{});
     toast("已儲存！指令已複製，貼給 Claude 就會開始做 Canva");
   }catch(e){toast("儲存失敗（"+e.message+"），請確認金鑰權限");}
@@ -488,7 +505,72 @@ async function save(){
 }
 async function copyOnly(){
   const txt=instruction("")+"\n\n"+JSON.stringify(buildPlan(),null,1);
+  recordHistory();
   try{await navigator.clipboard.writeText(txt);toast("已複製，貼給 Claude 即可")}catch(e){toast("複製失敗")}
+}
+
+// ===== 歷史紀錄：每次儲存／複製指令都記一筆（手機電腦共用 plans/history.json，沒登入時先記在這台裝置）=====
+const HIST_PATH="plans/history.json", HIST_MAX=10;
+let HIST=[];
+function histLocal(){try{return JSON.parse(store.get("plan_history")||"[]")}catch(e){return []}}
+function histMerge(a,b){const m=new Map();for(const h of [...a,...b])if(h&&h.id&&!m.has(h.id))m.set(h.id,h);
+  return [...m.values()].sort((x,y)=>(y.savedAt||"").localeCompare(x.savedAt||"")).slice(0,HIST_MAX)}
+function snapshot(){
+  const plan=buildPlan(), evs=plan.stops.flatMap(s=>s.events);
+  return {id:"h"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),savedAt:new Date().toISOString(),kind,
+    ws:$("#ws").value,we:$("#we").value,mode,title:$("#title").value,pub:$("#pub").value,month:$("#month").value,
+    stops:stops.map(s=>({place:s.place,label:s.label,time:s.time||"",picked:[...s.picked],order:s.order||[]})),
+    mpicked:[...mpicked],coverSel:[...coverSel],caption:capEdited?$("#caption").value:"",
+    summary:{label:kind==="monthly"?(plan.coverText||"")+"雙北":(plan.coverDate||""),count:evs.length,
+      stops:plan.stops.map(s=>s.label||s.place),events:evs.map(e=>e.title)}};
+}
+function sameSel(a,b){const k=h=>JSON.stringify([h.kind,h.ws,h.we,h.mode,h.title,h.pub,h.month,h.stops,h.mpicked,h.coverSel,h.caption]);return k(a)===k(b)}
+async function recordHistory(){
+  const h=snapshot();
+  const base=histMerge(HIST,histLocal());
+  if(base[0]&&sameSel(base[0],h)){base[0]={...h,id:base[0].id};HIST=histMerge([base[0]],base.slice(1))}else HIST=histMerge([h],base);
+  store.set("plan_history",JSON.stringify(HIST));renderHistory();
+  if(!token())return;
+  try{
+    let sha,remote=[];const g=await fetch(`${API}/contents/${HIST_PATH}?ref=${BRANCH}`,{headers:hdr(),cache:"no-store"});
+    if(g.ok){const j=await g.json();sha=j.sha;try{remote=JSON.parse(unb64(j.content)).items||[]}catch(e){}}
+    HIST=histMerge(HIST,remote);store.set("plan_history",JSON.stringify(HIST));renderHistory();
+    await fetch(`${API}/contents/${HIST_PATH}`,{method:"PUT",headers:{...hdr(),"Content-Type":"application/json"},
+      body:JSON.stringify({message:"貼文編輯歷史紀錄",content:b64(JSON.stringify({items:HIST},null,1)),branch:BRANCH,...(sha?{sha}:{})})});
+  }catch(e){}
+}
+async function loadHistory(){
+  const r=await fetchJSON(HIST_PATH).catch(()=>null);
+  HIST=histMerge((r&&r.items)||[],histLocal());renderHistory();
+}
+function fmtTime(s){const t=new Date(s);if(isNaN(t))return "";return `${t.getMonth()+1}/${t.getDate()} ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")}`}
+function renderHistory(){
+  const box=$("#hlist");if(!box)return;
+  if(!HIST.length){box.innerHTML=`<div class="empty">還沒有紀錄。按「儲存行程」或「只複製指令」後會記在這裡。</div>`;return}
+  box.innerHTML=HIST.map(h=>{const M=h.kind==="monthly",S=h.summary||{};
+    const range=M?`封面月份 ${esc((h.month||"").replace("-"," 年 "))} 月`:`${esc(h.ws||"?")} ～ ${esc(h.we||"?")}（${h.mode==="only"?"只看本週末":"這段期間有開的"}）`;
+    const ev=(S.events||[]),evTxt=ev.slice(0,6).map(esc).join("、")+(ev.length>6?` …等 ${ev.length} 個`:"");
+    return `<button class="hitem" data-hist="${esc(h.id)}">
+      <div class="hh"><span class="hk ${M?"hmo":""}">${M?"每月活動":"週末活動"}</span>${esc(S.label||"")}<span class="ht">${esc(fmtTime(h.savedAt))} 儲存</span></div>
+      <div class="hm">${range}｜發布 ${esc(h.pub||"?")}｜${S.count||0} 個活動${!M&&(S.stops||[]).length?`｜行程：${(S.stops||[]).map(esc).join(" → ")}`:""}</div>
+      <div class="hs">${evTxt||"（沒有活動）"}</div></button>`}).join("");
+}
+function applyHistory(h){
+  kind=h.kind==="monthly"?"monthly":"weekend";$("#kind").value=kind;document.body.classList.toggle("monthly",kind==="monthly");
+  $("#ws").value=h.ws||"";$("#we").value=h.we||"";$("#title").value=h.title||"";titleEdited=!!h.title;$("#pub").value=h.pub||"";
+  if(h.month){if(![...$("#month").options].some(o=>o.value===h.month)){const o=document.createElement("option");o.value=h.month;o.textContent=`${h.month.slice(0,4)} 年 ${+h.month.slice(5)} 月`;$("#month").prepend(o)}$("#month").value=h.month}
+  mode=h.mode==="only"?"only":"open";[...$("#mode").children].forEach(b=>b.classList.toggle("on",b.dataset.m===mode));
+  // 篩選清空，避免勾過的活動被類型／搜尋擋掉
+  ftype="";ftag="";$("#q").value="";
+  [...$("#types").children].forEach(b=>b.classList.toggle("on",b.dataset.t===""));[...$("#tagsSeg").children].forEach(b=>b.classList.toggle("on",b.dataset.g===""));
+  stops=(h.stops||[]).map(s=>({place:s.place,label:s.label,time:s.time||"",picked:new Set(s.picked||[]),order:s.order||[]}));
+  mpicked=new Set(h.mpicked||[]);coverSel=[...(h.coverSel||[])];
+  capEdited=!!h.caption;if(capEdited)$("#caption").value=h.caption;
+  hint();renderAll();
+  const have=new Set(EVENTS.map(e=>e.id)),ids=kind==="monthly"?[...mpicked]:stops.flatMap(s=>[...s.picked]);
+  const gone=ids.filter(id=>!have.has(id)).length;
+  toast(gone?`已匯入（有 ${gone} 個活動已下架或不在清單，已略過）`:"已匯入這筆紀錄");
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
 // 預設日期：今天起到這個週日（週六日當天開啟就是本週末）
@@ -547,6 +629,7 @@ document.addEventListener("click",e=>{
     else if(t.dataset.all){const s=stops[i];s.picked=new Set(t.dataset.all==="1"?EVENTS.filter(e=>e.place===s.place&&inWindow(e)).map(e=>e.id):[])}
     else if(t.dataset.mv){const j=i+ +t.dataset.mv;[stops[i],stops[j]]=[stops[j],stops[i]]}
     renderAll();return}
+  if(t.dataset.hist){const h=HIST.find(x=>x.id===t.dataset.hist);if(h)applyHistory(h);return}
   if(t.id==="saveBtn")save();
   if(t.id==="copyBtn")copyOnly();
   if(t.dataset.cov){const id=t.dataset.cov,k=coverSel.indexOf(id),N=buildPlan().coverSlots;
@@ -573,6 +656,7 @@ document.addEventListener("input",e=>{
 });
 
 defaults();hint();
+loadHistory();
 load().then(renderAll).catch(()=>{$("#places").innerHTML=`<div class="empty">資料載入失敗，請重新整理。</div>`});
 </script>
 </body>
