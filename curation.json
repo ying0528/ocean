@@ -206,7 +206,8 @@
   "songshan-c0227d64b22a": "hidden",
   "w-ecbe3db2a8": "approved",
   "cksmh-5d807c58bbdd": "hidden",
-  "w-7b6d9e6229": "hidden"
+  "w-7b6d9e6229": "hidden",
+  "w-47021849e9": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -2032,6 +2033,26 @@
    "description": "",
    "startDate": "2026-12-31",
    "endDate": "2027-03-16",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "w-47021849e9": {
+   "title": "超好吃!!Chiikawa壽司 POP UP STORE",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "動漫"
+   ],
+   "venue": "華山文創園區 中2館",
+   "hours": "11:00-21:00（2/5公休）",
+   "price": "免費",
+   "image": "https://raw.githubusercontent.com/ying0528/ocean/main/images/202612/chiikawa-sushi-huashan.jpg",
+   "link": "",
+   "ig": "https://www.instagram.com/p/DhfZhvMD68A/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "description": "",
+   "startDate": "2027-01-15",
+   "endDate": "2027-02-14",
    "ranges": [],
    "frozen": true,
    "manual": true
