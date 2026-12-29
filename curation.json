@@ -1184,7 +1184,6 @@
    "manual": true
   },
   "w-a1a17dd098": {
-   "frozen": true,
    "title": "THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行",
    "type": "快閃店",
    "city": "臺北市",
@@ -1192,15 +1191,18 @@
     "動漫",
     "遊戲"
    ],
-   "startDate": "2027-01-20",
-   "endDate": "2027-01-26",
    "venue": "松山文創園區 三號倉庫",
-   "hours": "",
+   "hours": "待確認",
    "price": "免費",
    "image": "https://img.4gamers.com.tw/news-image/1a96f45d-4500-45ba-a6bc-9078bca312cd.jpg",
    "link": "https://www.4gamers.com.tw/news/detail/83522/gakuen-idolmaster-steampunk-merch-preorder-justdan",
    "ig": "",
-   "description": ""
+   "description": "",
+   "startDate": "2027-01-20",
+   "endDate": "2027-01-26",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
   },
   "w-01307c3471": {
    "title": "「粉紅兔執事的優雅日常」快閃店",
