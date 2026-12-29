@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-28T09:44+08:00",
- "count": 56,
+ "updatedAt": "2026-12-29T12:01+08:00",
+ "count": 65,
  "sources": {
-  "華山文創園區": 27,
-  "松山文創園區": 14,
-  "南港展覽館": 3,
+  "華山文創園區": 28,
+  "松山文創園區": 17,
+  "南港展覽館": 7,
   "台北世貿": 0,
   "中正紀念堂": 9,
   "科教館": 3
@@ -789,14 +789,14 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-ab81c2998fb5",
+   "id": "ntsec-2997b09c1024",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-28",
+   "startDate": "2026-12-29",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -843,6 +843,24 @@
    "source": "songshan"
   },
   {
+   "id": "songshan-d1d8f5551e63",
+   "title": "布丁狗 30 周年快閃店",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798426740_2a7c5e8dbd393aa827de.jpg",
+   "startDate": "2026-12-30",
+   "endDate": "2027-03-01",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
+   "description": "慶祝布丁狗迎來 30 週年，「布丁狗 30 週年快閃店」將於 2026 年 12 月 30 日至 3 月 1 日，在【松山文創園區｜南向製菸工廠西側】盛大展開。本次活動由三麗鷗授權，VISION TO",
+   "source": "songshan"
+  },
+  {
    "id": "songshan-c0227d64b22a",
    "title": "《今天，我在非洲上學》沉浸式教育體驗展",
    "type": "展覽",
@@ -858,6 +876,25 @@
    "price": "免費入場",
    "link": "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28",
    "description": "如果今天，你在非洲上學？ 舊鞋救命攜手全家便利商店，將非洲偏鄉孩子的上學日常帶進松菸！透過角色扮演、取水體驗、雨聲中的教室、席地書寫及真實物件展示，邀請大人與孩子一起走進不同的學習環境，探索從「能夠",
+   "source": "songshan"
+  },
+  {
+   "id": "songshan-a62a657cd603",
+   "title": "《小魔女 DoReMi》MAHO 堂魔法雜貨店 POP-UP",
+   "type": "快閃店",
+   "tags": [
+    "動漫",
+    "藝文"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798448238_76b7341b7c5a7114b338.jpg",
+   "startDate": "2026-12-31",
+   "endDate": "2027-03-16",
+   "hours": "10:00-18:00（最後入場 17:30）",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/01b82a74-64bc-4587-b9c9-5674f2564105",
+   "description": "童年魔法回憶實現了！《小魔女 DoReMi》MAHO 堂魔法雜貨店 POP-UP 將於 2026 年 12 月 31 日於松山文創園區登場。重現動畫經典場景，集結超過百項限定周邊、三大手作體驗、趣味機",
    "source": "songshan"
   },
   {
@@ -895,6 +932,42 @@
    "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61200",
    "description": "",
    "source": "cksmh"
+  },
+  {
+   "id": "songshan-f90c220fe7f8",
+   "title": "MGA POP-UP STORE“POPS”in TAIPEI",
+   "type": "快閃店",
+   "tags": [
+    "熱門IP"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798425333_71b5926fde79af10eea8.jpg",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-10",
+   "hours": "12:00-18:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/8d399b59-2bdd-45aa-adde-a5d485b1b095",
+   "description": "以台灣獨特的街景文化為靈感，將傳統花窗、街角小鋪、復古招牌等熟悉的日常風景，重新轉化為充滿潮流魅力的限定空間。在充滿台味的特色場景中，融合 MGA 的音樂與藝人元素，每個角落都藏著值得探索與拍照留念的",
+   "source": "songshan"
+  },
+  {
+   "id": "huashan-f5c3eecbe5b5",
+   "title": "2027濕地日坔市集－一方水土 萬種生活",
+   "type": "市集&活動",
+   "tags": [
+    "市集"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E4%BB%8A%E5%B9%B4%E8%87%BA%E7%81%A3%E6%BF%95%E5%9C%B0%E6%97%A5%EF%BC%8C%E6%88%91%E5%80%91%E4%BB%A5%E3%80%8C%E5%9D%94%E3%84%89%E3%84%A7%CB%8B%E3%80%8D%E7%82%BA%E5%90%8D%EF%BC%8C%E5%B0%87%E6%BF%95%E5%9C%B0%E5%8C%96%E7%82%BA%E4%B8%80%E5%A0%B4%E5%85%85%E6%BB%BF%E8%87%AA%E7%84%B6%E9%A2%A8%E5%91%B3%E7%9A%84%E7%94%9F%E6%B4%BB%E5%B8%82%E9%9B%86%E3%80%82.png",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-10",
+   "hours": "11:00-21:00",
+   "venue": "華山文創園區 華山劇場 / 忠孝三角",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/exhibition/2027濕地日坔市集－一方水土%20萬種生活",
+   "description": "「水」疊在「土」上，念起來陌生，其實你早就吃過它、走過它。 文蛤、菱角、鹽，很多餐桌上的日常，都來自濕地。 1/9、1/10，2027濕地日坔市集在華山1914文化創意產業園區登場： ・逛24攤濕地好物，把友善水產與農產帶回家 ・看生態廚師現場料理，品嚐濕地好味道 ・聽吳志寧、大巴息格、留聲樂團等現場演出 ・集滿5章並…",
+   "source": "huashan"
   },
   {
    "id": "huashan-88e0aeb58982",
@@ -969,21 +1042,93 @@
    "source": "songshan"
   },
   {
-   "id": "tainex-3a6a39b15ee1",
-   "title": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展",
+   "id": "tainex-8689b18a2225",
+   "title": "2027先進封裝與測試展",
    "type": "市集&活動",
    "tags": [
     "其他"
    ],
-   "image": "https://www.tainex.com.tw/assets/img/legacy/event-default-1.jpg",
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/0421-0423_2027%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%E5%B1%95_thumb.jpg",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-23",
+   "hours": "10:00-17:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/751",
+   "description": "2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-4bcc778e440b",
+   "title": "2027智慧製造展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/0421-0423_2027%E6%99%BA%E6%85%A7%E8%A3%BD%E9%80%A0%E5%B1%95_thumb.jpg",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-23",
+   "hours": "10:00-17:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/749",
+   "description": "2027智慧製造展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-0126ff2d1a06",
+   "title": "2027智慧顯示展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/0421-0423_2027%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%B1%95_thumb.jpg",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-23",
+   "hours": "10:00-17:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/748",
+   "description": "2027智慧顯示展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-abb4adabdddf",
+   "title": "2027矽光子技術應用展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/0421-0423_2027%E7%9F%BD%E5%85%89%E5%AD%90%E5%B1%95_thumb.jpg",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-23",
+   "hours": "10:00-17:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/750",
+   "description": "2027矽光子技術應用展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-8a50d6abf7c7",
+   "title": "第二十八屆台北國際安全科技應用博覽會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/2027%E5%AE%89%E5%8D%9A1920x1080_thumb.jpg",
    "startDate": "2027-04-21",
    "endDate": "2027-04-23",
    "hours": "",
    "venue": "南港展覽館1館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.tainex.com.tw/event/744",
-   "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "link": "https://www.tainex.com.tw/event/754",
+   "description": "第二十八屆台北國際安全科技應用博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
   },
   {
@@ -1021,6 +1166,24 @@
    "link": "https://www.tainex.com.tw/event/740",
    "description": "2027第46屆新一代設計展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
+  },
+  {
+   "id": "ntsec-ab81c2998fb5",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-28",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   }
  ],
  "cacheVersion": 5,
@@ -1229,12 +1392,6 @@
    "price": "",
    "description": "《流光藝境》以旅居加拿大的華裔女性藝術家 ZHEN-RU 的攝影創作為核心，攜手臺灣科技藝術團隊，將瞬息流轉的光色凝鍊為心靈的沉浸式藝術旅程。七大藝境融合光影、聲音、香氣與互動科技，開啟感官與想像交織"
   },
-  "https://www.tainex.com.tw/event/744": {
-   "image": "",
-   "hours": "",
-   "price": "",
-   "description": "2027智慧顯示展、2027智慧製造展、2027矽光子技術應用展、2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
-  },
   "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331": {
    "image": "",
    "hours": "",
@@ -1360,6 +1517,60 @@
    "hours": "",
    "price": "免費入場",
    "description": ""
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "price": "免費入場",
+   "description": "慶祝布丁狗迎來 30 週年，「布丁狗 30 週年快閃店」將於 2026 年 12 月 30 日至 3 月 1 日，在【松山文創園區｜南向製菸工廠西側】盛大展開。本次活動由三麗鷗授權，VISION TO"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/01b82a74-64bc-4587-b9c9-5674f2564105": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "10:00-18:00（最後入場 17:30）",
+   "price": "免費入場",
+   "description": "童年魔法回憶實現了！《小魔女 DoReMi》MAHO 堂魔法雜貨店 POP-UP 將於 2026 年 12 月 31 日於松山文創園區登場。重現動畫經典場景，集結超過百項限定周邊、三大手作體驗、趣味機"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/8d399b59-2bdd-45aa-adde-a5d485b1b095": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "12:00-18:00",
+   "price": "免費入場",
+   "description": "以台灣獨特的街景文化為靈感，將傳統花窗、街角小鋪、復古招牌等熟悉的日常風景，重新轉化為充滿潮流魅力的限定空間。在充滿台味的特色場景中，融合 MGA 的音樂與藝人元素，每個角落都藏著值得探索與拍照留念的"
+  },
+  "https://www.huashan1914.com/exhibition/2027濕地日坔市集－一方水土%20萬種生活": {
+   "image": "https://files.huashan1914.com/(26-1222)坔市集Banner.jpg",
+   "hours": "11:00-21:00",
+   "price": "免費入場",
+   "description": "「水」疊在「土」上，念起來陌生，其實你早就吃過它、走過它。 文蛤、菱角、鹽，很多餐桌上的日常，都來自濕地。 1/9、1/10，2027濕地日坔市集在華山1914文化創意產業園區登場： ・逛24攤濕地好物，把友善水產與農產帶回家 ・看生態廚師現場料理，品嚐濕地好味道 ・聽吳志寧、大巴息格、留聲樂團等現場演出 ・集滿5章並…"
+  },
+  "https://www.tainex.com.tw/event/751": {
+   "image": "",
+   "hours": "10:00-17:00",
+   "price": "",
+   "description": "2027先進封裝與測試展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.tainex.com.tw/event/749": {
+   "image": "",
+   "hours": "10:00-17:00",
+   "price": "",
+   "description": "2027智慧製造展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.tainex.com.tw/event/748": {
+   "image": "",
+   "hours": "10:00-17:00",
+   "price": "",
+   "description": "2027智慧顯示展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.tainex.com.tw/event/750": {
+   "image": "",
+   "hours": "10:00-17:00",
+   "price": "",
+   "description": "2027矽光子技術應用展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.tainex.com.tw/event/754": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "第二十八屆台北國際安全科技應用博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
   }
  }
 }
