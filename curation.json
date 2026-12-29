@@ -207,7 +207,8 @@
   "w-ecbe3db2a8": "approved",
   "cksmh-5d807c58bbdd": "hidden",
   "w-7b6d9e6229": "hidden",
-  "w-47021849e9": "approved"
+  "w-47021849e9": "approved",
+  "songshan-d1d8f5551e63": "approved"
  },
  "edits": {
   "w-43b95a59a6": {
@@ -2053,6 +2054,26 @@
    "description": "吉伊卡哇",
    "startDate": "2027-01-15",
    "endDate": "2027-02-14",
+   "ranges": [],
+   "frozen": true,
+   "manual": true
+  },
+  "songshan-d1d8f5551e63": {
+   "title": "布丁狗 30 周年快閃店",
+   "type": "快閃店",
+   "city": "臺北市",
+   "tags": [
+    "熱門IP"
+   ],
+   "venue": "松山文創園區 南向製菸工廠西側",
+   "hours": "週一至週日 11:00-19:00（最後入場 18:30）",
+   "price": "免費",
+   "image": "https://www.songshanculturalpark.org/gallery/1798426740_2a7c5e8dbd393aa827de.jpg",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
+   "ig": "",
+   "description": "慶祝布丁狗迎來 30 週年，「布丁狗 30 週年快閃店」將於 2026 年 12 月 30 日至 3 月 1 日，在【松山文創園區｜南向製菸工廠西側】盛大展開。本次活動由三麗鷗授權，VISION TO",
+   "startDate": "2026-12-30",
+   "endDate": "2027-03-01",
    "ranges": [],
    "frozen": true,
    "manual": true
