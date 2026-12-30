@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-29T12:01+08:00",
- "count": 65,
+ "updatedAt": "2026-12-30T10:16+08:00",
+ "count": 69,
  "sources": {
-  "華山文創園區": 28,
-  "松山文創園區": 17,
+  "華山文創園區": 30,
+  "松山文創園區": 19,
   "南港展覽館": 7,
   "台北世貿": 0,
   "中正紀念堂": 9,
@@ -53,9 +53,9 @@
    "tags": [
     "藝文"
    ],
-   "image": "https://www.songshanculturalpark.org/gallery/1783060163_9706d81259d5cc1398b9.jpg",
+   "image": "https://www.songshanculturalpark.org/gallery/1798537359_c97731e64c82cd61490b.jpg",
    "startDate": "2026-01-31",
-   "endDate": "2026-12-31",
+   "endDate": "2027-12-31",
    "hours": "19:00-22:00",
    "venue": "松山文創園區",
    "city": "臺北市",
@@ -789,14 +789,14 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-2997b09c1024",
+   "id": "ntsec-b4c3834dab85",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-29",
+   "startDate": "2026-12-30",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -898,6 +898,42 @@
    "source": "songshan"
   },
   {
+   "id": "songshan-c82c60a85884",
+   "title": "玩轉動漫遊 Ani-One POP UP Store",
+   "type": "快閃店",
+   "tags": [
+    "動漫"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798535193_f1cd9457c7fe40ee3586.jpg",
+   "startDate": "2026-12-31",
+   "endDate": "2027-03-16",
+   "hours": "11:00-19:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/d08cbead-30d3-4759-8279-342cc2e07a2f",
+   "description": "羚邦年度動漫盛會【玩轉動漫遊．台北場】即將於松山文創園區盛大展開！集結眾多人氣動漫作品，帶來豐富多元的周邊商品與精彩活動內容，邀請各位動漫迷親臨現場，感受滿滿的動漫魅力，展開一場精彩的動漫之旅！",
+   "source": "songshan"
+  },
+  {
+   "id": "songshan-68ae1e1e37b9",
+   "title": "人鬼師徒 – 格鬥大祭",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.songshanculturalpark.org/gallery/1798533126_ad9ad39c70b4228994b7.jpg",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "hours": "10:00-22:00",
+   "venue": "松山文創園區",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.songshanculturalpark.org/exhibition/activity/89e0a911-f04e-4e22-a38e-ba58b430b825",
+   "description": "【人鬼師徒 第五季｜格鬪大祭】 由你來見證詭鬪謀、心奧流、定心拳、速雲步四大門派的巔峰對決！ 特別獻上 -【鬥神祭】人鬼最強學徒出戰日本最強刺客 頂上之爭 以及《快打旋風 6》社群賽 玩樂",
+   "source": "songshan"
+  },
+  {
    "id": "cksmh-4b5faf8583f0",
    "title": "2027台灣國際文化藝術大聯盟國際聯展-拾得禪心-心葉十得",
    "type": "展覽",
@@ -932,6 +968,24 @@
    "link": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61200",
    "description": "",
    "source": "cksmh"
+  },
+  {
+   "id": "huashan-5d3673c9756a",
+   "title": "For All Your Everydays 獻給你所有的日常・艸一田人十週年快閃店",
+   "type": "快閃店",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/%E8%89%B8%E4%B8%80%E7%94%B0%E4%BA%BA%20HUANGS%20STUDIO%204.png",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-30",
+   "hours": "11:00-21:00",
+   "venue": "華山文創園區 中3B 1F 玻璃屋",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.huashan1914.com/exhibition/For%20All%20Your%20Everydays%20獻給你所有的日常・艸一田人十週年快閃店",
+   "description": "艸一田人（HUANGS STUDIO）是來自台灣的皮革工藝品牌，成立於 2016 年。「艸一田人」拆解自創辦人家族姓氏「黃」，將「家的記憶」化為創作起點。 擅長觀察生活與工作室裡有故事的日常物件，如花瓶輪廓或洞洞板結構，轉化為兼具簡約美感與自由掛載功能的皮革作品，代表作包含：DONDON BAG 洞洞包、Dido 托特…",
+   "source": "huashan"
   },
   {
    "id": "songshan-f90c220fe7f8",
@@ -985,6 +1039,25 @@
    "price": "",
    "link": "https://www.huashan1914.com/exhibition/從產地到餐桌：陳志東%20×%20林嘉琪的年菜風土學",
    "description": "華山文旅學《從產地到餐桌：陳志東 × 林嘉琪的年菜風土學》",
+   "source": "huashan"
+  },
+  {
+   "id": "huashan-c302ad20347b",
+   "title": "Color of Love 聽見畫作裡的微光",
+   "type": "市集&活動",
+   "tags": [
+    "音樂",
+    "藝文"
+   ],
+   "image": "https://www.huashan1914.com/_ipx/w_1536&f_webp&q_80/https://files.huashan1914.com/V%20RayBanner1600x700.jpeg",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "hours": "13:00-17:00",
+   "venue": "華山文創園區 中3館2樓拱廳",
+   "city": "臺北市",
+   "price": "免費入場",
+   "link": "https://www.huashan1914.com/umaytheater/performance/Color%20of%20Love%20聽見畫作裡的微光",
+   "description": "「用愛分享去做一件讓世界更美麗的事，讓兒童在心靈畫布裡帶著眼裡的光溫暖上色。」 《Color of Love 聽見畫作裡的微光》由永珍藝術主辦、等家寶寶社會福利協會協辦，以當代美術館規格呈現兒童創作，結合公益音樂演出，讓善意在藝術裡持續流轉。 活動三大亮點 01.兒童當代藝術畫展｜15:00-17:00 免費參觀 精選…",
    "source": "huashan"
   },
   {
@@ -1571,6 +1644,30 @@
    "hours": "",
    "price": "",
    "description": "第二十八屆台北國際安全科技應用博覽會｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/d08cbead-30d3-4759-8279-342cc2e07a2f": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "11:00-19:00",
+   "price": "免費入場",
+   "description": "羚邦年度動漫盛會【玩轉動漫遊．台北場】即將於松山文創園區盛大展開！集結眾多人氣動漫作品，帶來豐富多元的周邊商品與精彩活動內容，邀請各位動漫迷親臨現場，感受滿滿的動漫魅力，展開一場精彩的動漫之旅！"
+  },
+  "https://www.songshanculturalpark.org/exhibition/activity/89e0a911-f04e-4e22-a38e-ba58b430b825": {
+   "image": "https://www.songshanculturalpark.org/assets/images/fbshare.jpg",
+   "hours": "10:00-22:00",
+   "price": "",
+   "description": "【人鬼師徒 第五季｜格鬪大祭】 由你來見證詭鬪謀、心奧流、定心拳、速雲步四大門派的巔峰對決！ 特別獻上 -【鬥神祭】人鬼最強學徒出戰日本最強刺客 頂上之爭 以及《快打旋風 6》社群賽 玩樂"
+  },
+  "https://www.huashan1914.com/exhibition/For%20All%20Your%20Everydays%20獻給你所有的日常・艸一田人十週年快閃店": {
+   "image": "https://files.huashan1914.com/艸一田人 HUANGS STUDIO 4.png",
+   "hours": "11:00-21:00",
+   "price": "",
+   "description": "艸一田人（HUANGS STUDIO）是來自台灣的皮革工藝品牌，成立於 2016 年。「艸一田人」拆解自創辦人家族姓氏「黃」，將「家的記憶」化為創作起點。 擅長觀察生活與工作室裡有故事的日常物件，如花瓶輪廓或洞洞板結構，轉化為兼具簡約美感與自由掛載功能的皮革作品，代表作包含：DONDON BAG 洞洞包、Dido 托特…"
+  },
+  "https://www.huashan1914.com/umaytheater/performance/Color%20of%20Love%20聽見畫作裡的微光": {
+   "image": "https://files.huashan1914.com/V Banner1600x700.jpeg",
+   "hours": "13:00-17:00",
+   "price": "免費入場",
+   "description": "「用愛分享去做一件讓世界更美麗的事，讓兒童在心靈畫布裡帶著眼裡的光溫暖上色。」 《Color of Love 聽見畫作裡的微光》由永珍藝術主辦、等家寶寶社會福利協會協辦，以當代美術館規格呈現兒童創作，結合公益音樂演出，讓善意在藝術裡持續流轉。 活動三大亮點 01.兒童當代藝術畫展｜15:00-17:00 免費參觀 精選…"
   }
  }
 }
