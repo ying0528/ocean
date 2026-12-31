@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:16+08:00",
+ "updatedAt": "2026-12-31T09:58+08:00",
  "count": 69,
  "sources": {
   "華山文創園區": 30,
@@ -789,24 +789,6 @@
    "source": "huashan"
   },
   {
-   "id": "ntsec-b4c3834dab85",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-30",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "huashan-db2d3b960e08",
    "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
    "type": "展覽",
@@ -859,6 +841,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
    "description": "慶祝布丁狗迎來 30 週年，「布丁狗 30 週年快閃店」將於 2026 年 12 月 30 日至 3 月 1 日，在【松山文創園區｜南向製菸工廠西側】盛大展開。本次活動由三麗鷗授權，VISION TO",
    "source": "songshan"
+  },
+  {
+   "id": "ntsec-b9fe9173027f",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2026-12-31",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "songshan-c0227d64b22a",
