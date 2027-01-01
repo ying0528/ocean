@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-31T09:58+08:00",
- "count": 69,
+ "updatedAt": "2027-01-01T10:11+08:00",
+ "count": 89,
  "sources": {
   "華山文創園區": 30,
   "松山文創園區": 19,
   "南港展覽館": 7,
-  "台北世貿": 0,
+  "台北世貿": 42,
   "中正紀念堂": 9,
   "科教館": 3
  },
@@ -843,24 +843,6 @@
    "source": "songshan"
   },
   {
-   "id": "ntsec-b9fe9173027f",
-   "title": "《VR探索虛實穿越》小王子奇幻星旅",
-   "type": "展覽",
-   "tags": [
-    "藝文"
-   ],
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2026-12-31",
-   "endDate": "2027-04-30",
-   "hours": "",
-   "venue": "國立臺灣科學教育館",
-   "city": "臺北市",
-   "price": "",
-   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
-   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
-   "source": "ntsec"
-  },
-  {
    "id": "songshan-c0227d64b22a",
    "title": "《今天，我在非洲上學》沉浸式教育體驗展",
    "type": "展覽",
@@ -914,6 +896,24 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/d08cbead-30d3-4759-8279-342cc2e07a2f",
    "description": "羚邦年度動漫盛會【玩轉動漫遊．台北場】即將於松山文創園區盛大展開！集結眾多人氣動漫作品，帶來豐富多元的周邊商品與精彩活動內容，邀請各位動漫迷親臨現場，感受滿滿的動漫魅力，展開一場精彩的動漫之旅！",
    "source": "songshan"
+  },
+  {
+   "id": "ntsec-cb1a667610f6",
+   "title": "《VR探索虛實穿越》小王子奇幻星旅",
+   "type": "展覽",
+   "tags": [
+    "藝文"
+   ],
+   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
+   "startDate": "2027-01-01",
+   "endDate": "2027-04-30",
+   "hours": "",
+   "venue": "國立臺灣科學教育館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://oddradio.fonticket.com/search?openExternalBrowser=1",
+   "description": "奇異電波線上購票網站，線上預約 小王子VR 體驗，提前選擇體驗日期與場次，即時掌握預約名額。透過快速購票服務，避免現場久候與額滿情況，輕鬆享受沉浸式虛擬實境體驗。",
+   "source": "ntsec"
   },
   {
    "id": "songshan-68ae1e1e37b9",
@@ -1061,6 +1061,78 @@
    "source": "huashan"
   },
   {
+   "id": "twtc-79dc0556d99e",
+   "title": "2027 電器空調影音資訊年終購物展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-18",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=35391",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-961dd8b9f6ba",
+   "title": "2027世貿年貨大展暨禮品贈品展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-18",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33400",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-e909d82d7e6e",
+   "title": "2027台北內銷家具暨家設計用品採購節",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-18",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32818",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-964d349b096b",
+   "title": "2027台北國際精緻酒展(冬季)",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-18",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32819",
+   "description": "",
+   "source": "twtc"
+  },
+  {
    "id": "huashan-acbea7d9461d",
    "title": "樺山町歷史散步──古蹟文學地景台語導覽工作坊",
    "type": "市集&活動",
@@ -1077,6 +1149,78 @@
    "link": "https://www.huashan1914.com/exhibition/樺山町歷史散步──古蹟文學地景台語導覽工作坊",
    "description": "樺山町為日治時期臺北重要的行政區域，至今仍保存著豐富的歷史建築與文化地景，見證城市發展與地方文化的演變，區域內的華山文創園區，更是台灣產業發展史的見證者。 華山文創園區持續辦理台語導覽人才培力，本年度串聯附近的文化資產館舍與藝文單位，推出「樺山町歷史散步──古蹟文學地景台語導覽計畫」，邀請董力玄、何文賢、鄭勝吉等專業講…",
    "source": "huashan"
+  },
+  {
+   "id": "twtc-b669a6623ad7",
+   "title": "2027台北國際電玩展",
+   "type": "市集&活動",
+   "tags": [
+    "遊戲"
+   ],
+   "image": "",
+   "startDate": "2027-01-21",
+   "endDate": "2027-01-24",
+   "hours": "10:00-18:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32817",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-2b5127ab620c",
+   "title": "2027台北設計玩創意文具展/2027台北國際玩具設計展",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-25",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32831",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-69cf9e303817",
+   "title": "2027台北貓博會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-25",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32820",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-11e7c6cd0dc3",
+   "title": "2027年第十五屆台北國際動漫節",
+   "type": "市集&活動",
+   "tags": [
+    "動漫"
+   ],
+   "image": "",
+   "startDate": "2027-01-28",
+   "endDate": "2027-02-01",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34842",
+   "description": "",
+   "source": "twtc"
   },
   {
    "id": "songshan-06b4f52ef0d2",
@@ -1113,6 +1257,222 @@
    "link": "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4",
    "description": "《流光藝境》以旅居加拿大的華裔女性藝術家 ZHEN-RU 的攝影創作為核心，攜手臺灣科技藝術團隊，將瞬息流轉的光色凝鍊為心靈的沉浸式藝術旅程。七大藝境融合光影、聲音、香氣與互動科技，開啟感官與想像交織",
    "source": "songshan"
+  },
+  {
+   "id": "twtc-9f6498994de4",
+   "title": "2027第35屆台北國際書展",
+   "type": "市集&活動",
+   "tags": [
+    "藝文"
+   ],
+   "image": "",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-21",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33697",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-6e534416eed2",
+   "title": "2027年第十一屆台北寵物用品保健展&台北國際喵節",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-22",
+   "hours": "10:00-18:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33988",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-1eb38793043f",
+   "title": "台北國際工具機展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-02",
+   "endDate": "2027-03-06",
+   "hours": "10:00-18:00",
+   "venue": "南港展覽館2館 1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36639",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-e8bd31e34112",
+   "title": "2027光聚晶電聯合股份有限公司春酒",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-08",
+   "endDate": "2027-03-08",
+   "hours": "15:00-21:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34935",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-93e0c21be577",
+   "title": "2027台北國際咖啡暨飲品展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34085",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-f6d31363a6e4",
+   "title": "第37屆台北國際家具展/2027台北國際家飾家用精品展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32119",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-5654c11560e9",
+   "title": "第二十屆台北國際春季旅展/台灣伴手禮觀光特產展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34083",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-f09ab94a8853",
+   "title": "2027台北國際烘焙暨設備展、2027台灣國際AI機器人展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-18",
+   "endDate": "2027-03-21",
+   "hours": "10:00-18:00",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33473",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-a047bd891405",
+   "title": "2027第28屆台北國際連鎖加盟大展(春季)",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-19",
+   "endDate": "2027-03-22",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32052",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-a9f66570bf2c",
+   "title": "2027大台北國際牙展暨學術年會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-21",
+   "hours": "09:00-17:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32397",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-ec057b5109f3",
+   "title": "台北國際自行車展覽會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-24",
+   "endDate": "2027-03-27",
+   "hours": "09:00-18:00",
+   "venue": "南港展覽館2館 1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36641",
+   "description": "",
+   "source": "twtc"
+  },
+  {
+   "id": "twtc-bd25135935bd",
+   "title": "2027 台北國際美容保養展暨美甲美睫博覽會",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "",
+   "startDate": "2027-03-26",
+   "endDate": "2027-03-29",
+   "hours": "10:00-18:00",
+   "venue": "台北世貿一館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32606",
+   "description": "",
+   "source": "twtc"
   },
   {
    "id": "tainex-8689b18a2225",
@@ -1668,6 +2028,126 @@
    "hours": "13:00-17:00",
    "price": "免費入場",
    "description": "「用愛分享去做一件讓世界更美麗的事，讓兒童在心靈畫布裡帶著眼裡的光溫暖上色。」 《Color of Love 聽見畫作裡的微光》由永珍藝術主辦、等家寶寶社會福利協會協辦，以當代美術館規格呈現兒童創作，結合公益音樂演出，讓善意在藝術裡持續流轉。 活動三大亮點 01.兒童當代藝術畫展｜15:00-17:00 免費參觀 精選…"
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=35391": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33400": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32818": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32819": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32817": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32831": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32820": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34842": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33697": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33988": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36639": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34935": {
+   "image": "",
+   "hours": "15:00-21:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34085": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32119": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34083": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=33473": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32052": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32397": {
+   "image": "",
+   "hours": "09:00-17:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36641": {
+   "image": "",
+   "hours": "09:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32606": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
   }
  }
 }
