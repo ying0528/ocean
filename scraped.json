@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-01T10:11+08:00",
- "count": 89,
+ "updatedAt": "2027-01-02T10:14+08:00",
+ "count": 90,
  "sources": {
   "華山文創園區": 30,
   "松山文創園區": 19,
-  "南港展覽館": 7,
+  "南港展覽館": 8,
   "台北世貿": 42,
   "中正紀念堂": 9,
   "科教館": 3
@@ -898,14 +898,14 @@
    "source": "songshan"
   },
   {
-   "id": "ntsec-cb1a667610f6",
+   "id": "ntsec-3ae7e4511b11",
    "title": "《VR探索虛實穿越》小王子奇幻星旅",
    "type": "展覽",
    "tags": [
     "藝文"
    ],
    "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6115_2.png",
-   "startDate": "2027-01-01",
+   "startDate": "2027-01-02",
    "endDate": "2027-04-30",
    "hours": "",
    "venue": "國立臺灣科學教育館",
@@ -1308,7 +1308,7 @@
    "venue": "南港展覽館2館 1館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36639",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36699",
    "description": "",
    "source": "twtc"
   },
@@ -1449,10 +1449,10 @@
    "startDate": "2027-03-24",
    "endDate": "2027-03-27",
    "hours": "09:00-18:00",
-   "venue": "南港展覽館2館 1館",
+   "venue": "南港展覽館1館 2館",
    "city": "臺北市",
    "price": "",
-   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36641",
+   "link": "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36647",
    "description": "",
    "source": "twtc"
   },
@@ -1598,6 +1598,24 @@
    "price": "",
    "link": "https://www.tainex.com.tw/event/740",
    "description": "2027第46屆新一代設計展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
+   "source": "tainex"
+  },
+  {
+   "id": "tainex-b9f62f5065c2",
+   "title": "2027台北國際電腦展",
+   "type": "市集&活動",
+   "tags": [
+    "其他"
+   ],
+   "image": "https://www.tainex.com.tw/tainex_asset_store/2026/12/thumbs/COMPUTEX%202027_%E5%8D%97%E6%B8%AF%E5%B1%95%E8%A6%BD%E9%A4%A8banner_thumb.jpg",
+   "startDate": "2027-06-01",
+   "endDate": "2027-06-04",
+   "hours": "",
+   "venue": "南港展覽館1館",
+   "city": "臺北市",
+   "price": "",
+   "link": "https://www.tainex.com.tw/event/761",
+   "description": "2027台北國際電腦展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。",
    "source": "tainex"
   },
   {
@@ -2089,12 +2107,6 @@
    "price": "",
    "description": ""
   },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36639": {
-   "image": "",
-   "hours": "10:00-18:00",
-   "price": "",
-   "description": ""
-  },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=34935": {
    "image": "",
    "hours": "15:00-21:00",
@@ -2137,17 +2149,29 @@
    "price": "",
    "description": ""
   },
-  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36641": {
-   "image": "",
-   "hours": "09:00-18:00",
-   "price": "",
-   "description": ""
-  },
   "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32606": {
    "image": "",
    "hours": "10:00-18:00",
    "price": "",
    "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36699": {
+   "image": "",
+   "hours": "10:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=36647": {
+   "image": "",
+   "hours": "09:00-18:00",
+   "price": "",
+   "description": ""
+  },
+  "https://www.tainex.com.tw/event/761": {
+   "image": "",
+   "hours": "",
+   "price": "",
+   "description": "2027台北國際電腦展｜台北南港展覽館提供展覽場地、會議室、活動空間、交通資訊與參觀服務。"
   }
  }
 }
